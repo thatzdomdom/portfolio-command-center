@@ -1,44 +1,44 @@
 {
-  "sgtDate": "2026-11-28",
-  "generatedAt": "2026-11-27T23:33:26.681Z",
+  "sgtDate": "2026-11-29",
+  "generatedAt": "2026-11-28T23:20:44.265Z",
   "files": {
     "news.json": {
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "generatedAt": null,
       "cadence": "daily",
-      "count": 12,
+      "count": 11,
       "source": "research agent + adversarial verifier"
     },
     "model.json": {
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "generatedAt": null,
       "cadence": "daily",
       "count": 40,
       "source": "research agent (macro); pUp calls unpublished since phase 0"
     },
     "market.json": {
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "generatedAt": null,
       "cadence": "daily",
       "count": null,
       "source": "research agent"
     },
     "brief.json": {
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "generatedAt": null,
       "cadence": "daily",
       "count": 6,
       "source": "research agent"
     },
     "intel.json": {
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "generatedAt": null,
       "cadence": "daily",
       "count": 37,
       "source": "research agent; price-gated"
     },
     "investors.json": {
-      "asOf": "2026-11-27",
+      "asOf": "2026-11-28",
       "generatedAt": null,
       "cadence": "daily-verify",
       "count": 12,
@@ -46,28 +46,28 @@
     },
     ".prices.json": {
       "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:22.519Z",
+      "generatedAt": "2026-11-28T23:04:00.906Z",
       "cadence": "daily",
       "count": 67,
       "source": "price-spine.js (Yahoo chart, ETF-proxied)"
     },
     "closes.json": {
       "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:35.524Z",
+      "generatedAt": "2026-11-28T23:03:27.282Z",
       "cadence": "daily",
       "count": 67,
       "source": "closes.js (2y daily closes, exchange-indexed, from .prices-2y)"
     },
     ".calendar.json": {
-      "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:35.588Z",
+      "asOf": "2026-11-28",
+      "generatedAt": "2026-11-28T23:03:27.345Z",
       "cadence": "daily",
       "count": 18,
       "source": "calendar-spine.js (ForexFactory)"
     },
     "fx.json": {
       "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:36.995Z",
+      "generatedAt": "2026-11-28T23:03:28.913Z",
       "cadence": "daily",
       "count": 5,
       "source": "fx.js (ECB reference rates)"
@@ -82,7 +82,7 @@
     },
     "valuation.json": {
       "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:37.112Z",
+      "generatedAt": "2026-11-28T23:03:29.030Z",
       "cadence": "daily",
       "count": 61,
       "source": "valuate.js",
@@ -96,8 +96,8 @@
       "source": "form4-scan.js (EDGAR daily index; GitHub Actions)"
     },
     "alerts.json": {
-      "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:37.478Z",
+      "asOf": "2026-11-28",
+      "generatedAt": "2026-11-28T23:03:29.401Z",
       "cadence": "daily",
       "count": 2000,
       "source": "alerts.js (policy.json applied to signals)"
@@ -118,14 +118,14 @@
     },
     "technicals.json": {
       "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:37.176Z",
+      "generatedAt": "2026-11-28T23:03:29.093Z",
       "cadence": "daily",
       "count": 67,
       "source": "technicals.js (trend gate, vol, drawdown from .prices-2y)"
     },
     "targets.json": {
       "asOf": "2026-11-27",
-      "generatedAt": "2026-11-27T23:02:37.280Z",
+      "generatedAt": "2026-11-28T23:03:29.198Z",
       "cadence": "daily",
       "count": 39,
       "source": "targets.js (SHADOW policy weights)"
@@ -138,15 +138,15 @@
       "source": "silver-backtest.js (SLV full history, margin-account model)"
     },
     ".validation.json": {
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "generatedAt": null,
       "cadence": "daily",
       "count": 0,
       "source": "validate-all.js (count = problems)"
     },
     "oneaction.json": {
-      "asOf": "2026-11-28",
-      "generatedAt": "2026-11-27T23:02:37.547Z",
+      "asOf": "2026-11-29",
+      "generatedAt": "2026-11-28T23:03:29.469Z",
       "cadence": "daily",
       "count": 1,
       "source": "one-action.js (count = 1 when an action is open)",
@@ -189,8 +189,8 @@
       "source": "themes.js (SEC EDGAR full-text search, keyless; GitHub Actions, 06:20 SGT Monday; count = seeded terms)"
     },
     "drawdown.json": {
-      "asOf": "2026-11-28",
-      "generatedAt": "2026-11-27T23:02:37.337Z",
+      "asOf": "2026-11-29",
+      "generatedAt": "2026-11-28T23:03:29.255Z",
       "cadence": "daily",
       "count": 39,
       "source": "drawdown.js (peak drawdown per line and per scope from completed closes on each instrument’s own exchange calendar; count = priced positions; asOf = the run date, because the newest bar differs per exchange and every figure carries its own inside the file)",
