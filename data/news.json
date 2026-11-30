@@ -1,159 +1,235 @@
 {
-  "updated": "2026-11-29",
-  "note": "Sunday 29 Nov ~07:00 SGT sweep. Markets have been closed since Friday 27 Nov's close (S&P +1.60%, Nasdaq +2.31%, silver +6.2%, GDX +7.2%, Hang Seng +2.11% on China's Central Huijin stabilization pledge; hot Core PCE/GDP/claims pushed Dec-hike odds to ~95%) but five items below are genuinely dated Sat 28 Nov or Sun 29 Nov: the Fed blackout formally starting, continued Houthi strikes on Saudi Arabia, Bitcoin ETF outflows/Fear&Greed deterioration, China's weekend PBOC/tariff follow-through, and the OPEC+ meeting itself, which is happening TODAY (Sun 29 Nov, not Nov 30 as previously logged here -- corrected below). COMEX/CME metals and oil futures, SGX and HKEX are all still closed as of this sweep and reopen only Sunday evening US / Monday Asia time, so no fresh price action exists yet for those markets beyond Friday's close.",
+  "updated": "2026-12-01",
+  "note": "Tue 1 Dec 2026 07:03 SGT pre-Asia-open sweep, reporting Monday 30 Nov's US/HK/SG close (the first genuinely new session since the last brief). 5 of 13 items are from the last 24-48h (Mon 30 Nov session action, Dec 1 crypto reading). JP/KR index-level price-feed symbols are a session behind in data/.prices.json (vendor lag, not a holiday) -- items referencing Japan/Korea levels are sourced externally and flagged in model.json.",
   "items": [
     {
-      "date": "2026-11-27",
-      "headline": "Silver rockets ~6.9% to $44.44, gold +2% as oversold short-covering bounce follows 15-month low -- analysts warn it is not yet a trend reversal",
-      "summary": "Spot silver surged roughly 6.2-6.9% to around $43.06-$44.44/oz and gold gained about 2% to roughly $3,565-3,670/oz on Nov 27, rebounding sharply from Tuesday's 15-month low of $38.18. Analysts at Kitco and GoldSilver.com characterize the move as short covering and mechanical mean-reversion off extreme oversold readings rather than a sentiment inflection -- domestic futures open interest fell even as prices rose, and the move came alongside rising, not falling, Treasury yields and a firmer dollar.",
-      "category": "Precious Metals",
-      "impact": "mixed",
-      "tickers": ["SI=F", "GC=F", "SLV"],
-      "actionable": "The levered silver position got a welcome relief rally, but because it is diagnosed as short-covering into a still-hawkish Fed (not a rates/dollar-driven reversal), this is a window to trim/de-risk into strength rather than confirmation that the squeeze risk has passed; COMEX futures don't reopen until Sunday evening ET, so there is no fresher price data yet.",
-      "sources": [
-        "http://www.kitco.com/news/article/2026-11-27/gold-and-silver-bounce-15-month-lows-fed-risks-loom-large",
-        "https://goldsilver.com/industry-news/goldsilver-news/silver-rebound-outpaces-gold-ratio-falls/",
-        "https://www.tradingkey.com/analysis/commodities/metal/262324901-precious-metals-silver-xag-xau-usd-price-tradingkey"
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "headline": "Silver/gold miners post best week since August: GDX +15.8%, SILJ +8.79% on the day",
-      "summary": "GDX (gold miners ETF) closed Friday at 79.18, up 15.8% on the week -- its best weekly performance since August -- while the Amplify Junior Silver Miners ETF (SILJ) jumped 8.79% (+$1.75) to close at $21.66 and the Global X Silver Miners ETF (SIL) rose 7.53%, both riding the underlying metals bounce plus the broader risk-on wave.",
+      "date": "2026-11-30",
+      "headline": "Silver and gold extend Friday's bounce into Monday: silver +3.68% to ~$42.93-43.74, gold +0.65-0.84% to ~$3,620-3,663, gold/silver ratio compresses to 84.32",
+      "summary": "Spot silver rose roughly 3.7% to the low-$43s on Monday 30 Nov, outpacing gold's ~0.7-0.8% gain to roughly $3,620-3,663/oz for a second straight session, per USAGold's daily report and FXStreet/Fortune pricing trackers. The gold-silver ratio compressed further to 84.32 as silver's relative strength (physical-buyer demand cited by USAGold) continued, building on Friday's short-covering bounce off the 15-month low.",
       "category": "Precious Metals",
       "impact": "bullish",
-      "tickers": ["GDX", "SILJ", "SLVP", "AG", "PAAS", "HL"],
-      "actionable": "Miners outperformed the metals themselves (operating leverage working in the portfolio's favor), but a 15-16% weekly move in GDX this far above the metal's own gain is exactly the kind of overextension that tends to mean-revert hard if the metals bounce stalls -- avoid adding to miner exposure at the week's highs.",
+      "tickers": [
+        "SI=F",
+        "GC=F",
+        "SLV",
+        "GDX",
+        "SILJ",
+        "SLVP"
+      ],
+      "actionable": "This is the first confirmed US-session follow-through (not just Friday's short-covering) since Sunday night COMEX reopened, so the levered silver/miners sleeve caught a second consecutive up day before Asia even opens Tuesday -- worth checking whether SI=F holds the low-$43s into Tuesday's SGX/HKEX open before treating the bounce as durable.",
       "sources": [
-        "https://tickeron.com/blogs/why-is-amplify-junior-silver-miners-etf-silj-stock-up-8-79-today-48474/",
-        "https://tickeron.com/blogs/why-is-global-x-silver-miners-etf-sil-stock-up-7-53-today-48487/",
-        "https://goldstockcanada.com/news/post-market-summary-for-precious-metals-november-27-2026-3452"
+        "https://www.usagold.com/daily-precious-metals-market-report-november-30-2026/",
+        "https://fortune.com/article/current-price-of-silver-11-30-2026/",
+        "https://www.fxstreet.com/news/silver-price-today-silver-rises-according-to-fxstreet-data-202611300932"
       ]
     },
     {
-      "date": "2026-11-28",
-      "headline": "Pre-FOMC blackout formally begins Nov 28 after Waller floats a jumbo 50bp hike and Williams won't rule out consecutive hikes; Dec 9 odds tick up to ~97-99%",
-      "summary": "Fed Governor Christopher Waller said on CNBC that if the Fed hikes 25bp in December it must clearly signal another 25bp in January, 'otherwise... you have to go 50 in December,' while NY Fed President John Williams said Nov 27 he would not exclude raising rates at consecutive meetings given inflation forecast at 3.5% for 2026. The pre-FOMC communications blackout then formally began at midnight ET entering Saturday Nov 28 and runs through Dec 10, during which CME FedWatch/OIS pricing for a 25bp Dec 9 hike crept up to roughly 97-99% (from ~94-97% on Friday) with no further official commentary possible before the decision.",
+      "date": "2026-11-30",
+      "headline": "Fed blackout holds: Dec 9 hike odds sit at 94-97% for 25bp, 50bp scenario priced essentially to zero",
+      "summary": "With the pre-FOMC communications blackout in effect (through Dec 10), prediction markets on Monday showed Kalshi traders pricing a 25bp Dec 9 hike at roughly 94-97% and a 50bp move near 0%, down from the live jumbo-hike risk Waller/Williams had flagged before the blackout began. The implied target range move is 3.75-4.00% to 4.00-4.25%.",
       "category": "Fed/Macro",
-      "impact": "bearish",
-      "tickers": ["GC=F", "SI=F", "DXY", "^TNX"],
-      "actionable": "The Fed is now silenced into the Dec 9 decision with odds of a hike (and a live possibility of 50bp per Waller) still climbing, not falling -- Friday's metals bounce happened despite this backdrop, so size the silver/gold sleeve for a resumption of the real-rate headwind into the FOMC rather than treating the short-covering rally as durable.",
+      "impact": "mixed",
+      "tickers": [
+        "GC=F",
+        "SI=F",
+        "DXY",
+        "^TNX"
+      ],
+      "actionable": "The market has converged on a plain 25bp hike (not Waller's floated jumbo 50bp), which is a modestly less-hawkish resolution than last week's uncertainty implied -- still a headwind for the silver/gold sleeve into Dec 9, but the tail risk that was weighing on sentiment has largely been priced out.",
       "sources": [
-        "https://finance.yahoo.com/economy/policy/article/feds-waller-doubles-down-on-a-jumbo-rate-hike-in-december-sees-more-hikes-to-come-174616572.html",
-        "https://www.cnbc.com/2026/11/10/fed-governor-waller-sees-december-hike-likely.html",
         "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec",
-        "https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/"
+        "https://kalshi.com/economics/fed-rate-odds",
+        "https://predictionmarketspicks.com/tools/fed-rate-tracker/december-2026"
       ]
     },
     {
-      "date": "2026-11-29",
-      "headline": "China's weekend follow-through on the Central Huijin stabilization pledge: PBOC halves retail CD thresholds, Beijing calls new US tariff proposals 'disruptive'",
-      "summary": "Building on Friday's record 17.6% one-day chip-stock rally (SMIC +16.4%, Hua Hong +20.7%, Hang Seng Tech +6.45%) triggered by the State Council's 'national team'/Central Huijin pledge, Chinese policymakers kept the support narrative alive over the weekend: the PBOC announced it will halve the large-denomination CD threshold for individuals to 100,000 yuan effective March 2027 as part of broader household-savings reform, while Beijing's commerce officials publicly called newly floated US tariff proposals affecting 14 trading partners 'disruptive' and warned of possible countermeasures. Separately, China's October industrial profits jumped 20.1% y/y, with electronics/AI-chip makers roughly doubling profits even as consumer goods and autos (Japanese brands' China sales down 25-67%) lagged.",
+      "date": "2026-11-30",
+      "headline": "HSI +0.92% to 22,902, HSTech +0.93% to 3,672 as SMIC jumps 4-6% and Tencent +2%, but Xiaomi sinks 3-5% on insider-sale overhang",
+      "summary": "The Hang Seng Index rose 207.66 points (+0.92%) to 22,902.43 and the Hang Seng Tech Index gained 0.93% to 3,671.79 on Monday, with chip names rebounding (SMIC +4.3% to HK$55.7, cited elsewhere as +6% intraday) and Tencent up about 2%. Xiaomi bucked the rally, falling roughly 3-5% to around HK$26.44 as investors priced in co-founder Lin Bin's share-disposal window opening in December 2026 (capped at US$500m per rolling 12 months, US$2bn total) on top of weak Q3 results (revenue -5.2% y/y, adjusted profit -56.8%).",
       "category": "China/HK Tech",
       "impact": "mixed",
-      "tickers": ["0981.HK", "0700.HK", "1810.HK"],
-      "actionable": "The weekend's follow-through (CD-threshold easing, strong chip-sector industrial profits) supports Friday's rally holding into Monday's open, but the fresh US-tariff friction is a reminder this is a fragile, policy-dependent bounce -- confirm Monday's HSI/HSTech open before adding to the HK-tech sleeve rather than assuming Friday's 17.6% chip move simply continues.",
+      "tickers": [
+        "0981.HK",
+        "0700.HK",
+        "1810.HK"
+      ],
+      "actionable": "SMIC and Tencent are participating in the broader HK-tech bounce, but Xiaomi is now diverging negatively on an idiosyncratic, dated catalyst (Lin Bin's insider-sale window opens this month) rather than the macro/China-support narrative -- worth distinguishing 1810.HK's risk from 0981.HK/0700.HK's when sizing the HK-tech sleeve into Tuesday's open.",
       "sources": [
-        "https://www.scmp.com/business/china-business/article/3376011/chinas-state-council-says-it-considering-more-measures-bolster-flagging-stocks",
-        "https://mlq.ai/news/chinas-chip-stocks-post-record-176-one-day-gain-on-state-support-pledge/",
-        "https://www.citynewsservice.cn/articles/china-biz-buzz/daily-buzz/weekend-buzz-28-29-november-2026-env0wl3m"
+        "https://longbridge.com/en/news/307181119",
+        "https://www.bifu.co/blog/xiaomi-stock-slide-what-traders-should-watch-on-november-30",
+        "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/xiaomi-s-buyback-and-japan-launch-offset-insider-sale-overhang/70569934"
       ]
     },
     {
-      "date": "2026-11-28",
-      "headline": "Houthi strike campaign on Saudi Arabia escalates through the weekend: 5 missiles intercepted since dawn Nov 28, Al Shuqaiq power station and Riyadh airport claimed as targets",
-      "summary": "Beyond the Nov 25-27 Ras Tanura refinery strikes that pushed Brent toward $96, the Houthis continued a broader infrastructure campaign into the weekend: the Saudi-led coalition said it intercepted a ballistic missile over Al Shuqaiq, Jazan province -- home to major desalination and power-generation facilities -- on Nov 28, with Houthi media claiming the power station as the target, and separately said it had intercepted five Houthi missiles since dawn that day amid claims of strikes on Riyadh airport and other energy sites. Saudi Arabia has not confirmed damage from the Nov 28 strikes specifically, but the pattern confirms the Nov 27 war-risk premium in oil is not a one-off and is still live heading into Sunday's OPEC+ meeting.",
+      "date": "2026-11-30",
+      "headline": "Yemen's Houthis claim strikes on Saudi Arabia's Jeddah port and two Eastern Province gas facilities, retaliating for a coalition strike on the Ras Isa fuel terminal",
+      "summary": "The Houthis said Monday they attacked Jeddah port and two gas facilities in Saudi Arabia's Eastern Province, in retaliation for a Saudi-led coalition strike that destroyed Houthi military targets at the Ras Isa fuel port in Houthi-held western Yemen. Saudi authorities had not confirmed or commented on the claimed Jeddah/gas-facility strikes as of Monday, and the claims could not be independently verified, but the exchange marks a geographic widening beyond the prior week's Ras Tanura refinery and Al Shuqaiq power-station strikes.",
       "category": "Geopolitics",
       "impact": "mixed",
-      "tickers": ["CL=F", "BZ=F"],
-      "actionable": "No direct portfolio ticker, but a continuing (not one-off) Houthi campaign into the weekend raises the odds oil stays bid when Brent futures reopen Sunday evening, which would add an energy-driven inflation impulse on top of an already-hawkish Fed -- reinforces staying defensive on the rate-sensitive precious-metals and HK-tech/SGX sleeves until this de-escalates.",
+      "tickers": [
+        "CL=F",
+        "BZ=F"
+      ],
+      "actionable": "No direct portfolio ticker, but the campaign is now explicitly two-sided (coalition struck Ras Isa first) and has widened geographically to a major Red Sea port -- this is the single biggest wildcard for an oil-driven inflation surprise that would complicate the Fed's Dec 9 decision and pressure the rate-sensitive precious-metals/HK-tech/SGX sleeves simultaneously.",
       "sources": [
-        "https://www.deccanherald.com/asia/saudi-led-coalition-says-it-intercepted-ballistic-missile-fired-towards-southern-saudi-town-4234835",
-        "https://www.anews.com.tr/world/2026/11/28/saudi-led-coalition-says-it-intercepted-5-houthi-missiles-since-dawn",
-        "https://www.thenationalnews.com/business/energy/2026/11/26/oil-rebounds-to-95-per-barrel-after-saudi-refinery-attack/"
+        "https://thedefensepost.com/2026/11/30/houthis-claim-jeddah-port-attack/",
+        "https://www.scmp.com/news/world/middle-east/article/3376214/houthis-say-they-struck-jeddah-port-saudi-gas-and-military-targets",
+        "https://www.asiaone.com/asia/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port"
       ]
     },
     {
-      "date": "2026-11-29",
-      "headline": "OPEC+ ministers meet TODAY (Sun Nov 29, not Nov 30) to set Q1 2027 output; Iraq and Kazakhstan's capacity disputes still unresolved going in",
-      "summary": "OPEC+'s ministerial meetings are taking place Sunday Nov 29 -- the group is widely expected to roll over Q1 2027 output targets largely unchanged despite its first-ever production-capacity review, with sources describing a 'leaning toward rollover' consensus into the weekend. Iraq is pushing the hardest, seeking a 2027 baseline near 6m bpd versus a preliminary 4.9m bpd capacity assessment (and its current 4.431m bpd quota), while Kazakhstan (1.628m bpd quota) is separately seeking a higher estimate; neither dispute had been resolved as ministers went into Sunday's session.",
+      "date": "2026-11-30",
+      "headline": "Brent eases to ~$94.94 despite the Houthi-Saudi exchange, on track for ~20% November decline -- first monthly loss since June -- as Gulf exports keep flowing",
+      "summary": "Brent crude futures slipped about 50 cents to $94.94/bbl on Monday even as Houthi-Saudi attacks escalated, because West Asian/Gulf crude exports have continued recovering and offsetting the war-risk premium. The benchmark is on course for roughly a 20% decline in November, its first monthly drop since June, as continued Gulf producer supply outweighs the geopolitical risk premium building from the Ras Tanura/Jeddah/Al Shuqaiq strike campaign.",
       "category": "Energy",
       "impact": "mixed",
-      "tickers": ["CL=F", "BZ=F"],
-      "actionable": "The outcome of today's meeting (likely known by Monday Asia open) is the next binary catalyst for oil: an unresolved capacity dispute or a surprise cut would compound the Houthi-driven risk premium and add to the oil-led inflation case weighing on the hawkish-Fed/metals thesis, while a clean rollover would remove one source of upside surprise -- watch Monday's Brent open for the verdict since futures were still closed at the time of this sweep.",
+      "tickers": [
+        "CL=F",
+        "BZ=F"
+      ],
+      "actionable": "The market is currently treating Gulf supply resilience as more important than the escalating Houthi campaign, which is why oil is falling even as attacks widen -- if a strike actually disrupts Saudi loadings (rather than just claims), this calculus could flip fast and the inflation/Fed-hawkishness read-through would hit the precious-metals and rate-sensitive SGX/HK sleeves together.",
       "sources": [
-        "https://www.ebc.com/forex/opec-november-29-meeting-2027-output-quotas",
-        "https://discoveryalert.com/news/iraq-opec-production-quota-capacity-baselines-november-2026/",
-        "https://mlq.ai/news/opec-leans-toward-rolling-over-oil-quotas-into-january-before-sundays-meeting/"
+        "https://www.engine.online/news/brent-eases-as-gulf-crude-exports-hold-up-despite-attacks-84be",
+        "https://piqmarkets.com/story/brent-heads-for-first-monthly-drop-since-june-as-gulf-exports-continue",
+        "https://www.memesita.com/oil-prices-rise-but-head-for-first-monthly-loss-since-june-amid-mideast-attacks/"
       ]
     },
     {
-      "date": "2026-11-24",
-      "headline": "China extends gallium/germanium/antimony export-suspension truce with the US to Jan 27, 2027",
-      "summary": "China's Commerce Ministry announced on Nov 24 that it is extending its suspension of export bans on gallium, germanium, antimony and certain superhard materials to US buyers through Jan 27, 2027 -- a 61-day extension, far shorter than the year-long reprieve granted in November 2025. Existing export-licensing requirements and restrictions on supplies to US military end-users remain in force, and Beijing also extended relief on tighter end-use reviews for graphite shipments.",
-      "category": "Rare Earths",
+      "date": "2026-11-30",
+      "headline": "STI slips 0.1% to 4,988.56, bucking a regional rally in Hong Kong, Japan, South Korea and Malaysia",
+      "summary": "The Straits Times Index fell 6.67 points (-0.1%) to close at 4,988.56 on Monday, diverging from gains across Hong Kong, Japan, South Korea and Malaysia, even as AEM plunged roughly 11% and dragged on the broader index despite strength in some AI-linked names. This breaks a run of Friday/Thursday gains that had tracked the global risk-on wave.",
+      "category": "SGX/Singapore",
       "impact": "mixed",
-      "tickers": ["MP", "LYC.AX", "UUUU", "REMX", "0981.HK"],
-      "actionable": "A shorter (61-day vs 1-year) truce extension signals Beijing is keeping this as active leverage rather than resolving it -- supportive near-term for the chip-supply-chain/HK-tech sleeve, but keep the rare-earth watchlist (MP, LYC.AX, UUUU) on alert for the late-January expiry as a recurring binary catalyst.",
+      "tickers": [
+        "^STI",
+        "D05.SI",
+        "O39.SI"
+      ],
+      "actionable": "The STI's failure to join Monday's regional (including HK-tech) rally is a signal the SGX sleeve may be entering its own idiosyncratic patch rather than simply co-moving with the broader risk-on trade -- worth checking Tuesday's 09:00 open for whether this was a one-off (AEM-driven) wobble or a genuine local divergence before adding to SGX exposure.",
       "sources": [
-        "https://casrai.org/news/china-mofcom-extends-gallium-germanium-antimony-us-export-suspension-jan-2027",
-        "https://www.ibtimes.com/china-extends-us-critical-mineral-export-suspension-3810139",
-        "https://www.proactiveinvestors.com/companies/news/1102397/china-extends-critical-minerals-export-reprieve-as-australian-antimony-and-gallium-projects-face-fresh-competition-1102397.html"
+        "https://sg.finance.yahoo.com/news/singapore-shares-fall-despite-rising-093803638.html",
+        "https://longbridge.com/en/news/307201759",
+        "https://www.kucoin.com/news/flash/singapore-sti-falls-0-1-amid-regional-gains"
       ]
     },
     {
-      "date": "2026-11-26",
-      "headline": "Lynas extends rebound to 29% off October lows after AGM confirms record NdPr output, 88% y/y price jump and a 12-year US offtake deal; China's separate tech-export truce stays unrenewed",
-      "summary": "Lynas Rare Earths (LYC.AX) shares extended their rebound off the October low to roughly 29% following its Nov 25 AGM, which reported a quarterly-record 2,082 tonnes of NdPr production at an average selling price of US$102.1/kg (+88% y/y), FY26 revenue of US$977.9m and net profit of US$222.4m, plus a renewed 10-year Malaysian operating licence and a 12-year JARE agreement locking in 5,000 tonnes/year of US NdPr offtake at a US$110/kg floor through 2038. This comes as a narrower, separate Chinese export pause covering certain processed rare-earth technologies expired Nov 10 with no renewal yet announced, leaving a continued supply-chain overhang specifically on US-based MP Materials and USA Rare Earth.",
-      "category": "Rare Earths",
+      "date": "2026-11-30",
+      "headline": "Singapore banks bounce off multi-month lows Monday (UOB +1%) after a mixed Q3: DBS/UOB missed, OCBC beat",
+      "summary": "UOB rose about 1% Monday to S$35.81, leading a bank-sector bounce off multi-month lows that also lifted DBS and OCBC, continuing the rebound from late last week. In Q3 2026 results reported earlier in November: DBS net profit dipped 2% y/y to S$2.95bn (dividend maintained at S$0.75 ordinary plus capital-return component for a total S$0.81); OCBC posted S$2.04bn, the only one of the three to beat forecasts; UOB posted S$1.25bn. Net interest margin compressed across all three banks (DBS 1.87%, OCBC 1.66%, UOB 1.68%).",
+      "category": "SGX/Singapore",
       "impact": "mixed",
-      "tickers": ["LYC.AX", "MP", "UUUU", "REMX"],
-      "actionable": "Lynas's pricing power (NdPr +88% y/y) and the locked-in US offtake floor price are a genuine fundamental tailwind for the rare-earth watchlist independent of any single truce headline, but the still-unrenewed technology-export pause keeps MP/USAR-specific supply risk live -- favor LYC.AX over MP-linked exposure until that pause is clarified.",
+      "tickers": [
+        "D05.SI",
+        "O39.SI",
+        "U11.SI"
+      ],
+      "actionable": "DBS's own Q3 miss plus margin compression across the sector means the bank sleeve's Monday bounce is a sentiment/risk-on move layered on top of genuinely softer fundamentals (NIM compression, DBS below forecast) -- consistent with Friday's dashboard note to avoid mistaking the cross-asset risk-on wave for a fundamental re-rating of DBS specifically.",
       "sources": [
-        "https://discoveryalert.com/analysis/lynas-rare-earths-share-price-rebound-november-2026/",
-        "https://www.ibtimes.com.au/lynas-shares-jump-rare-earths-rebound-1879408",
-        "https://ad-hoc-news.de/boerse/news/corporate-news/lynas-stock-agm-highlights-ceo-search-and-stronger-quarter/70562992"
+        "https://longbridge.com/en/news/307131767",
+        "https://thekopinotes.com/articles/news/dbs-q3-2026-results-uob-ocbc-preview/",
+        "https://growbeansprout.com/dbs-ocbc-uob-3q26-results-nov-2026"
       ]
     },
     {
-      "date": "2026-11-27",
-      "headline": "STI closes at session high 4,995.23 (+0.66%) as DBS and OCBC ride the global risk-on wave",
-      "summary": "The Straits Times Index rose 32.59 points (+0.66%) to close at 4,995.23 on Friday, with gainers outnumbering losers 418 to 166 on S$1.6 billion of turnover. DBS gained 0.5% to S$66.15 and OCBC rose 0.7% to S$26.80, extending Thursday's gains as Singapore banks tracked the broader global equity rally.",
+      "date": "2026-11-30",
+      "headline": "Singtel's record date for a 9-cent interim dividend (+10% y/y) falls today; payable 11 December, S$1.47bn buyback program also running",
+      "summary": "Singtel's H1 FY2027 interim dividend of 9.0 Singapore cents per share (up 10% y/y, comprising a 7.1-cent core and 1.9-cent value-realisation component, totalling S$1.47bn) went ex-dividend Friday 27 Nov with the record date landing Monday 30 Nov and payment due 11 December. The dividend increase followed H1 underlying net profit of S$1.49bn (+10.4% y/y) and a raised FY2027 EBIT growth guidance to mid-to-high single digits; Singtel separately bought back and cancelled 216m shares for S$974m under its S$2bn buyback programme.",
       "category": "SGX/Singapore",
       "impact": "bullish",
-      "tickers": ["D05.SI", "O39.SI"],
-      "actionable": "The SGX bank sleeve is riding the same cross-asset risk-on wave as HK tech and precious metals rather than any bank-specific catalyst (Citi trimmed sector targets on Nov 19 citing softer loan growth/credit costs) -- fine to let it run but don't mistake this for a fundamental re-rating of DBS/OCBC; SGX is closed over the weekend so Monday's open is the next read.",
+      "tickers": [
+        "Z74.SI"
+      ],
+      "actionable": "The record date for this dividend hitting today (30 Nov, the day after the dashboard's last run) means Singtel's share price adjustment for the ex-dividend/record mechanics is now fully behind it -- the underlying raised guidance and ongoing buyback remain a genuine fundamental tailwind for this SGX holding independent of the one-off income leg of the Fed/risk-on narrative.",
       "sources": [
-        "https://www.businesstoday.com.my/2026/11/27/singapore-market-finds-its-footing-with-sti-up-12-points/",
-        "https://www.kucoin.com/news/flash/sti-rises-0-66-to-4-995-23-closing-at-session-high",
-        "https://longbridge.com/en/news/307010657"
+        "https://www.minichart.com.sg/2026/11/13/singtel-h1-fy2027-underlying-profit-up-10-to-s1-49b-interim-dividend-raised-10-to-9-0-cents/",
+        "https://numbers.sg/investing/singtel-dividend/",
+        "https://www.manilatimes.net/2026/11/14/business/foreign-business/singtel-posts-biggest-gain-since-aug-on-h1-profit-rise/2469478"
       ]
     },
     {
-      "date": "2026-11-25",
-      "headline": "Singapore REITs rise but still down ~14% YTD; three blue-chip S-REITs now yield 7%+ at P/B lows",
-      "summary": "The FTSE ST All-Share Real Estate REITs Index rose 0.61% to 635.92 on Nov 25, with ESR REIT offering the sector's highest trailing yield at 11.32%, even as the broader iEdge S-REIT Index remains down about 14.1% year-to-date versus the STI's +12.3%. CapitaLand Ascendas REIT, Mapletree Industrial Trust and Mapletree Pan Asia Commercial Trust are all yielding 7%+ while trading near or at historical price-to-book lows.",
-      "category": "SGX/Singapore",
+      "date": "2026-11-30",
+      "headline": "Tencent extends an eight-session losing streak since its Nov 18 earnings as AI capex (+527% y/y) rattles investors; buyback still suspended in quiet period",
+      "summary": "Tencent reported non-GAAP EPS of RMB 7.227 on RMB 207.34bn revenue on Nov 18, but the stock has fallen for eight consecutive sessions since, as capital expenditure surged 527% y/y to $12.2bn, prompting foreign investors to re-rate Tencent from a buyback-heavy cash cow (PE ~20) toward a growth/AI-spend story (PE 15-17). The company's buyback program remains suspended during its post-earnings quiet period, removing a technical support that had underpinned the stock earlier in the year.",
+      "category": "China/HK Tech",
+      "impact": "bearish",
+      "tickers": [
+        "0700.HK"
+      ],
+      "actionable": "Tencent's weakness is a company-specific valuation re-rating (AI-capex multiple compression, paused buyback), distinct from Monday's broader HSI/HSTech bounce -- this is the main reason 0700.HK may underperform 0981.HK/SMIC within the HK-tech sleeve even as the index-level backdrop improves.",
+      "sources": [
+        "https://inf.news/en/economy/a6b60c3eb968fcd5eaa76dc74897ce69.html",
+        "https://www.gurufocus.com/news/9207160/tencent-holdings-tcehy-posts-solid-earnings-but-shares-slide-amid-market-concerns",
+        "https://www.webdisclosure.com/press-release/merifund-capital-management-examines-tencents-q3-cloud-growth-and-ai-investment-challenges-i979vpEuwpd"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "Thailand moves to restrict mining-chemical exports to Myanmar, lifting US rare-earth names: MP +3-5.5%, USA Rare Earth flat-to-up",
+      "summary": "US rare-earth-linked stocks rose Monday as traders bet Thailand's planned restriction on mining-chemical exports to Myanmar could squeeze heavy rare-earth supply out of Myanmar's mines and favor non-China producers; MP Materials rose about 3% and USA Rare Earth held steady to slightly higher, while Critical Metals dipped. MP finished the prior week up 5.48% to $35.81, having swung as low as $33.04 mid-week on news of China extending its mineral export pause alongside looming US tariff hikes.",
+      "category": "Rare Earths",
+      "impact": "bullish",
+      "tickers": [
+        "MP",
+        "UUUU",
+        "USAR",
+        "REMX"
+      ],
+      "actionable": "This is a genuine non-China-supply catalyst (Myanmar chemical restriction) distinct from the China export-truce headlines already on the watchlist, reinforcing the case for keeping MP/USAR on watch for further upside if Thailand formalizes the restriction -- but the week's volatility (swinging from -8% to +5.5%) shows the rare-earth watchlist remains headline-driven and not yet in a stable uptrend.",
+      "sources": [
+        "https://247wallst.com/investing/2026/11/30/mp-materials-rises-3-as-thailand-moves-to-cut-off-mining-chemicals-to-myanmars-rare-earth-mines-critical-metals-dips-usa-rare-earth-holds-steady/",
+        "https://www.tradingview.com/news/stocktwits:af46a27d3094b:0-mp-crml-uuuu-usar-stocks-rise-overnight-retail-bets-thailand-s-myanmar-chemical-ban-could-tighten-rare-earth-supply/",
+        "https://finance.yahoo.com/markets/stocks/articles/usa-rare-earth-climbs-7-155604804.html"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "headline": "China-US tariff friction at lowest level since Jan 2025 per Chinese trade body, but the ~$60bn reciprocal tariff-cut package remains unfinalized until talks resume January",
+      "summary": "The China Council for the Promotion of International Trade said Monday that recent China-US progress has brought the impact of tariff measures on global trade friction to its lowest level since January 2025, following September's Xi-Trump summit and eighth round of bilateral trade consultations. However, the proposed ~$60bn package of reciprocal tariff cuts (including ~$17bn of US farm goods) has not been finalized, and both sides are set to resume talks only in January 2027, when the year-old tariff truce is due to expire.",
+      "category": "Geopolitics",
       "impact": "mixed",
-      "tickers": ["O39.SI", "D05.SI"],
-      "actionable": "The REIT sleeve's underperformance versus the STI (-14% vs +12% YTD) plus 7%+ yields at P/B lows is the kind of valuation gap the large cash pile exists to exploit -- worth screening CLAR/MIT/MPACT specifically for staged deployment if the yield/price-to-book gap persists into year-end.",
+      "tickers": [
+        "0981.HK",
+        "0700.HK",
+        "1810.HK"
+      ],
+      "actionable": "The de-escalation narrative is real but incomplete -- the actual tariff-cut package stays unresolved until the truce's January expiry, so the HK-tech sleeve's recent strength is still trading on sentiment/goodwill rather than a locked-in deal, leaving a binary re-escalation risk sitting exactly at the truce deadline.",
       "sources": [
-        "https://www.kucoin.com/news/flash/singapore-reits-rise-on-nov-25-2026-esr-reit-offers-11-32-yield",
-        "https://thekopinotes.com/articles/news/blue-chip-reits-singapore-pb-low-november-2026/"
+        "https://www.chinadaily.com.cn/a/202611/30/WS6b0d34a9e4b03ebf8519f707.html",
+        "https://www.bloomberg.com/news/articles/2026-11-25/china-us-set-for-new-chapter-of-trade-talks-ex-official-says",
+        "https://www.cnbc.com/2026/11/14/china-us-tariffs-xi-trump-meeting.html"
       ]
     },
     {
-      "date": "2026-11-28",
-      "headline": "Bitcoin ETF outflows hit a record $5.78B for November (8th straight down day); Fear & Greed Index drops further to 10 as BTC slips to ~$59,300 over the weekend",
-      "summary": "US spot Bitcoin ETFs recorded a net outflow of $389m on Nov 27 and a further $327.2m from BlackRock's IBIT alone on Nov 28, pushing the November total to a record $5.78bn net outflow (surpassing the prior record of $4.51bn set in June) across eight consecutive down days; IBIT alone accounts for $4.83bn (83%) of the month's redemptions. CoinMarketCap's Fear & Greed Index fell further to 10 on Nov 28 (from 12 on Nov 27), its 16th straight day below 25, while Bitcoin -- which trades 24/7 and did not participate in Friday's equity/metals rally -- slipped from Friday's $59,866 close to roughly $59,300 through the weekend per this dashboard's own price feed.",
+      "date": "2026-11-30",
+      "headline": "Trump Media's $883.5M convertible-note put deadline passes with outcome still unknown; company has ~$393M cash versus the full claim and most Bitcoin pledged",
+      "summary": "Monday 30 Nov was the deadline for Trump Media & Technology Group noteholders to put up to $883.5m of convertible notes back to the company at 100% of principal (0% coupon notes); the actual repurchase must complete within 10 business days. The company held only about $393.4m in cash/short-term investments against the maximum claim, with most of its Bitcoin treasury reportedly pledged, after already buying back $100m of notes this week to shrink the outstanding balance from $983.5m to $883.5m.",
+      "category": "Crypto",
+      "impact": "mixed",
+      "tickers": [
+        "DJT",
+        "BTC-USD"
+      ],
+      "actionable": "Not a direct holding, but the liquidity gap (cash covers under half the maximum claim) means a large noteholder exercise could force either a distressed Bitcoin sale or a dilutive financing within the next 10 business days -- a catalyst worth tracking as an idiosyncratic incremental BTC sell-pressure risk on top of crypto's already-fragile sentiment.",
+      "sources": [
+        "https://financefeeds.com/trump-media-put-day-883-5-million-notes/",
+        "https://coinpaper.com/39081/trump-media-faces-884-m-debt-deadline-as-djt-tries-to-protect-bitcoin-holdings",
+        "https://chaininsider.org/news/trump-media-repurchases-100-million-of-notes-debt-falls-to-883-million"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "headline": "Crypto Fear & Greed Index deepens further to 9/100 (16th-17th straight day of Extreme Fear) as Bitcoin trades near $58,000-59,300, partly on $6.8B Binance hack fallout",
+      "summary": "The Crypto Fear & Greed Index fell to 9 out of 100 as of the Dec 1 reading, extending a 16-17 day streak of Extreme Fear, with Bitcoin trading around $58,000-59,300 -- down from Friday's bounce level and well below its November high of $81,145. Sentiment has been weighed down by a reported $6.8bn Binance hack raising exchange-safety concerns, alongside continued fear of a December Fed hike and a record $5.78bn November net outflow from US spot Bitcoin ETFs.",
       "category": "Crypto",
       "impact": "bearish",
-      "tickers": ["BTC-USD"],
-      "actionable": "Crypto's continued bleed through the weekend (record ETF redemptions, deepening Fear & Greed extreme) is not a direct portfolio holding, but it is a useful cross-check against treating Friday's broad equity/metals/HK-tech rally as a genuine risk-on regime change -- the narrowest, most liquid 24/7 risk asset is still selling off while headline indices bounced.",
+      "tickers": [
+        "BTC-USD"
+      ],
+      "actionable": "Not a direct holding, but crypto's continued disconnection from Friday/Monday's equity-and-metals risk-on bounce -- now compounded by a fresh exchange-hack scare -- remains a useful real-time check against assuming a broad risk-on regime change is underway across the portfolio's other levered/beta-sensitive sleeves (silver miners, HK tech).",
       "sources": [
-        "https://www.kucoin.com/news/flash/us-bitcoin-spot-etf-sees-5-78b-net-outflow-in-november-highest-since-launch",
-        "https://news.bitcoin.com/bitcoin-etf/blackrock-leads-record-5-78b-bitcoin-etf-exodus-with-4-83b-exit/",
-        "https://wisevoter.com/world/2026/11/28/crypto-fear-index-extreme-fear-bitcoin-two-year-low"
+        "https://cryptonews.net/news/analytics/33823914/",
+        "https://cryptobriefing.com/bitcoin-below-june-lows-fear-index-9",
+        "https://menafn.com/1112039946/BTCUSD-Signal-3011-Bitcoin-At-Risk"
       ]
     }
   ]
