@@ -1,989 +1,977 @@
 {
-  "updated": "2026-12-01",
-  "asOf": "2026-12-01",
-  "note": "Tue 1 Dec 2026 07:03 SGT pre-Asia-open run. One genuine new session since the last brief: Monday 30 Nov closed for US/HK/SG cash equities (US closed ~05:00 SGT this morning), extending Friday's broad bounce -- S&P +0.65%, Nasdaq +1.45%, VIX -7.77% to 21.96 -- while credit (HY OAS 377bp, CCC ~1,417bp, both multi-year wides) has not confirmed the move and crypto deepened further into extreme fear (Fear & Greed 11/100, BTC -0.79% to ~$59,487). JP/KR index-level price-feed symbols (^N225, ^KS11) are still stamped Fri 27 Nov in data/.prices.json -- a vendor consolidation lag, not a holiday (re-verified via latestByExchange) -- so Japan/Korea macro commentary below is sourced from external reporting, not the authoritative price file, and flagged accordingly.",
-  "macro": {
-    "regime": "Hawkish Fed hiking into an overheating economy, with credit bifurcating and crypto in extreme fear even as equities extend a technical bounce",
-    "riskOnProb": 0.4,
-    "regimeScore": -18,
-    "asOf": "2026-12-01",
-    "narrative": "Monday 30 Nov's close extended Friday's bounce -- S&P +0.65% to 7344.73, Nasdaq +1.45% to 24479.21, Dow +0.10%, Russell +0.03%, VIX -7.77% to 21.96 (its first sub-22 close in weeks) -- even as the 10Y yield (~4.93-4.95%) and DXY (~104.3-104.6, near a 20-month high) kept climbing on near-certain Dec 9 Fed-hike pricing (CME FedWatch ~99%, with a 64% probability now assigned to a cumulative 50bp of tightening by the Jan 27 2027 meeting); the Fed remains in its pre-FOMC blackout, Waller's floated jumbo-hike framing the last word heard. Credit tells a more cautious story than equities: broad HY OAS closed Nov 26 at 377bp (widest since May 2025, +110bp in two months) and CCC OAS near 1,417bp, the CCC-BB gap the widest in three years -- the equity bounce is not yet confirmed by credit. Crypto, the one 24/7 market, deepened further into extreme fear (Fear & Greed 11/100, a 17th straight day below 25) with BTC ~$59,487 (-0.79% Mon per the price spine), ETH trading near $1,624-1,655 (down roughly 25% in November per multiple outlets, a ninth straight week of ETF outflows) and Solana ETFs logging a sixth straight week of net outflows -- none of the Fri-Mon equity/metals bounce has reached crypto. Nvidia's SEC accounting probe (over a 2025 change to geographic revenue disclosure that had masked Singapore-linked sales, previously near half of global revenue) knocked the stock down sharply intraday Friday, and the DOJ's review of the $12.9bn Hugging Face deal remains open -- fresh AI-sector regulatory overhangs layered on the existing capex-ROI debate. Geopolitically, OPEC+ rolled Q1 2027 quotas over as expected on Nov 29 but punted the full 2027 baseline decision to 6 June 2027 given Iraq's unresolved capacity dispute, while the Houthi Ras Tanura refinery attack (confirmed drone intercepts, no confirmed refinery damage) keeps a geopolitical premium in Brent (~$95-96) versus a softer WTI ($82.51, CL=F); and China's rare-earth export-curb suspension has been formally extended to 10 Jan 2027, the same date the US-China tariff truce cap (20% on China) now expires, just as Washington prepares fresh Section 301 tariffs on 16 trading partners to replace duties the Supreme Court struck down.",
-    "drivers": [
-      {
-        "factor": "Fed hiking into an overheating economy, now deep in blackout",
-        "read": "CME FedWatch prices a Dec 9 25bp hike at ~99% (fed funds target range to 4.00-4.25% from 3.75-4.00%), with markets now assigning a 64% probability to a cumulative 50bp of tightening by the 27 Jan 2027 meeting; Waller's floated jumbo-hike framing remains the last Fed voice heard before the pre-FOMC blackout",
-        "impact": "cautionary"
-      },
-      {
-        "factor": "Credit markets have not confirmed the equity bounce",
-        "read": "ICE BofA US HY OAS closed Nov 26 at 377bp, the widest since May 2025 (+110bp in two months from 266bp on Sept 21); CCC OAS reached ~1,417bp with the CCC-BB gap the widest in three years -- distress is bifurcated but deepening even as the S&P/Nasdaq extended Friday's bounce into Monday",
-        "impact": "cautionary"
-      },
-      {
-        "factor": "Crypto's extreme fear keeps deepening -- the clearest risk-appetite divergence",
-        "read": "Crypto Fear & Greed Index at 11/100 as of Nov 30, a 17th straight day below 25 (2026 already the most fearful year on record by day-count); BTC ~$59,487 (-0.79% Mon), ETH near $1,624-1,655 after a ~25% November drop with a ninth straight ETF-outflow week, Solana ETFs on a sixth straight outflow week -- none of the equity/metals bounce has reached crypto",
-        "impact": "cautionary"
-      },
-      {
-        "factor": "AI-sector regulatory overhang deepens (Nvidia SEC probe, DOJ Hugging Face review)",
-        "read": "Nvidia shares fell sharply intraday Friday after reports the SEC is probing a 2025 change to geographic revenue disclosure that had masked Singapore-linked sales (previously near half of global revenue); DOJ's review of the $12.9bn Hugging Face acquisition remains open -- a fresh overhang on top of the existing AI-capex-ROI debate even as hyperscaler 2027 capex guidance approaches $1.3tn",
-        "impact": "cautionary"
-      },
-      {
-        "factor": "Equities extended a genuine, broadening bounce into Monday",
-        "read": "S&P +0.65% to 7344.73, Nasdaq +1.45% to 24479.21 (helped by HK chip-stock stabilization spillover), Dow +0.10%, Russell +0.03%, VIX -7.77% to 21.96 -- its first sub-22 close in weeks -- continuing Friday's advancer-led rally, though breadth confirmation still lags",
-        "impact": "supportive"
-      },
-      {
-        "factor": "Oil/geopolitics: OPEC+ rollover and the Houthi premium both look like lower, not higher, near-term tail risk",
-        "read": "OPEC+'s Nov 29 Vienna meeting held Q1 2027 quotas flat and punted the full 2027 baseline decision to 6 June 2027 (Iraq disputes its MSC capacity rating), reducing near-term two-sided oil-supply surprise risk; the Houthi Ras Tanura refinery attack is confirmed (drone intercepts, no confirmed refinery damage), keeping Brent's premium (~$95-96) over WTI (CL=F $82.51, -0.69% Mon) intact but not escalating",
-        "impact": "mixed"
-      }
-    ],
-    "byAssetClass": [
-      {
-        "assetClass": "Equity",
-        "stance": "Neutral",
-        "pUp12m": 0.58,
-        "note": "Monday extended Friday's broad, advancer-led bounce (S&P +0.65%, Nasdaq +1.45%, VIX -7.77% to 21.96) but credit spreads (HY OAS 377bp, CCC ~1,417bp, both multi-year wides) and a still-hawkish, blackout-period Fed argue against reading this as a clean regime turn -- holds Neutral",
-        "tilt": 0
-      },
-      {
-        "assetClass": "Commodities",
-        "stance": "modest OW",
-        "pUp12m": 0.58,
-        "note": "Gold/silver gave back some of Friday's short-covering surge Monday (GLD -0.67%, SLV -1.52%) but the structural PBOC-buying and uranium-term-price (record ~$99/lb) theses are independent of the pullback; oil stays split -- Brent's Houthi/Ras-Tanura premium (~$95-96) vs a softer WTI ($82.51) post-OPEC+ rollover -- netting to a modest overweight on the metals leg's underlying momentum",
-        "tilt": 0.012
-      },
-      {
-        "assetClass": "Crypto",
-        "stance": "modest UW",
-        "pUp12m": 0.47,
-        "note": "Fear & Greed deepened to 11/100 (17th straight day of Extreme Fear); BTC -0.79% Monday to ~$59,487 while equities/metals extended their bounce, ETH down ~25% in November with a ninth straight ETF-outflow week, Solana on a sixth straight outflow week -- the sentiment divergence from risk assets elsewhere keeps widening, not narrowing",
-        "tilt": -0.012
-      },
-      {
-        "assetClass": "Bonds",
-        "stance": "modest UW",
-        "pUp12m": 0.49,
-        "note": "10Y yield holding near 4.93-4.95% with a Dec 9 25bp hike priced at ~99% (and a 50bp cumulative tail now at 64% odds by Jan 27 2027) -- a genuine, not transitory, headwind for duration, with the Fed's blackout period removing any near-term dovish surprise catalyst",
-        "tilt": -0.012
-      },
-      {
-        "assetClass": "USD/Cash",
-        "stance": "modest OW",
-        "pUp12m": 0.56,
-        "note": "DXY climbed to ~104.3-104.6 on Monday, approaching a 20-month high, on the combination of the hawkish Fed repricing and an AI-equity rally -- dollar strength and the risk-asset bounce have again proven complementary rather than offsetting this week",
-        "tilt": 0.012
-      }
-    ],
-    "sources": [
-      "https://247wallst.com/investing/2026/11/18/traders-now-see-a-95-chance-the-fed-hikes-rates-in-december/",
-      "https://finance.yahoo.com/economy/policy/articles/fed-guaranteed-hike-rates-december-210502171.html",
-      "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
-      "https://koreainvestinsights.substack.com/p/high-yield-crossed-350bp-the-damage",
-      "https://cryptonews.net/news/analytics/33823914/",
-      "https://www.thecoinrepublic.com/2026/11/29/crypto-market-fear-at-11-as-bitcoin-faces-key-december-test/",
-      "https://www.fxstreet.com/cryptocurrencies/news/ethereum-price-forecast-bitmine-faces-10b-loss-as-eth-etfs-outflows-top-3b-202611302048",
-      "https://www.tradingpedia.com/2026/11/30/solana-falters-as-etf-outflows-bearish-signals-persist/",
-      "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets",
-      "https://financefeeds.com/brent-crude-rises-above-96-as-middle-east-conflict-threatens-global-oil-flows/",
-      "https://www.agbi.com/oil-and-gas/2026/11/houthis-target-ras-tanura-refinery-and-red-sea-ports/",
-      "https://www.aljazeera.com/news/2026/11/25/trump-announces-new-trade-tariffs-which-countries-will-they-target",
-      "https://www.rinnovabili.net/policy-and-affairs/environmental-policies/chinese-rare-earth-exports-trump-xi-truce/",
-      "https://www.thestandard.com.hk/finance/article/350008/Hong-Kong-shares-close-higher-on-Novembers-last-trading-day",
-      "https://www.koreatimes.co.kr/world/20261121/nvidias-accounting-is-focus-of-us-sec-investigation-sources-say",
-      "https://tech-insider.org/doj-scrutinizes-nvidia-hugging-face-12-9b-deal-2026/",
-      "https://finscans.com/news/2026/11/30/us-dollar-index-rallies-to-10415-as-markets-await-key-jobs",
-      "https://discoveryalert.com/analysis/uranium-market-outlook-term-price-november-2026/",
-      "https://www.fxempire.com/forecasts/article/copper-uranium-and-lithium-price-forecast-rebounds-face-resistance-1648450"
-    ]
-  },
-  "calls": [
-    {
-      "ticker": "SPY",
-      "name": "S&P 500 ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.52,
-      "pUp3m": 0.54,
-      "pUp12m": 0.59,
-      "ev1m": 0.004,
-      "ev3m": 0.014,
-      "ev12m": 0.056,
-      "drivers": [
-        "Monday 30 Nov extended Friday's bounce: S&P +0.65% to 7344.73 (via ^GSPC), VIX down another 7.77% to 21.96, its first sub-22 close in weeks",
-        "Dec 9 Fed hike priced ~99% (CME FedWatch), with a 64% chance of a cumulative 50bp of tightening by 27 Jan 2027 -- the hawkish backdrop driving the earlier selloff is unresolved",
-        "Credit has not confirmed the equity move: broad HY OAS at 377bp (widest since May 2025) and CCC OAS ~1,417bp",
-        "Nvidia's SEC accounting probe and the open DOJ Hugging Face review are fresh mega-cap-weighted overhangs layered on an unresolved AI-capex-ROI debate"
-      ],
-      "confidence": 0.5
-    },
-    {
-      "ticker": "QQQ",
-      "name": "Nasdaq-100 ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.49,
-      "pUp3m": 0.51,
-      "pUp12m": 0.57,
-      "ev1m": 0,
-      "ev3m": 0.01,
-      "ev12m": 0.052,
-      "drivers": [
-        "Nasdaq +1.45% Monday to 24479.21 (via ^IXIC), the stronger follow-through than the broader market, partly HK-chip-rally spillover into US tech sentiment",
-        "Nvidia SEC accounting probe (Singapore revenue-disclosure change) and DOJ's open review of the $12.9bn Hugging Face deal are direct index-weight overhangs",
-        "Hyperscaler 2027 capex guidance approaching $1.3tn keeps the AI-buildout bull case alive, but bond investors are explicitly weighing heavy AI issuance against weaker free cash flow",
-        "Dec 9 Fed-hike pricing (~99%) and the pre-FOMC blackout leave no near-term dovish catalyst to offset tech's rate sensitivity"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "IWM",
-      "name": "Russell 2000 ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.47,
-      "pUp3m": 0.49,
-      "pUp12m": 0.54,
-      "ev1m": -0.002,
-      "ev3m": 0.004,
-      "ev12m": 0.042,
-      "drivers": [
-        "Russell barely advanced Monday (+0.03% to 2751.26 via ^RUT), lagging the large-cap bounce",
-        "Small caps are the segment most exposed to CCC-tier credit stress (OAS ~1,417bp, CCC-BB gap widest in 3 years)",
-        "Higher financing-cost sensitivity to the near-certain Dec 9 hike and the floated 50bp tail",
-        "Domestic-demand-driven names still benefit if labor/confidence data (due this week) holds up"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "EFA",
-      "name": "MSCI EAFE ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.51,
-      "pUp3m": 0.53,
-      "pUp12m": 0.58,
-      "ev1m": 0.002,
-      "ev3m": 0.014,
-      "ev12m": 0.058,
-      "drivers": [
-        "EU, Japan, Switzerland and Norway are all named among the 16 trading partners facing new Section 301 tariffs meant to replace the duties the Supreme Court struck down",
-        "Lower direct AI-capex/Nvidia-specific exposure than US tech-heavy indices continues to support relative rotation appeal",
-        "ECB and BOJ remain on separate policy cycles from the Fed, reducing direct Dec-9-hike sensitivity",
-        "Benefits if credit-driven US equity softness triggers further rotation away from mega-cap concentration"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "EEM",
-      "name": "MSCI Emerging Markets ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.44,
-      "pUp3m": 0.48,
-      "pUp12m": 0.53,
-      "ev1m": -0.006,
-      "ev3m": 0.006,
-      "ev12m": 0.042,
-      "drivers": [
-        "New Section 301 tariff list directly names China, India, Taiwan, Korea, Vietnam, Thailand, Malaysia, Indonesia, Bangladesh and Cambodia -- a broad EM-weighted hit list",
-        "China's new tariff cap (20%) and its rare-earth export-curb suspension both now expire the same date, 10 Jan 2027, concentrating EM-China risk around a single cliff-edge",
-        "DXY near a 20-month high (~104.3-104.6) is a fresh headwind for dollar-sensitive EM flows",
-        "Rare-earth truce extension to 10 Jan 2027 is near-term supportive for China-linked names specifically"
-      ],
-      "confidence": 0.38
-    },
-    {
-      "ticker": "VGK",
-      "name": "FTSE Europe ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.5,
-      "pUp3m": 0.53,
-      "pUp12m": 0.58,
-      "ev1m": 0.002,
-      "ev3m": 0.015,
-      "ev12m": 0.058,
-      "drivers": [
-        "EU is explicitly among the 16 partners facing new Section 301 tariffs -- a fresh, direct headwind",
-        "Minimal AI-capex/Nvidia-specific exposure vs US indices continues to support relative rotation appeal",
-        "ECB on a separate cycle from the Fed reduces direct Dec-9-hike sensitivity",
-        "Brent's geopolitical premium (~$95-96) vs softer WTI is a mild net import-cost headwind for European energy-importers"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "EWJ",
-      "name": "MSCI Japan ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.47,
-      "pUp3m": 0.5,
-      "pUp12m": 0.55,
-      "ev1m": -0.002,
-      "ev3m": 0.008,
-      "ev12m": 0.045,
-      "drivers": [
-        "Price feed still shows Nikkei's last printed close as Fri 27 Nov (+2.11% to 58711.11 via ^N225) -- Japan is a session behind at this run's data cutoff",
-        "Japan is named among the 16 new Section 301 tariff targets, a fresh headwind",
-        "BOJ policy path remains a swing factor for yen and US-Japan rate-differential-driven flows",
-        "Chip-sector-adjacent Japanese names could see some read-through from the HK semiconductor stabilization rally"
-      ],
-      "confidence": 0.38
-    },
-    {
-      "ticker": "INDA",
-      "name": "MSCI India ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.5,
-      "pUp3m": 0.52,
-      "pUp12m": 0.58,
-      "ev1m": 0.001,
-      "ev3m": 0.013,
-      "ev12m": 0.055,
-      "drivers": [
-        "India named among the new 16-partner Section 301 tariff targets, a fresh headwind to the domestic-demand-insulation thesis",
-        "Still largely insulated from the AI-capex-unwind/Nvidia-specific regulatory overhang itself",
-        "Not a direct party to the Taiwan-China or Middle East geopolitical tail risks",
-        "Softer WTI ($82.51) is a modest net import-cost relief even as Brent holds its geopolitical premium"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "FXI",
-      "name": "FTSE China 50 ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.48,
-      "pUp3m": 0.51,
-      "pUp12m": 0.55,
-      "ev1m": -0.001,
-      "ev3m": 0.009,
-      "ev12m": 0.048,
-      "drivers": [
-        "China named in the new Section 301 tariff wave but capped at 20% under the existing truce, which now expires 10 Jan 2027",
-        "China's rare-earth export-curb suspension confirmed extended to the same 10 Jan 2027 date -- supportive near-term but concentrates two separate cliff-edges on one day",
-        "HK chip-sector stabilization rally continued: Hang Seng closed Monday +0.92% at 22,902.43 per external reporting (the price spine's own ^HSI series is still stamped Fri 27 Nov)",
-        "SEC/DOJ scrutiny of Nvidia is an indirect read-through risk for China-exposed AI-supply-chain names"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "MTUM",
-      "name": "MSCI USA Momentum Factor ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.45,
-      "pUp3m": 0.47,
-      "pUp12m": 0.53,
-      "ev1m": -0.005,
-      "ev3m": 0.003,
-      "ev12m": 0.04,
-      "drivers": [
-        "Heavily loaded into AI/mega-cap momentum names now whipsawing on the Nvidia SEC-probe and DOJ-Hugging-Face headlines",
-        "Momentum factors are typically first to de-lever when hedge funds reduce risk amid widening credit spreads",
-        "Benefited from Monday's broad bounce but that bounce is itself unconfirmed by credit",
-        "Rotation commentary continues to favor financials/industrials/staples over momentum-heavy tech"
-      ],
-      "confidence": 0.38
-    },
-    {
-      "ticker": "QUAL",
-      "name": "MSCI USA Quality Factor ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.53,
-      "pUp3m": 0.55,
-      "pUp12m": 0.6,
-      "ev1m": 0.004,
-      "ev3m": 0.018,
-      "ev12m": 0.062,
-      "drivers": [
-        "Defensive balance-sheet quality tilt benefits in a credit-bifurcation/hawkish-Fed regime (HY OAS 377bp, CCC OAS ~1,417bp)",
-        "Less exposed to the CCC-tier blowout than speculative-grade issuers",
-        "Quality typically outperforms during hedge-fund de-risking episodes",
-        "Still carries AI mega-cap exposure, so not fully insulated from the Nvidia-specific regulatory overhang"
-      ],
-      "confidence": 0.44
-    },
-    {
-      "ticker": "USMV",
-      "name": "MSCI USA Min Volatility Factor ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.55,
-      "pUp3m": 0.55,
-      "pUp12m": 0.59,
-      "ev1m": 0.005,
-      "ev3m": 0.017,
-      "ev12m": 0.055,
-      "drivers": [
-        "VIX fell to 21.96 Monday but remains above pre-crash norms, still favoring a low-vol tilt",
-        "Direct beneficiary of the ongoing defensive rotation amid credit-spread widening and Fed-hike uncertainty",
-        "Utilities/staples/healthcare overweight aligns with reported hedge-fund defensive positioning",
-        "Low direct beta to the Nvidia-specific SEC/DOJ overhang"
-      ],
-      "confidence": 0.48
-    },
-    {
-      "ticker": "VLUE",
-      "name": "MSCI USA Value Factor ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.53,
-      "pUp3m": 0.55,
-      "pUp12m": 0.6,
-      "ev1m": 0.005,
-      "ev3m": 0.018,
-      "ev12m": 0.06,
-      "drivers": [
-        "Direct beneficiary of the reported rotation into financials/industrials away from momentum-heavy tech",
-        "Underweight AI-capex-sensitive growth names reduces exposure to the Nvidia SEC/DOJ overhang",
-        "Energy-value names face a mixed signal: XLE equities have risen five straight sessions even as WTI/USO eased",
-        "Strong underlying GDP data supports the cyclical-value complex even amid the hawkish-Fed backdrop"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "XLK",
-      "name": "Technology Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.46,
-      "pUp3m": 0.48,
-      "pUp12m": 0.55,
-      "ev1m": -0.003,
-      "ev3m": 0.007,
-      "ev12m": 0.048,
-      "drivers": [
-        "Nvidia's SEC accounting probe (Singapore revenue-disclosure change) and the open DOJ Hugging Face antitrust review are direct sector-weight overhangs",
-        "New Section 301 tariffs on Taiwan, Korea, Japan and China add fresh semiconductor-supply-chain uncertainty",
-        "HK chip-stock stabilization rally provided some read-through support into Monday's session",
-        "Hyperscaler capex guidance (~$1.3tn for 2027) keeps the structural bull case intact even as near-term sentiment is shaky"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "SMH",
-      "name": "VanEck Semiconductor ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.46,
-      "pUp3m": 0.47,
-      "pUp12m": 0.54,
-      "ev1m": -0.004,
-      "ev3m": 0.005,
-      "ev12m": 0.045,
-      "drivers": [
-        "Nvidia is the single largest index weight and is now facing an SEC accounting probe directly tied to its revenue-reporting practices",
-        "New tariffs directly target Taiwan and Korea, core semiconductor-supply-chain jurisdictions",
-        "DOJ's Hugging Face review remains open, adding to the regulatory cloud over the sector's largest name",
-        "Extremely high realized volatility argues for wide dispersion around the midpoint estimate"
-      ],
-      "confidence": 0.33
-    },
-    {
-      "ticker": "XLF",
-      "name": "Financial Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.55,
-      "pUp3m": 0.56,
-      "pUp12m": 0.61,
-      "ev1m": 0.006,
-      "ev3m": 0.02,
-      "ev12m": 0.066,
-      "drivers": [
-        "Explicit rotation beneficiary as capital moves away from momentum-heavy tech toward financials/industrials",
-        "Higher-for-longer Fed stance (near-certain Dec 9 hike, 64% odds of a cumulative 50bp by Jan 27 2027) can support deposit/loan spread economics",
-        "Credit stress remains concentrated in CCC-tier/non-bank credit (OAS ~1,417bp), not systemic bank balance sheets",
-        "Strong underlying GDP/labor backdrop continues to support bank credit-quality and NIM fundamentals"
-      ],
-      "confidence": 0.48
-    },
-    {
-      "ticker": "XLE",
-      "name": "Energy Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.5,
-      "pUp3m": 0.51,
-      "pUp12m": 0.56,
-      "ev1m": 0.002,
-      "ev3m": 0.01,
-      "ev12m": 0.045,
-      "drivers": [
-        "XLE rose +0.89% Monday to $62.22, its fifth straight gain since 23 Nov, even as WTI eased to $82.51 (CL=F, -0.69%)",
-        "OPEC+'s 29 Nov meeting held Q1 2027 quotas flat and punted the full 2027 baseline decision to 6 June 2027, lowering near-term supply-surprise risk",
-        "Houthi strikes on Saudi Arabia's Ras Tanura refinery are confirmed (drone intercepts reported, no confirmed refinery damage), keeping Brent's geopolitical premium (~$95-96) live for upstream-heavy E&P names in the index",
-        "IEA's flagged ~1.7mb/d Q4 global surplus remains the key bearish anchor specifically for WTI-linked names"
-      ],
-      "confidence": 0.46
-    },
-    {
-      "ticker": "XLV",
-      "name": "Health Care Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.53,
-      "pUp3m": 0.54,
-      "pUp12m": 0.59,
-      "ev1m": 0.004,
-      "ev3m": 0.016,
-      "ev12m": 0.056,
-      "drivers": [
-        "Classic defensive-rotation beneficiary amid credit-spread widening and Fed-hike-size uncertainty",
-        "Low direct exposure to AI-capex, new tariffs, or the Nvidia SEC/DOJ overhangs",
-        "Benefits from reported hedge-fund defensive repositioning into staples/healthcare/utilities",
-        "Limited sensitivity to the Dec 9 FOMC decision relative to cyclicals"
-      ],
-      "confidence": 0.45
-    },
-    {
-      "ticker": "XLI",
-      "name": "Industrial Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.53,
-      "pUp3m": 0.55,
-      "pUp12m": 0.6,
-      "ev1m": 0.004,
-      "ev3m": 0.019,
-      "ev12m": 0.064,
-      "drivers": [
-        "Explicit rotation beneficiary alongside financials as capital moves away from momentum/tech",
-        "Strong underlying GDP backdrop supports the domestic-capex/industrial-demand thesis",
-        "New Section 301 tariffs add input-cost and trade-policy uncertainty for manufacturers reliant on the 16 named partners",
-        "AI-datacenter buildout (hyperscaler capex approaching $1.3tn for 2027) still supports power/infrastructure capex demand"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "XLU",
-      "name": "Utilities Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.52,
-      "pUp3m": 0.53,
-      "pUp12m": 0.58,
-      "ev1m": 0.004,
-      "ev3m": 0.015,
-      "ev12m": 0.055,
-      "drivers": [
-        "AI-datacenter power-demand theme remains structurally supportive independent of weekly volatility",
-        "10Y yield near 4.93-4.95% is a headwind to the sector's bond-proxy valuation",
-        "Defensive-rotation beneficiary alongside staples/healthcare per reported positioning",
-        "Record uranium term pricing (~$99/lb) is a secondary tailwind for utilities with nuclear exposure"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "XLP",
-      "name": "Consumer Staples Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.55,
-      "pUp3m": 0.55,
-      "pUp12m": 0.58,
-      "ev1m": 0.005,
-      "ev3m": 0.016,
-      "ev12m": 0.054,
-      "drivers": [
-        "Reported hedge-fund positioning in staples remains near historical highs",
-        "Classic defensive beneficiary of the credit-bifurcation/hawkish-Fed backdrop",
-        "Low beta to the Dec 9 FOMC decision and to credit-spread widening",
-        "Already-crowded positioning caps further near-term relative upside"
-      ],
-      "confidence": 0.48
-    },
-    {
-      "ticker": "XLY",
-      "name": "Consumer Discretionary Select Sector",
-      "assetClass": "Equity",
-      "pUp1m": 0.51,
-      "pUp3m": 0.52,
-      "pUp12m": 0.57,
-      "ev1m": 0.002,
-      "ev3m": 0.013,
-      "ev12m": 0.054,
-      "drivers": [
-        "Named rotation beneficiary alongside financials/industrials in recent sell-side commentary",
-        "New Section 301 tariffs are a fresh cost-pass-through risk for import-reliant retailers",
-        "Consumer-sentiment and labor data due later this week (NFP, UoM sentiment) are the next swing factors",
-        "Softer WTI ($82.51) is a modest relief for discretionary-spending power via gasoline costs"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "GLD",
-      "name": "SPDR Gold Shares",
-      "assetClass": "Commodities",
-      "pUp1m": 0.54,
-      "pUp3m": 0.56,
-      "pUp12m": 0.62,
-      "ev1m": 0.009,
-      "ev3m": 0.024,
-      "ev12m": 0.075,
-      "drivers": [
-        "GLD fell -0.67% Monday to $332.15, giving back part of Friday's +2.12% short-covering bounce; gold futures (GC=F) held firmer, +0.37% to $3653.20",
-        "Rising 10Y yield (~4.93-4.95%) and DXY near a 20-month high remain headwinds to a sustained rally",
-        "China's PBOC bought 25.8 tonnes in October, its biggest monthly add in three years -- a structural buying thesis independent of weekly price action",
-        "Needs to hold gains through the Dec 9 FOMC before reading last week's bounce as more than a relief rally"
-      ],
-      "confidence": 0.48
-    },
-    {
-      "ticker": "SLV",
-      "name": "iShares Silver Trust",
-      "assetClass": "Commodities",
-      "pUp1m": 0.5,
-      "pUp3m": 0.53,
-      "pUp12m": 0.59,
-      "ev1m": 0.011,
-      "ev3m": 0.026,
-      "ev12m": 0.08,
-      "drivers": [
-        "SLV fell -1.52% Monday to $38.80, giving back part of Friday's +6.20% short-covering bounce off a 15-month low",
-        "Still well below the January peak; the gold-silver ratio remains elevated versus cycle-peak levels",
-        "Highest-beta leg of the metals complex, sensitive to any renewed dollar/yield strength",
-        "GDX/SILJ/SLVP miners all pulled back modestly Monday (-1.5%, -0.7%, -0.9% respectively) after Friday's sharp surge, consistent with a cooling-off rather than a reversal"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "DBC",
-      "name": "Invesco DB Commodity Index ETF",
-      "assetClass": "Commodities",
-      "pUp1m": 0.48,
-      "pUp3m": 0.49,
-      "pUp12m": 0.54,
-      "ev1m": -0.001,
-      "ev3m": 0.007,
-      "ev12m": 0.042,
-      "drivers": [
-        "Oil leg stays split by benchmark: WTI (CL=F) $82.51 (-0.69% Mon) vs Brent holding a Houthi/Ras-Tanura premium near $95-96, nets close to flat for the oil-weighted sleeve",
-        "Precious-metals components pulled back Monday after Friday's sharpest one-day move of the cycle -- a cooling-off, not yet a reversal",
-        "OPEC+'s 29 Nov rollover (quotas flat, 2027 baseline punted to June) lowers near-term surprise risk for the energy sleeve",
-        "Copper has fallen >14% in Q4 2026 on weak China demand, a drag on the industrial-metals component of the basket"
-      ],
-      "confidence": 0.38
-    },
-    {
-      "ticker": "USO",
-      "name": "United States Oil Fund",
-      "assetClass": "Commodities",
-      "pUp1m": 0.45,
-      "pUp3m": 0.46,
-      "pUp12m": 0.5,
-      "ev1m": -0.003,
-      "ev3m": 0,
-      "ev12m": 0.02,
-      "drivers": [
-        "WTI (CL=F) eased to $82.51 Monday (-0.69%), continuing to drift down from the $83.68 local peak hit 25 Nov",
-        "OPEC+'s 29 Nov Vienna meeting held Q1 2027 quotas flat and punted the full 2027 baseline decision to 6 June 2027, with Iraq's capacity dispute still unresolved",
-        "IEA still flags a ~1.7mb/d Q4 global supply surplus, the key bearish anchor specifically for WTI",
-        "The Houthi-driven geopolitical premium remains concentrated in Brent, which USO's WTI-tracking does not capture"
-      ],
-      "confidence": 0.44
-    },
-    {
-      "ticker": "URA",
-      "name": "Global X Uranium ETF",
-      "assetClass": "Commodities",
-      "pUp1m": 0.51,
-      "pUp3m": 0.53,
-      "pUp12m": 0.58,
-      "ev1m": 0.002,
-      "ev3m": 0.014,
-      "ev12m": 0.058,
-      "drivers": [
-        "TradeTech's long-term uranium price reached a nominal record near $99/lb (17 Nov) against a spot price around $90/lb -- the underlying commodity is firm",
-        "Reported externally (not in the price spine) at ~$29.84 Monday, +2.3% on the day, but still down over 40% from its 52-week high -- a sharp equity derating despite firm spot/term prices",
-        "AI-datacenter power-demand thesis remains structurally supportive and largely decoupled from the Nvidia-specific/AI-capex-unwind headline risk",
-        "No fresh adverse supply or policy news identified this cycle; treat as thematic carry given the equity/commodity divergence"
-      ],
-      "confidence": 0.32
-    },
-    {
-      "ticker": "COPX",
-      "name": "Global X Copper Miners ETF",
-      "assetClass": "Commodities",
-      "pUp1m": 0.46,
-      "pUp3m": 0.49,
-      "pUp12m": 0.54,
-      "ev1m": -0.004,
-      "ev3m": 0.004,
-      "ev12m": 0.04,
-      "drivers": [
-        "Copper price has fallen more than 14% in Q4 2026, with most of the drop in November, trading near $5.50/lb on weak China demand per sector reporting",
-        "Electrification/datacenter buildout demand remains a longer-run offsetting theme",
-        "China demand uncertainty is tied to the same tariff/rare-earth truce fragility that now shares a 10 Jan 2027 expiry date",
-        "Strong US GDP data is a modest incremental positive for global-growth-sensitive industrial metals, but the China-demand drag currently dominates"
-      ],
-      "confidence": 0.32
-    },
-    {
-      "ticker": "DBA",
-      "name": "Invesco DB Agriculture ETF",
-      "assetClass": "Commodities",
-      "pUp1m": 0.49,
-      "pUp3m": 0.5,
-      "pUp12m": 0.53,
-      "ev1m": -0.001,
-      "ev3m": 0.004,
-      "ev12m": 0.032,
-      "drivers": [
-        "Chinese soybean/farm purchases remain near multi-year lows despite earlier Busan trade pledges",
-        "The China tariff-truce cap and rare-earth truce extension both now expire 10 Jan 2027, keeping agriculture-trade-policy risk concentrated around that date",
-        "No major weather/supply shock identified in this research window",
-        "Hot underlying core-inflation readings are a modest tailwind to broad ag-price momentum"
-      ],
-      "confidence": 0.32
-    },
-    {
-      "ticker": "BTC-USD",
-      "name": "Bitcoin",
-      "assetClass": "Crypto",
-      "pUp1m": 0.42,
-      "pUp3m": 0.45,
-      "pUp12m": 0.53,
-      "ev1m": -0.017,
-      "ev3m": -0.002,
-      "ev12m": 0.065,
-      "drivers": [
-        "BTC fell -0.79% Monday to $59,487.34 per the price spine, confirming non-participation in the equity/metals bounce for a third straight session",
-        "Crypto Fear & Greed Index at 11/100 as of Nov 30, a 17th straight day below 25 -- among the most persistent extreme-fear stretches on record",
-        "November's spot-Bitcoin-ETF outflows were a confirmed monthly record (~$5.78bn, BlackRock's IBIT the largest contributor) per prior research, with no reversal signal identified this cycle",
-        "High correlation to the broader hawkish-Fed/AI-regulatory-overhang complex that the equity bounce has not resolved"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "ETH-USD",
-      "name": "Ethereum",
-      "assetClass": "Crypto",
-      "pUp1m": 0.4,
-      "pUp3m": 0.43,
-      "pUp12m": 0.51,
-      "ev1m": -0.022,
-      "ev3m": -0.008,
-      "ev12m": 0.05,
-      "drivers": [
-        "ETH trading near $1,624-1,655 as of 30 Nov per multiple news outlets (not in the authoritative price file), down roughly 25% over November",
-        "US spot ETH ETFs logged a ninth consecutive week of net outflows (~$286.7m most recent week, >$3bn cumulative over nine weeks), led by BlackRock's ETHA",
-        "Crypto-wide Fear & Greed at 11/100 -- sentiment has not turned even as equities/metals extended their bounce",
-        "Higher beta than BTC to the same rate/AI-regulatory-overhang drivers, with weaker relative resilience this cycle"
-      ],
-      "confidence": 0.35
-    },
-    {
-      "ticker": "SOL-USD",
-      "name": "Solana",
-      "assetClass": "Crypto",
-      "pUp1m": 0.41,
-      "pUp3m": 0.44,
-      "pUp12m": 0.51,
-      "ev1m": -0.02,
-      "ev3m": -0.006,
-      "ev12m": 0.045,
-      "drivers": [
-        "Spot Solana ETFs have logged a sixth straight week of net outflows (~$197.4m cumulative), with the most recent week still negative (~$3.95m) per sector reporting",
-        "No Solana-specific catalyst identified in this research window",
-        "High-beta altcoin proxy to the same BTC/ETH extreme-fear dynamics (Fear & Greed 11/100)",
-        "Typically amplifies both downside and relief moves in BTC/ETH; BTC's continued non-participation in the equity bounce suggests limited near-term relief for SOL"
-      ],
-      "confidence": 0.3
-    },
-    {
-      "ticker": "TLT",
-      "name": "iShares 20+ Year Treasury Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.44,
-      "pUp3m": 0.46,
-      "pUp12m": 0.51,
-      "ev1m": -0.009,
-      "ev3m": -0.004,
-      "ev12m": 0.015,
-      "drivers": [
-        "10Y yield holding near 4.93-4.95%, close to a cycle high, as the dollar also strengthened toward a 20-month peak -- not a duration-friendly combination",
-        "Dec 9 hike priced at ~99% with a 64% chance of a cumulative 50bp of tightening by 27 Jan 2027 -- Waller's floated jumbo-hike framing is the last word before the Fed's blackout",
-        "Growth-scare safe-haven bids could reappear if credit stress (CCC OAS ~1,417bp) spreads toward BB/B tier, a partial offsetting factor",
-        "High duration keeps dispersion wide around the midpoint given the blackout-period information vacuum into Dec 9"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "IEF",
-      "name": "iShares 7-10 Year Treasury Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.47,
-      "pUp3m": 0.49,
-      "pUp12m": 0.53,
-      "ev1m": -0.004,
-      "ev3m": 0,
-      "ev12m": 0.022,
-      "drivers": [
-        "Belly less exposed than the long end to the Dec hike-size debate, with the Fed's blackout period removing further verbal-repricing risk until the decision itself",
-        "10Y yield near 4.93-4.95% is a modest, reconfirmed headwind",
-        "Could benefit from a safe-haven bid if CCC-tier credit stress (OAS ~1,417bp) spreads to BB/B-tier issuers",
-        "Hot underlying core-inflation readings complicate the longer-run disinflation-anchor case for intermediate yields"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "SHY",
-      "name": "iShares 1-3 Year Treasury Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.57,
-      "pUp3m": 0.59,
-      "pUp12m": 0.64,
-      "ev1m": 0.002,
-      "ev3m": 0.007,
-      "ev12m": 0.029,
-      "drivers": [
-        "Front-end yields already largely price the near-certain Dec 9 hike, limiting further downside even with the floated 50bp tail",
-        "Low duration makes it the natural parking spot amid credit-spread widening and crypto's extreme-fear backdrop",
-        "Coupon carry provides a steady positive-return floor regardless of the exact Fed hike size",
-        "Least sensitive instrument in the universe to the current cross-currents"
-      ],
-      "confidence": 0.52
-    },
-    {
-      "ticker": "TIP",
-      "name": "iShares TIPS Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.5,
-      "pUp3m": 0.51,
-      "pUp12m": 0.56,
-      "ev1m": 0,
-      "ev3m": 0.006,
-      "ev12m": 0.035,
-      "drivers": [
-        "Underlying core-inflation readings remain elevated, supportive of breakevens and inflation-linked carry",
-        "New Section 301 tariffs on 16 partners add further near-term inflation-pass-through risk",
-        "A hawkish Fed response (and the floated 50bp tail) pressures real yields, a partial offsetting headwind",
-        "Net effect skews modestly favorable given the persistence of the hotter inflation backdrop"
-      ],
-      "confidence": 0.4
-    },
-    {
-      "ticker": "LQD",
-      "name": "iShares iBoxx IG Corporate Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.5,
-      "pUp3m": 0.51,
-      "pUp12m": 0.55,
-      "ev1m": -0.001,
-      "ev3m": 0.006,
-      "ev12m": 0.038,
-      "drivers": [
-        "IG spreads remain contained even as CCC-tier spreads blew out to ~1,417bp -- the bifurcated credit market is deepening, not narrowing",
-        "Strong underlying GDP/labor data supports issuer fundamentals despite the hawkish-rate overhang",
-        "Rate-duration headwind from Dec-hike repricing persists on the 10Y",
-        "Quality tilt benefits if the rotation away from speculative AI-adjacent credit continues"
-      ],
-      "confidence": 0.44
-    },
-    {
-      "ticker": "HYG",
-      "name": "iShares iBoxx HY Corporate Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.4,
-      "pUp3m": 0.43,
-      "pUp12m": 0.5,
-      "ev1m": -0.01,
-      "ev3m": -0.004,
-      "ev12m": 0.022,
-      "drivers": [
-        "Broad HY OAS closed at 377bp on 26 Nov, the widest since May 2025, up 110bp in two months",
-        "CCC OAS reached ~1,417bp with the CCC-BB gap the widest in three years -- distress deepening, not stabilizing",
-        "New Section 301 tariff wave adds a fresh idiosyncratic risk for tariff-exposed HY issuers",
-        "Credit's continued refusal to rally alongside the equity recovery remains the key cautionary signal for this instrument"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "EMB",
-      "name": "iShares JPMorgan USD EM Bond ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.45,
-      "pUp3m": 0.47,
-      "pUp12m": 0.53,
-      "ev1m": -0.006,
-      "ev3m": 0.002,
-      "ev12m": 0.036,
-      "drivers": [
-        "DXY strength (near a 20-month high) is a direct headwind to USD-denominated EM debt",
-        "New Section 301 tariffs target several EM-heavy issuers (China, India, Vietnam, Indonesia, Thailand, Malaysia, Bangladesh)",
-        "China's tariff-cap and rare-earth-truce both now expire on the same 10 Jan 2027 date, a concentrated EM-geopolitical tail-risk marker",
-        "Still offers attractive carry relative to US IG given current spread levels"
-      ],
-      "confidence": 0.33
-    },
-    {
-      "ticker": "BND",
-      "name": "Vanguard Total Bond Market ETF",
-      "assetClass": "Bonds",
-      "pUp1m": 0.48,
-      "pUp3m": 0.49,
-      "pUp12m": 0.53,
-      "ev1m": -0.003,
-      "ev3m": 0.002,
-      "ev12m": 0.03,
-      "drivers": [
-        "Blended duration/credit exposure nets the TLT-style hike-risk headwind against LQD-style quality-credit stability",
-        "Broad diversification dilutes the acute CCC-tier credit stress (~1,417bp) concentrated in speculative names",
-        "10Y yield near 4.93-4.95% remains a modest aggregate headwind",
-        "Hot underlying core-inflation readings complicate the disinflation-anchor case despite periodic yield relief"
-      ],
-      "confidence": 0.42
-    }
+ "updated": "2026-12-02",
+ "asOf": "2026-12-02",
+ "note": "Wed 2 Dec 2026 07:03 SGT pre-Asia-open run. Genuine new session: Tuesday 1 Dec closed for US cash equities with a sharp AI/semiconductor-led risk-on reversal (S&P +0.81%, Nasdaq +1.31%, VIX -12.30% to 19.26, its first sub-20 close since Nov 13) even as the 10Y pushed back above 5% and the Dec 9 Fed hike stayed ~96-99% priced -- riskOnProb lifted to 0.52 (regimeScore +6) from yesterday's 0.40/-18, a genuine regime shift toward risk-on, though credit (HY OAS ~368bp, CCC ~1,409bp) confirms only tentatively and crypto (Fear & Greed ~12) has not participated. China's new rare-earth/magnet export controls took effect Dec 1, re-rating the ex-China miner basket (MP +5.63%, Lynas +2.88%, UUUU +7.61%). HK/SG cash equities' Tuesday closes are in the price spine; Nikkei/KOSPI are still a session behind (Monday 30 Nov), a normal vendor-consolidation lag.",
+ "macro": {
+  "regime": "Risk-on AI/tech rebound and vol collapse colliding with a near-certain Dec-9 Fed hike, a 10Y back above 5% and a 20-month-high dollar",
+  "riskOnProb": 0.52,
+  "regimeScore": 6,
+  "asOf": "2026-12-02",
+  "narrative": "Tuesday 1 Dec delivered a sharp risk-appetite reversal even into a tightening Fed: the S&P rose +0.81% to 7404.20, the Nasdaq +1.31% to 24800.05 and VIX collapsed -12.30% to 19.26, its first sub-20 close since Nov 13, led by a semiconductor/AI rebound (SOX +3.5%, AMD ~+8%, Broadcom/Micron ~+6%, Palantir ~+7%). The move came despite hotter data that hardened the hawkish backdrop: ISM Manufacturing printed 55.4 (vs 55.0 est, prev 55.5) and JOLTS openings jumped to 7.74M (vs 7.44M est) -- pushing the 10Y yield back above 5% (~5.07%) and the DXY to ~104.7, its highest since March 2025, with CME FedWatch still pricing a Dec 9 25bp hike at ~96-99% and a small 50bp tail. Credit eased modestly off its wides but stays elevated (ICE BofA HY OAS ~368bp, CCC ~1,409bp), confirming the equity bounce only tentatively. Crypto remains the laggard in Extreme Fear (Fear & Greed ~12, up from 9) after a ~23% November for Bitcoin -- its worst month since June 2022 -- with nine straight BTC-ETF and ten straight ETH-ETF outflow sessions (~$6.2bn out in November), though BTC reclaimed ~$60k. Geopolitically, China's sweeping new rare-earth/magnet export controls took effect Dec 1 (licensing on foreign-made magnets with >=0.1% Chinese heavy-rare-earth content, plus bans on refining/magnet technology and overseas labor), re-rating ex-China miners (MP +5.63%, Lynas +2.88%, Energy Fuels +7.61%) while the crude complex decoupled (WTI +4.77% to $86.33 on near-term tightness vs Brent -3.83% to $92.00 amid an IEA-flagged Q4 supply surplus and stalled OPEC+ baseline talks).",
+  "drivers": [
+   {
+    "factor": "Fed near-certain to hike Dec 9 into firm data",
+    "read": "ISM Manufacturing 55.4 (vs 55.0) and JOLTS 7.74M (vs 7.44M) both beat on Dec 1, keeping CME FedWatch's Dec 9 25bp-hike odds ~96-99% (target to 4.00-4.25%) with a small 50bp tail; the Fed stays in pre-FOMC blackout",
+    "impact": "cautionary"
+   },
+   {
+    "factor": "10Y back above 5% and dollar at a 20-month high",
+    "read": "The 10Y yield pushed back above 5% (~5.07%) and DXY rose to ~104.7, its strongest since March 2025, on the strong-data/hawkish-Fed mix -- restrictive for duration, EM and rate-sensitive sectors even as equities rallied",
+    "impact": "cautionary"
+   },
+   {
+    "factor": "AI/semiconductor rebound drove a broad risk-on reversal and vol collapse",
+    "read": "SOX +3.5%, with AMD ~+8%, Broadcom/Micron ~+6%, Palantir ~+7%; VIX fell -12.30% to 19.26, its first sub-20 close since Nov 13 -- risk appetite revived sharply after a brutal November",
+    "impact": "supportive"
+   },
+   {
+    "factor": "Credit easing off its wides but not fully confirming",
+    "read": "ICE BofA US HY OAS near 368bp and CCC near 1,409bp as of late November -- off the Nov 25 CCC peak (~1,417bp) but still more than double early-2025 lows; narrowing with risk assets, yet distress in the lowest tier remains elevated",
+    "impact": "mixed"
+   },
+   {
+    "factor": "China's new rare-earth/magnet export controls took effect Dec 1",
+    "read": "New licensing on foreign-made magnets containing >=0.1% Chinese heavy rare earths plus outright bans on refining/magnet technology transfer and overseas Chinese labor; a direct supply-chain risk that re-rated ex-China miners (MP +5.63%, Lynas +2.88%, Energy Fuels +7.61%)",
+    "impact": "mixed"
+   },
+   {
+    "factor": "Crypto still the risk-appetite laggard despite a bounce",
+    "read": "Crypto Fear & Greed ~12 (Extreme Fear, up from 9); nine straight BTC-ETF and ten straight ETH-ETF outflow days (~$6.2bn out in November) after Bitcoin's ~23% drop (worst month since June 2022), though BTC reclaimed ~$60k near $59,906",
+    "impact": "cautionary"
+   }
   ],
-  "callsNote": "Tue 1 Dec 2026 SGT pre-Asia-open run. Genuinely refreshed from Monday 30 Nov's close (not a re-stamp): all 40 universe tickers repriced off the authoritative price spine where covered. Key developments baked in: Nvidia SEC accounting probe (Singapore revenue-disclosure masking) and the open DOJ Hugging Face review are fresh AI-sector overhangs; credit spreads (HY OAS 377bp, CCC ~1,417bp) remain multi-year wide and have not confirmed the Fri-Mon equity bounce; crypto (BTC/ETH/SOL) deepened further into extreme fear (Fear & Greed 11/100) even as equities/metals extended their bounce; OPEC+ rolled Q1 2027 quotas over and punted the full 2027 baseline to 6 Jun 2027; new Section 301 tariffs on 16 partners and China's rare-earth truce extension both now cluster around a 10 Jan 2027 cliff-edge.",
-  "rareEarthCalls": [
-    {
-      "ticker": "MP",
-      "name": "MP Materials Corp",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.54,
-      "pUp3m": 0.56,
-      "pUp12m": 0.63,
-      "ev1m": 0.006,
-      "ev3m": 0.026,
-      "ev12m": 0.098,
-      "drivers": [
-        "MP rose +3.71% Monday to $37.14 per the price spine, recovering the prior week's choppy range",
-        "DoD's $110/kg NdPr price floor and 7,000 MT/year, 10-year purchase commitment remains the long-run structural thesis, unchanged this cycle",
-        "China's rare-earth export-curb suspension extension to 10 Jan 2027 reduces near-term scarcity/urgency pricing even as it preserves the long-run ex-China diversification case",
-        "Direct beneficiary if the China truce (tariff cap and rare-earth suspension both expiring 10 Jan 2027) breaks down at that date"
-      ],
-      "confidence": 0.48
-    },
-    {
-      "ticker": "LYC.AX",
-      "name": "Lynas Rare Earths Ltd",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.53,
-      "pUp3m": 0.55,
-      "pUp12m": 0.61,
-      "ev1m": 0.005,
-      "ev3m": 0.024,
-      "ev12m": 0.088,
-      "drivers": [
-        "LYC.AX rose +1.99% Monday to A$13.87 per the price spine",
-        "Signed a 4-year, $96m DoD agreement at the same $110/kg NdPr minimum price floor as MP Materials",
-        "Pentagon reset/renegotiated terms earlier in 2026 underscore continued US government backing",
-        "Exposed to AUD/USD and Australia-China relations as a secondary risk factor, alongside the 10 Jan 2027 China-truce cliff-edge shared with the rest of the basket"
-      ],
-      "confidence": 0.42
-    },
-    {
-      "ticker": "UUUU",
-      "name": "Energy Fuels Inc",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.52,
-      "pUp3m": 0.54,
-      "pUp12m": 0.59,
-      "ev1m": 0.005,
-      "ev3m": 0.019,
-      "ev12m": 0.068,
-      "drivers": [
-        "UUUU rose +3.50% Monday to $5.91 per the price spine, continuing to outperform the broader rare-earth basket",
-        "Announced plans (23 Nov) to produce roughly one million pounds of finished uranium concentrate at its White Mesa Mill from Dec 2026 through Q1 2027, diversifying into the uranium ramp alongside its rare-earth optionality",
-        "Benefits thematically from the US critical-minerals de-risking push alongside MP and Lynas",
-        "Uranium/vanadium co-exposure dilutes the pure rare-earth re-rate thesis but adds an independent demand driver as uranium term prices hit a record ~$99/lb"
-      ],
-      "confidence": 0.33
-    },
-    {
-      "ticker": "USAR",
-      "name": "USA Rare Earth Inc",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.49,
-      "pUp3m": 0.51,
-      "pUp12m": 0.56,
-      "ev1m": 0,
-      "ev3m": 0.01,
-      "ev12m": 0.05,
-      "drivers": [
-        "No fresh company-specific news identified this cycle beyond the previously-reported Brazilian mine acquisition expanding ex-China feedstock sourcing",
-        "Early-stage producer status gives higher beta to the same ex-China policy-support thematic as MP/Lynas, both up and down",
-        "Shares the basket-wide 10 Jan 2027 China-truce cliff-edge risk",
-        "Smaller-cap/early-revenue profile increases estimation uncertainty; kept near pUp≈0.5 given the lack of new verifiable catalysts"
-      ],
-      "confidence": 0.26
-    },
-    {
-      "ticker": "NEO.TO",
-      "name": "Neo Performance Materials",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.5,
-      "pUp3m": 0.51,
-      "pUp12m": 0.55,
-      "ev1m": 0,
-      "ev3m": 0.008,
-      "ev12m": 0.045,
-      "drivers": [
-        "No company-specific news identified in this research window",
-        "Processing/magnet-making exposure thematically benefits from the Western supply-chain diversification push",
-        "Shares the same China-truce-extension and DoD-backing context as MP/Lynas without a verified name-specific catalyst",
-        "Low-confidence estimate; kept near pUp≈0.5 given the absence of fresh sourcing"
-      ],
-      "confidence": 0.24
-    },
-    {
-      "ticker": "ILU.AX",
-      "name": "Iluka Resources",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.5,
-      "pUp3m": 0.51,
-      "pUp12m": 0.55,
-      "ev1m": 0,
-      "ev3m": 0.008,
-      "ev12m": 0.044,
-      "drivers": [
-        "No company-specific DoD/government-contract news identified this cycle",
-        "Australian rare-earth refinery project remains aligned with the Western ex-China diversification trend",
-        "Mineral-sands base business adds diversification away from pure rare-earth price sensitivity",
-        "Low-confidence estimate given limited current sourcing; kept near pUp≈0.5"
-      ],
-      "confidence": 0.24
-    },
-    {
-      "ticker": "6680.HK",
-      "name": "JL MAG Rare-Earth Co (China incumbent)",
-      "assetClass": "Equity/Materials",
-      "pUp1m": 0.5,
-      "pUp3m": 0.5,
-      "pUp12m": 0.53,
-      "ev1m": 0,
-      "ev3m": 0.006,
-      "ev12m": 0.035,
-      "drivers": [
-        "China's rare-earth export-curb suspension extension to 10 Jan 2027 preserves its incumbent ~70% mining/~90% processing position for now",
-        "Counter-bet to ex-China names: benefits if Beijing retains leverage and the truce holds past 10 Jan 2027",
-        "HK's broader chip/industrials stabilization rally (Hang Seng +0.92% Monday per external reporting) is a mild positive read-across for China industrial equities generally",
-        "Faces concentrated downside risk at the 10 Jan 2027 cliff-edge, where both the tariff cap and the rare-earth truce expire on the same date"
-      ],
-      "confidence": 0.3
-    },
-    {
-      "ticker": "REMX",
-      "name": "VanEck Rare Earth and Strategic Metals ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.52,
-      "pUp3m": 0.54,
-      "pUp12m": 0.59,
-      "ev1m": 0.004,
-      "ev3m": 0.019,
-      "ev12m": 0.072,
-      "drivers": [
-        "Basket benefits from the DoD's $110/kg NdPr price floor set with both MP Materials and Lynas",
-        "China's export-curb suspension extended to 10 Jan 2027 reduces near-term supply-shock risk but also dulls the ex-China scarcity premium in the interim",
-        "New Section 301 tariffs on 16 partners add fresh cross-currents for the basket's China-exposed constituents",
-        "Thematic ETF carries China-exposed constituents too, partially diluting the pure ex-China re-rate thesis"
-      ],
-      "confidence": 0.38
-    },
-    {
-      "ticker": "REXC",
-      "name": "Range Rare Earth & Critical Minerals ETF",
-      "assetClass": "Equity",
-      "pUp1m": 0.51,
-      "pUp3m": 0.52,
-      "pUp12m": 0.57,
-      "ev1m": 0.003,
-      "ev3m": 0.016,
-      "ev12m": 0.065,
-      "drivers": [
-        "Same DoD price-floor and China-truce-extension backdrop as REMX supports the ex-China thematic",
-        "Narrower, more concentrated ex-China mandate than REMX gives higher sensitivity to MP/Lynas/USAR-specific moves",
-        "No fund-specific news identified this cycle; estimate leans on sector-wide drivers",
-        "Low trading liquidity typical of niche thematic ETFs adds estimation uncertainty"
-      ],
-      "confidence": 0.28
-    }
+  "byAssetClass": [
+   {
+    "assetClass": "Equity",
+    "stance": "modest OW",
+    "pUp12m": 0.6,
+    "note": "Dec 1 delivered a genuine, AI-led risk-on reversal (S&P +0.81%, Nasdaq +1.31%, VIX -12.30% to sub-20) with credit spreads easing off their wides; the hawkish Dec-9 Fed and 10Y>5% cap the upside but the vol collapse and breadth of the semis rebound tilt to a modest overweight",
+    "tilt": 0.012
+   },
+   {
+    "assetClass": "Commodities",
+    "stance": "modest OW",
+    "pUp12m": 0.57,
+    "note": "Structural gold/silver (central-bank buying, debasement) and uranium term-price theses persist; crude decoupled (WTI +4.77% on near-term backwardation vs Brent -3.83% on an IEA Q4-surplus call), and China's Dec-1 rare-earth controls add a hard supply bid to the critical-minerals leg",
+    "tilt": 0.012
+   },
+   {
+    "assetClass": "Crypto",
+    "stance": "modest UW",
+    "pUp12m": 0.48,
+    "note": "Still in Extreme Fear (F&G ~12) with nine/ten straight BTC/ETH ETF-outflow sessions and a ~23% November drawdown; BTC's reclaim of $60k is a tentative bounce, not a trend turn, and crypto has not participated in the equity/metals risk-on",
+    "tilt": -0.012
+   },
+   {
+    "assetClass": "Bonds",
+    "stance": "UW",
+    "pUp12m": 0.46,
+    "note": "The 10Y broke back above 5% (~5.07%) on strong ISM/JOLTS with a near-certain Dec-9 hike and a 20-month-high dollar -- a firm, not transitory, headwind for duration; the Fed's blackout removes any near-term dovish catalyst",
+    "tilt": -0.02
+   },
+   {
+    "assetClass": "USD/Cash",
+    "stance": "modest OW",
+    "pUp12m": 0.56,
+    "note": "DXY rose to ~104.7, its highest since March 2025, as hotter data and the hawkish Dec-9 repricing reinforced dollar strength; cash/short rates yield ~4%+ with the hiking path intact",
+    "tilt": 0.012
+   }
+  ],
+  "sources": [
+   "https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html",
+   "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
+   "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
+   "https://www.gurufocus.com/news/9233591/nvidia-nvda-leads-ai-stock-rebound-as-major-indexes-rally",
+   "https://crypto.news/bitcoin-rebounds-december-1-etf-outflows/",
+   "https://www.csis.org/analysis/chinas-new-rare-earth-and-magnet-restrictions-threaten-us-defense-supply-chains",
+   "https://www.tradingpedia.com/2026/12/01/wti-slips-as-supply-outlook-shifts-and-opec-talks-stall/"
   ]
+ },
+ "calls": [
+  {
+   "ticker": "SPY",
+   "name": "S&P 500 ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.55,
+   "pUp3m": 0.56,
+   "pUp12m": 0.6,
+   "ev1m": 0.006,
+   "ev3m": 0.016,
+   "ev12m": 0.058,
+   "drivers": [
+    "^GSPC closed +0.81% to 7404.20 Tue Dec 1, reclaiming the 7400 handle on an AI-led, breadth-widening rally after a brutal November",
+    "VIX collapsed -12.30% to 19.26, its first sub-20 close since Nov 13 -- a sharp de-risking of the near-term vol premium",
+    "Hotter ISM (55.4) and JOLTS (7.74M) keep a Dec-9 hike ~96-99% priced and the 10Y back above 5%, capping multiple expansion",
+    "HY OAS easing to ~368bp from the May-2025-wide 377bp gives the equity bounce tentative credit confirmation"
+   ],
+   "confidence": 0.5
+  },
+  {
+   "ticker": "QQQ",
+   "name": "Nasdaq-100 ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.56,
+   "pUp3m": 0.57,
+   "pUp12m": 0.62,
+   "ev1m": 0.008,
+   "ev3m": 0.018,
+   "ev12m": 0.066,
+   "drivers": [
+    "^IXIC +1.31% to 24800.05 Tue, outperforming on a semiconductor/AI rebound (SOX +3.5%, AMD ~+8%, Broadcom/Micron ~+6%)",
+    "Mega-cap AI capex (hyperscaler 2027 guidance near $1.3tn) remains the structural bull case driving index-weight leadership",
+    "Rate sensitivity is the key risk: the 10Y back above 5% and a near-certain Dec-9 hike weigh on long-duration tech multiples",
+    "Momentum has re-engaged after November's drawdown, but the move is concentrated in a handful of AI names rather than broad"
+   ],
+   "confidence": 0.47
+  },
+  {
+   "ticker": "IWM",
+   "name": "Russell 2000 ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.5,
+   "pUp3m": 0.52,
+   "pUp12m": 0.56,
+   "ev1m": 0.001,
+   "ev3m": 0.01,
+   "ev12m": 0.046,
+   "drivers": [
+    "^RUT +0.54% to 2766.06 Tue, lagging the large-cap/tech-led tape on the session",
+    "Small caps are the most exposed to the 10Y pushing back above 5% via higher floating-rate debt-service costs",
+    "Still-elevated CCC OAS (~1,409bp) signals persistent stress in the lowest-quality balance sheets that populate the index",
+    "A Dec-9 hike and higher-for-longer guidance remove the rate-relief catalyst small caps most need"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "EFA",
+   "name": "MSCI EAFE ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.5,
+   "pUp3m": 0.52,
+   "pUp12m": 0.56,
+   "ev1m": 0.0,
+   "ev3m": 0.009,
+   "ev12m": 0.044,
+   "drivers": [
+    "Developed-ex-US equities face a direct FX headwind as DXY hit ~104.7, its strongest since March 2025",
+    "Japan (Nikkei +2.32% Mon) and Europe have participated in the global risk-on, but dollar strength erodes unhedged USD returns",
+    "Relative valuations remain cheaper than the US, supporting the 12m case even as near-term FX drag dominates",
+    "BoJ normalization and a weak yen (USD/JPY ~160) complicate the Japan component's translation into USD terms"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "EEM",
+   "name": "MSCI Emerging Markets ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.49,
+   "pUp3m": 0.51,
+   "pUp12m": 0.55,
+   "ev1m": -0.001,
+   "ev3m": 0.008,
+   "ev12m": 0.042,
+   "drivers": [
+    "A 20-month-high dollar and a 10Y back above 5% are the classic twin headwinds for EM equity and FX",
+    "KOSPI's +6.21% Mon surge (to 5221.17) shows pockets of powerful idiosyncratic strength in the Korea/AI-supply-chain complex",
+    "China weight is a drag: HK tech fell Tue (Tencent -2.56%, SMIC -4.31%, Xiaomi -3.97%) and new rare-earth controls add trade-tension risk",
+    "A near-certain Fed hike keeps the near-term macro tilt against EM despite attractive longer-run valuations"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "VGK",
+   "name": "FTSE Europe ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.5,
+   "pUp3m": 0.51,
+   "pUp12m": 0.55,
+   "ev1m": 0.0,
+   "ev3m": 0.008,
+   "ev12m": 0.043,
+   "drivers": [
+    "European equities rode the global risk-on but see unhedged USD returns eroded by DXY at a 20-month high",
+    "The ECB is further along its easing cycle than the Fed, a relative policy support for European duration-sensitive sectors",
+    "Cheaper valuations vs US underpin the 12m case; near-term the strong dollar dominates",
+    "Exposure to global industrials/luxury leaves it sensitive to China demand amid fresh export-control tensions"
+   ],
+   "confidence": 0.38
+  },
+  {
+   "ticker": "EWJ",
+   "name": "Japan ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.51,
+   "pUp3m": 0.52,
+   "pUp12m": 0.56,
+   "ev1m": 0.002,
+   "ev3m": 0.01,
+   "ev12m": 0.044,
+   "drivers": [
+    "Nikkei +2.32% Mon to 60070.75 (price feed a session behind), riding the global AI/semis rebound via Japan's chip-equipment names",
+    "A very weak yen (USD/JPY ~160) flatters local earnings but cuts unhedged USD-denominated returns for EWJ holders",
+    "BoJ normalization path is the swing factor -- any hawkish shift would strengthen the yen and hit exporter earnings",
+    "Japan remains a favored developed-market reflation play, supporting the 12m tilt"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "INDA",
+   "name": "India ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.51,
+   "pUp3m": 0.53,
+   "pUp12m": 0.58,
+   "ev1m": 0.002,
+   "ev3m": 0.012,
+   "ev12m": 0.05,
+   "drivers": [
+    "India remains the structural EM growth story with domestic demand relatively insulated from US-China trade frictions",
+    "Strong-dollar/high-US-yield backdrop is a near-term portfolio-flow headwind for all EM including India",
+    "Rich valuations temper the near-term risk/reward even as the long-run earnings-growth case stays intact",
+    "Lower direct exposure to China's rare-earth controls than North-Asian EM peers is a relative positive"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "FXI",
+   "name": "China Large-Cap ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.49,
+   "pUp3m": 0.51,
+   "pUp12m": 0.54,
+   "ev1m": -0.001,
+   "ev3m": 0.007,
+   "ev12m": 0.04,
+   "drivers": [
+    "HK tech fell Tue (Tencent -2.56%, SMIC -4.31%, Xiaomi -3.97%) even as Hang Seng rose +0.92% Mon to 22902.43",
+    "China's sweeping new rare-earth/magnet export controls effective Dec 1 raise the odds of renewed US-China trade escalation",
+    "Policy-stimulus hopes and cheap valuations underpin a longer-run case, but near-term tech-sector weakness dominates",
+    "A strong dollar and high US yields pressure Chinese-equity portfolio flows"
+   ],
+   "confidence": 0.37
+  },
+  {
+   "ticker": "MTUM",
+   "name": "Momentum Factor ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.54,
+   "pUp3m": 0.55,
+   "pUp12m": 0.59,
+   "ev1m": 0.005,
+   "ev3m": 0.014,
+   "ev12m": 0.054,
+   "drivers": [
+    "The AI/semis-led rebound re-engages momentum, which is heavily weighted to the leadership names that drove Tue's +0.81% S&P gain",
+    "VIX collapse to sub-20 supports trend-following positioning after November's volatility shakeout",
+    "Momentum carries concentration risk if the narrow AI leadership reverses on rate or capex-ROI headlines",
+    "A near-certain Dec-9 hike and 10Y>5% are the main risks to the momentum cohort's rate-sensitive composition"
+   ],
+   "confidence": 0.43
+  },
+  {
+   "ticker": "QUAL",
+   "name": "Quality Factor ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.54,
+   "pUp3m": 0.55,
+   "pUp12m": 0.59,
+   "ev1m": 0.005,
+   "ev3m": 0.014,
+   "ev12m": 0.054,
+   "drivers": [
+    "High-quality, strong-balance-sheet names are favored in a higher-for-longer rate regime with the 10Y above 5%",
+    "Quality overlaps with the mega-cap AI leaders that drove the Dec-1 rally, aiding near-term performance",
+    "Elevated CCC spreads (~1,409bp) reinforce the premium for strong free-cash-flow generators over leveraged peers",
+    "Defensive quality tilt offers relative resilience if the AI-led bounce fades"
+   ],
+   "confidence": 0.45
+  },
+  {
+   "ticker": "USMV",
+   "name": "Min Volatility ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.52,
+   "pUp3m": 0.53,
+   "pUp12m": 0.56,
+   "ev1m": 0.003,
+   "ev3m": 0.01,
+   "ev12m": 0.044,
+   "drivers": [
+    "The VIX collapse to 19.26 reduces the near-term premium on explicit low-vol exposure as risk appetite revives",
+    "Min-vol tilts toward rate-sensitive defensives (staples, utilities) that face a headwind from the 10Y back above 5%",
+    "Offers downside cushion if the still-hawkish Fed and credit stress reassert after the risk-on bounce",
+    "Lags in a sharp AI/beta-led rally like Dec 1's"
+   ],
+   "confidence": 0.42
+  },
+  {
+   "ticker": "VLUE",
+   "name": "Value Factor ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.5,
+   "pUp3m": 0.52,
+   "pUp12m": 0.56,
+   "ev1m": 0.001,
+   "ev3m": 0.009,
+   "ev12m": 0.045,
+   "drivers": [
+    "Value lagged the growth/AI-led Dec-1 rally but carries financials/energy weight that benefits from higher yields and firmer WTI",
+    "Higher-for-longer rates and a steep curve favor value's financials tilt via net-interest-margin support",
+    "Cheaper relative valuations give a longer-run mean-reversion case if AI leadership narrows",
+    "Energy exposure cuts both ways given the WTI/Brent decoupling and IEA-flagged supply surplus"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "XLK",
+   "name": "Technology Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.56,
+   "pUp3m": 0.57,
+   "pUp12m": 0.61,
+   "ev1m": 0.008,
+   "ev3m": 0.017,
+   "ev12m": 0.062,
+   "drivers": [
+    "Tech led Tue's tape as AI sentiment rebounded hard (SOX +3.5%, Broadcom ~+6%)",
+    "Hyperscaler 2027 capex nearing $1.3tn sustains the structural software/hardware demand backdrop",
+    "The 10Y back above 5% is the principal valuation headwind for the sector's long-duration cash flows",
+    "AI-capex-ROI skepticism remains an overhang that could cap the rebound if macro data stays hot"
+   ],
+   "confidence": 0.46
+  },
+  {
+   "ticker": "SMH",
+   "name": "Semiconductor ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.57,
+   "pUp3m": 0.58,
+   "pUp12m": 0.62,
+   "ev1m": 0.009,
+   "ev3m": 0.019,
+   "ev12m": 0.066,
+   "drivers": [
+    "SOX surged ~3.5% Tue leading the market, with AMD ~+8%, Micron ~+6%",
+    "Semis are the purest beta on the AI-infrastructure buildout and the clearest beneficiary of renewed risk appetite",
+    "High cyclicality and valuation make the group the most exposed to any AI-capex-digestion or rate shock",
+    "China's new export controls add a supply-chain/geopolitical wildcard for chip materials and equipment"
+   ],
+   "confidence": 0.44
+  },
+  {
+   "ticker": "XLF",
+   "name": "Financials Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.53,
+   "pUp3m": 0.54,
+   "pUp12m": 0.58,
+   "ev1m": 0.004,
+   "ev3m": 0.012,
+   "ev12m": 0.05,
+   "drivers": [
+    "A 10Y back above 5% and a steeper curve support bank net-interest margins",
+    "Firm labor data (JOLTS 7.74M) and easing HY spreads (~368bp) reduce near-term credit-loss fears",
+    "Still-elevated CCC spreads (~1,409bp) flag lingering tail risk in leveraged-lending and credit books",
+    "A Dec-9 hike keeps funding costs high; the net effect on NIM vs deposit competition is the swing factor"
+   ],
+   "confidence": 0.43
+  },
+  {
+   "ticker": "XLE",
+   "name": "Energy Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.51,
+   "pUp3m": 0.52,
+   "pUp12m": 0.55,
+   "ev1m": 0.002,
+   "ev3m": 0.009,
+   "ev12m": 0.04,
+   "drivers": [
+    "WTI jumped +4.77% to $86.33 Tue on near-term tightness and a steeply backwardated curve, a tailwind for US producers",
+    "Brent fell -3.83% to $92.00 on an IEA-flagged Q4 supply surplus and stalled OPEC+ baseline talks -- a bearish long-run signal",
+    "The WTI/Brent decoupling leaves sector direction unusually two-sided near term",
+    "High shareholder yields (buybacks/dividends) underpin the sector in a higher-rate world"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "XLV",
+   "name": "Health Care Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.52,
+   "pUp3m": 0.53,
+   "pUp12m": 0.57,
+   "ev1m": 0.003,
+   "ev3m": 0.011,
+   "ev12m": 0.048,
+   "drivers": [
+    "Defensive healthcare offers relative stability if the AI-led risk-on fades into the Dec-9 Fed decision",
+    "The sector lagged Tue's beta-led rally, leaving relative-value appeal after November's volatility",
+    "Policy/drug-pricing headlines remain an idiosyncratic overhang on the group",
+    "Lower rate sensitivity than other defensives like utilities and staples amid the 10Y>5% backdrop"
+   ],
+   "confidence": 0.42
+  },
+  {
+   "ticker": "XLI",
+   "name": "Industrials Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.52,
+   "pUp3m": 0.54,
+   "pUp12m": 0.58,
+   "ev1m": 0.003,
+   "ev3m": 0.012,
+   "ev12m": 0.05,
+   "drivers": [
+    "ISM Manufacturing at 55.4 (11th straight month of expansion) signals a resilient industrial demand backdrop",
+    "AI-infrastructure/datacenter/power buildout spills into industrial capex names",
+    "A strong dollar is a headwind for multinational industrials' overseas earnings translation",
+    "China's rare-earth/magnet controls raise input-cost and supply risk for motor/magnet-dependent manufacturers"
+   ],
+   "confidence": 0.42
+  },
+  {
+   "ticker": "XLU",
+   "name": "Utilities Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.5,
+   "pUp3m": 0.51,
+   "pUp12m": 0.55,
+   "ev1m": 0.0,
+   "ev3m": 0.008,
+   "ev12m": 0.042,
+   "drivers": [
+    "The 10Y pushing back above 5% is a direct valuation headwind for this bond-proxy sector",
+    "AI/datacenter power-demand growth remains a structural multi-year tailwind for electricity providers",
+    "Defensive characteristics help if the Dec-1 risk-on bounce reverses",
+    "Rate-sensitivity vs power-demand growth is the central tug-of-war for the group"
+   ],
+   "confidence": 0.41
+  },
+  {
+   "ticker": "XLP",
+   "name": "Consumer Staples Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.51,
+   "pUp3m": 0.52,
+   "pUp12m": 0.55,
+   "ev1m": 0.001,
+   "ev3m": 0.009,
+   "ev12m": 0.042,
+   "drivers": [
+    "Defensive staples offer ballast against a still-hawkish Fed and elevated credit spreads",
+    "As a bond-proxy the group faces a headwind from the 10Y back above 5%",
+    "Lagged Tue's beta rally, leaving relative-value appeal after a weak November",
+    "A strong dollar weighs on the large multinational consumer names' overseas earnings"
+   ],
+   "confidence": 0.41
+  },
+  {
+   "ticker": "XLY",
+   "name": "Consumer Discretionary Sector ETF",
+   "assetClass": "Equity",
+   "pUp1m": 0.52,
+   "pUp3m": 0.53,
+   "pUp12m": 0.57,
+   "ev1m": 0.003,
+   "ev3m": 0.011,
+   "ev12m": 0.048,
+   "drivers": [
+    "Firm labor data (JOLTS 7.74M, low claims) supports the consumer-spending backdrop into the holiday season",
+    "Rate-sensitivity via big-ticket/autos is a headwind with the 10Y above 5% and a Dec-9 hike coming",
+    "Mega-cap internet/retail weights link the sector to the broader AI/tech sentiment that drove Tue's rally",
+    "Higher-for-longer rates pressure lower-income consumer segments despite a resilient aggregate labor market"
+   ],
+   "confidence": 0.41
+  },
+  {
+   "ticker": "GLD",
+   "name": "Gold ETF",
+   "assetClass": "Commodities",
+   "pUp1m": 0.53,
+   "pUp3m": 0.55,
+   "pUp12m": 0.6,
+   "ev1m": 0.004,
+   "ev3m": 0.015,
+   "ev12m": 0.058,
+   "drivers": [
+    "GLD slipped -0.46% to $330.62 Tue (GC=F -0.92% to $3632) as a 20-month-high dollar and 10Y>5% pressured the metal near term",
+    "Structural central-bank buying and fiscal-debasement demand remain the durable multi-year bid",
+    "Real yields rising with the 10Y above 5% are the key near-term headwind to the price",
+    "Gold's resilience near record levels despite dollar strength signals robust underlying demand"
+   ],
+   "confidence": 0.45
+  },
+  {
+   "ticker": "SLV",
+   "name": "Silver ETF",
+   "assetClass": "Commodities",
+   "pUp1m": 0.53,
+   "pUp3m": 0.55,
+   "pUp12m": 0.6,
+   "ev1m": 0.005,
+   "ev3m": 0.016,
+   "ev12m": 0.062,
+   "drivers": [
+    "SLV rose +0.57% to $39.02 Tue (SI=F +1.08% to $43.38), outperforming gold on the session",
+    "Industrial demand (solar, electronics) adds a cyclical leg that benefits from the AI/semis and risk-on rebound",
+    "Higher beta than gold means sharper swings in both directions around the dollar and rate path",
+    "Persistent physical tightness themes continue to underpin the structural case"
+   ],
+   "confidence": 0.43
+  },
+  {
+   "ticker": "DBC",
+   "name": "Commodity Index ETF",
+   "assetClass": "Commodities",
+   "pUp1m": 0.52,
+   "pUp3m": 0.53,
+   "pUp12m": 0.56,
+   "ev1m": 0.002,
+   "ev3m": 0.01,
+   "ev12m": 0.044,
+   "drivers": [
+    "Energy-heavy basket caught between a +4.77% WTI surge and a -3.83% Brent drop Tue, muting the net move",
+    "An IEA-flagged Q4 oil-supply surplus caps the energy leg's upside",
+    "Metals strength (gold/silver/copper) and critical-minerals tightness provide an offsetting bid",
+    "A strong dollar is a general headwind for dollar-denominated commodities"
+   ],
+   "confidence": 0.38
+  },
+  {
+   "ticker": "USO",
+   "name": "US Oil Fund (WTI)",
+   "assetClass": "Commodities",
+   "pUp1m": 0.51,
+   "pUp3m": 0.51,
+   "pUp12m": 0.53,
+   "ev1m": 0.002,
+   "ev3m": 0.006,
+   "ev12m": 0.028,
+   "drivers": [
+    "WTI (CL=F) jumped +4.77% to $86.33 Tue on near-term tightness and a steeply backwardated curve",
+    "Backwardation is a positive roll-yield tailwind for the fund but reflects a market expecting lower long-term prices",
+    "IEA projects a global supply surplus from Q4 2026, a structural cap on sustained upside",
+    "Stalled OPEC+ baseline talks (Iraq capacity dispute) and shipping-lane risks keep supply two-sided"
+   ],
+   "confidence": 0.37
+  },
+  {
+   "ticker": "URA",
+   "name": "Uranium ETF",
+   "assetClass": "Commodities",
+   "pUp1m": 0.55,
+   "pUp3m": 0.56,
+   "pUp12m": 0.62,
+   "ev1m": 0.007,
+   "ev3m": 0.017,
+   "ev12m": 0.07,
+   "drivers": [
+    "Record-high uranium term prices (~$99/lb area) and nuclear-newbuild/SMR momentum underpin the structural bull case",
+    "AI/datacenter power demand reinforces the long-run nuclear-generation thesis",
+    "High beta and thin liquidity make the group volatile around risk-sentiment swings",
+    "Supply-security concerns and Western enrichment/conversion bottlenecks support prices"
+   ],
+   "confidence": 0.42
+  },
+  {
+   "ticker": "COPX",
+   "name": "Copper Miners ETF",
+   "assetClass": "Commodities",
+   "pUp1m": 0.52,
+   "pUp3m": 0.54,
+   "pUp12m": 0.58,
+   "ev1m": 0.003,
+   "ev3m": 0.013,
+   "ev12m": 0.052,
+   "drivers": [
+    "Copper's electrification/datacenter-power demand story is a durable structural tailwind for the miners",
+    "A strong dollar and high US yields are near-term headwinds for the metal and the group",
+    "China demand uncertainty amid fresh trade-control tensions is a swing factor",
+    "High operating leverage amplifies moves in both directions around the global-growth narrative"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "DBA",
+   "name": "Agriculture ETF",
+   "assetClass": "Commodities",
+   "pUp1m": 0.5,
+   "pUp3m": 0.51,
+   "pUp12m": 0.53,
+   "ev1m": 0.0,
+   "ev3m": 0.006,
+   "ev12m": 0.028,
+   "drivers": [
+    "Ags are largely idiosyncratic/weather-driven and decorrelated from the equity-vol regime shift",
+    "A strong dollar is a modest headwind for dollar-priced soft commodities",
+    "Supply/weather and export-policy headlines dominate over the macro-rate backdrop",
+    "Low direct sensitivity to the Fed/AI narrative keeps this near a coin-flip"
+   ],
+   "confidence": 0.35
+  },
+  {
+   "ticker": "BTC-USD",
+   "name": "Bitcoin",
+   "assetClass": "Crypto",
+   "pUp1m": 0.49,
+   "pUp3m": 0.51,
+   "pUp12m": 0.55,
+   "ev1m": -0.002,
+   "ev3m": 0.01,
+   "ev12m": 0.06,
+   "drivers": [
+    "BTC near $59,906 (+0.62%), reclaiming $60k after an overnight dip to ~$57,800, following a ~23% November -- its worst month since June 2022",
+    "Nine straight spot-BTC-ETF outflow sessions (~$6.2bn out in November, including BlackRock ~$430M Dec 1) show persistent institutional de-risking",
+    "Crypto Fear & Greed ~12 (Extreme Fear) though up from 9 -- sentiment is washed out but not yet turning",
+    "A 20-month-high dollar and 10Y>5% keep the liquidity backdrop restrictive, but extreme positioning raises bounce odds"
+   ],
+   "confidence": 0.38
+  },
+  {
+   "ticker": "ETH-USD",
+   "name": "Ethereum",
+   "assetClass": "Crypto",
+   "pUp1m": 0.48,
+   "pUp3m": 0.5,
+   "pUp12m": 0.53,
+   "ev1m": -0.004,
+   "ev3m": 0.008,
+   "ev12m": 0.056,
+   "drivers": [
+    "Spot-ETH ETFs logged ten straight outflow sessions (over $1bn out in November, BlackRock ~$105M Dec 1)",
+    "ETH underperformed BTC through November's drawdown, lagging on the tentative Dec-1 bounce",
+    "Restrictive dollar/rate backdrop weighs on the highest-beta large-cap crypto",
+    "Extreme-fear positioning leaves room for a sharp relief rally if ETF flows stabilize"
+   ],
+   "confidence": 0.35
+  },
+  {
+   "ticker": "SOL-USD",
+   "name": "Solana",
+   "assetClass": "Crypto",
+   "pUp1m": 0.48,
+   "pUp3m": 0.5,
+   "pUp12m": 0.53,
+   "ev1m": -0.005,
+   "ev3m": 0.008,
+   "ev12m": 0.058,
+   "drivers": [
+    "Solana ETFs have extended their multi-week run of net outflows alongside the broader crypto de-risking",
+    "Highest beta of the majors means amplified moves in both directions around risk sentiment",
+    "Deep Extreme-Fear positioning (crypto F&G ~12) is a contrarian setup for a bounce",
+    "A restrictive macro backdrop (strong dollar, 10Y>5%) keeps the near-term tilt cautious"
+   ],
+   "confidence": 0.33
+  },
+  {
+   "ticker": "TLT",
+   "name": "20+ Year Treasury ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.45,
+   "pUp3m": 0.47,
+   "pUp12m": 0.5,
+   "ev1m": -0.007,
+   "ev3m": -0.004,
+   "ev12m": 0.01,
+   "drivers": [
+    "The 10Y broke back above 5% (~5.07%) Tue on hot ISM/JOLTS -- directly punishing the longest-duration Treasuries",
+    "A near-certain Dec-9 hike and higher-for-longer guidance remove the near-term dovish catalyst long bonds need",
+    "The Fed's pre-FOMC blackout means no offsetting dovish communication before Dec 9",
+    "Term-premium rebuild and heavy supply keep the long end under structural pressure"
+   ],
+   "confidence": 0.44
+  },
+  {
+   "ticker": "IEF",
+   "name": "7-10 Year Treasury ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.46,
+   "pUp3m": 0.48,
+   "pUp12m": 0.51,
+   "ev1m": -0.005,
+   "ev3m": -0.002,
+   "ev12m": 0.014,
+   "drivers": [
+    "The belly sits right at the 10Y's move back above 5%, pricing the hawkish strong-data repricing",
+    "Less duration risk than TLT but still exposed to the higher-for-longer path after a Dec-9 hike",
+    "Carry has improved materially with yields near cycle highs, supporting the 12m case",
+    "Firm labor/ISM data argue against a near-term rally in intermediate yields"
+   ],
+   "confidence": 0.44
+  },
+  {
+   "ticker": "SHY",
+   "name": "1-3 Year Treasury ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.5,
+   "pUp3m": 0.51,
+   "pUp12m": 0.53,
+   "ev1m": 0.001,
+   "ev3m": 0.004,
+   "ev12m": 0.02,
+   "drivers": [
+    "The front end is anchored by the hiking path; a Dec-9 hike is ~96-99% priced and largely in the curve",
+    "Low duration minimizes price risk, with high short-end carry (~4%+) providing steady return",
+    "Acts as a near-cash safe haven if the equity/AI bounce reverses",
+    "Limited upside absent a dovish Fed pivot, which the strong data pushes further out"
+   ],
+   "confidence": 0.45
+  },
+  {
+   "ticker": "TIP",
+   "name": "TIPS ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.48,
+   "pUp3m": 0.49,
+   "pUp12m": 0.52,
+   "ev1m": -0.003,
+   "ev3m": 0.0,
+   "ev12m": 0.02,
+   "drivers": [
+    "Rising real yields (10Y back above 5%) weigh on TIPS prices despite inflation-protection demand",
+    "The ISM prices index dropped ~5 points, a disinflationary signal that trims the breakeven tailwind",
+    "A Dec-9 hike into firm data keeps real rates elevated, pressuring the asset near term",
+    "Carry plus inflation accrual supports a modestly positive 12m total-return profile"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "LQD",
+   "name": "Investment-Grade Corp Bond ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.47,
+   "pUp3m": 0.49,
+   "pUp12m": 0.52,
+   "ev1m": -0.004,
+   "ev3m": -0.001,
+   "ev12m": 0.022,
+   "drivers": [
+    "Long-duration IG credit is dominated by the 10Y's move back above 5% near term",
+    "IG spreads remain contained relative to high yield, limiting credit-driven downside",
+    "A Dec-9 hike and firm data keep the rate headwind in force",
+    "Attractive all-in yields near cycle highs support the longer-run total-return case"
+   ],
+   "confidence": 0.41
+  },
+  {
+   "ticker": "HYG",
+   "name": "High-Yield Corp Bond ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.5,
+   "pUp3m": 0.51,
+   "pUp12m": 0.54,
+   "ev1m": 0.001,
+   "ev3m": 0.005,
+   "ev12m": 0.034,
+   "drivers": [
+    "HY OAS eased to ~368bp from the May-2025-wide 377bp as risk appetite revived with equities Tue",
+    "Still-elevated CCC spreads (~1,409bp, near the Nov-25 peak) flag persistent stress in the lowest-rated tier",
+    "High carry cushions total return even if spreads stay wide",
+    "Shorter duration than IG limits the rate drag; credit, not rates, is the dominant risk here"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "EMB",
+   "name": "EM USD Bond ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.48,
+   "pUp3m": 0.49,
+   "pUp12m": 0.52,
+   "ev1m": -0.003,
+   "ev3m": 0.0,
+   "ev12m": 0.026,
+   "drivers": [
+    "A 20-month-high dollar and a 10Y back above 5% are the classic double headwind for USD-denominated EM debt",
+    "High coupon income provides a meaningful carry cushion against spread/rate moves",
+    "A near-certain Dec-9 hike keeps the near-term macro tilt against EM credit",
+    "EM-specific idiosyncratic/political risk layers on top of the US-rate drag"
+   ],
+   "confidence": 0.38
+  },
+  {
+   "ticker": "BND",
+   "name": "Total Bond Market ETF",
+   "assetClass": "Bonds",
+   "pUp1m": 0.47,
+   "pUp3m": 0.49,
+   "pUp12m": 0.52,
+   "ev1m": -0.004,
+   "ev3m": -0.001,
+   "ev12m": 0.02,
+   "drivers": [
+    "The broad aggregate is pressured by the 10Y moving back above 5% on hot ISM/JOLTS",
+    "A near-certain Dec-9 hike and the Fed's blackout leave no near-term dovish catalyst for duration",
+    "Intermediate duration and high-quality tilt limit downside versus long Treasuries",
+    "Elevated all-in yields improve the forward total-return outlook over a 12m horizon"
+   ],
+   "confidence": 0.42
+  }
+ ],
+ "callsNote": "Wed 2 Dec 2026 SGT pre-Asia-open run. All 40 universe tickers repriced off the authoritative price spine where covered (SPY/QQQ/IWM via index proxies, GLD/SLV/USO/BTC-USD direct); sector/country/factor/bond ETFs and ETH/SOL grounded in current qualitative macro conditions (yields, credit spreads, Fed path, DXY) rather than invented price levels, per this dashboard's price-fabrication rules. Key developments baked in: Tuesday's AI/semiconductor-led vol collapse (VIX -12.30% to 19.26) alongside a hotter-than-expected ISM Manufacturing (55.4) and JOLTS (7.74M) print that keeps the Dec 9 Fed hike ~96-99% priced and the 10Y back above 5% (~5.07%), a 20-month-high dollar (DXY ~104.7), credit easing off its wides but not fully confirming (HY OAS ~368bp, CCC ~1,409bp), crypto still in Extreme Fear (~12) after a ~23% November for Bitcoin, and China's new rare-earth/magnet export controls taking effect Dec 1 (re-rating MP/Lynas/UUUU).",
+ "rareEarthCalls": [
+  {
+   "ticker": "REMX",
+   "name": "VanEck Rare Earth/Strategic Metals ETF",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.55,
+   "pUp3m": 0.57,
+   "pUp12m": 0.62,
+   "ev1m": 0.008,
+   "ev3m": 0.022,
+   "ev12m": 0.075,
+   "drivers": [
+    "China's sweeping new rare-earth/magnet export controls took effect Dec 1, the central re-rating catalyst for the basket",
+    "New licensing on foreign magnets with >=0.1% Chinese heavy-rare-earth content plus bans on refining/magnet tech transfer tighten ex-China supply",
+    "The ETF holds both ex-China beneficiaries and Chinese incumbents, blunting the pure long-China-curb bet",
+    "High volatility and headline sensitivity around the US-China truce expiry raise two-sided risk"
+   ],
+   "confidence": 0.42
+  },
+  {
+   "ticker": "REXC",
+   "name": "Rare Earth/Critical Materials ETF",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.55,
+   "pUp3m": 0.57,
+   "pUp12m": 0.62,
+   "ev1m": 0.008,
+   "ev3m": 0.022,
+   "ev12m": 0.075,
+   "drivers": [
+    "Directly geared to the Dec-1 China export-control escalation re-rating Western critical-minerals supply chains",
+    "Western government (DoD) backing and price floors underpin the structural ex-China supply-build thesis",
+    "Thin liquidity amplifies moves around policy headlines in both directions",
+    "Truce-expiry timing (early-mid December / January) is the key near-term binary"
+   ],
+   "confidence": 0.38
+  },
+  {
+   "ticker": "MP",
+   "name": "MP Materials Corp",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.56,
+   "pUp3m": 0.58,
+   "pUp12m": 0.64,
+   "ev1m": 0.01,
+   "ev3m": 0.026,
+   "ev12m": 0.09,
+   "drivers": [
+    "MP +5.63% to $39.23 Tue as China's new Dec-1 export controls drove anticipation of higher ex-China rare-earth prices",
+    "DoD's NdPr price floor and multi-year offtake commitment remain the structural downside support",
+    "China's dual-use ban (MP on the June-2026 control list) complicates heavy-rare-earth feedstock sourcing",
+    "Direct US-magnet-supply-chain beneficiary if China-US trade tensions escalate at the truce expiry"
+   ],
+   "confidence": 0.45
+  },
+  {
+   "ticker": "LYC.AX",
+   "name": "Lynas Rare Earths",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.55,
+   "pUp3m": 0.57,
+   "pUp12m": 0.63,
+   "ev1m": 0.009,
+   "ev3m": 0.024,
+   "ev12m": 0.082,
+   "drivers": [
+    "LYC.AX +2.88% to A$14.27 Tue on the China Dec-1 export-control news",
+    "The largest ex-China NdPr producer (Mt Weld mine, Malaysia LAMP separation) is the premier supply-diversification play",
+    "A new DoD-backed Texas heavy-rare-earth processing facility strengthens its Western-supply positioning",
+    "Chinese bans on magnet/refining tech transfer raise the strategic value of Lynas's existing processing capacity"
+   ],
+   "confidence": 0.44
+  },
+  {
+   "ticker": "UUUU",
+   "name": "Energy Fuels Inc",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.54,
+   "pUp3m": 0.56,
+   "pUp12m": 0.61,
+   "ev1m": 0.009,
+   "ev3m": 0.024,
+   "ev12m": 0.082,
+   "drivers": [
+    "UUUU +7.61% to $6.36 Tue, among the strongest movers on the China export-control escalation",
+    "Dual uranium + rare-earth (monazite/REE separation at White Mesa) exposure links it to both nuclear and critical-minerals themes",
+    "Record-high uranium term prices add a second structural tailwind alongside the rare-earth bid",
+    "High beta and small-cap volatility amplify swings around policy headlines"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "USAR",
+   "name": "USA Rare Earth",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.54,
+   "pUp3m": 0.56,
+   "pUp12m": 0.61,
+   "ev1m": 0.009,
+   "ev3m": 0.024,
+   "ev12m": 0.08,
+   "drivers": [
+    "A direct US magnet-manufacturing beneficiary of the Dec-1 China controls, also on China's June-2026 control list",
+    "Building a domestic NdFeB magnet facility (Texas) aligned with the US onshoring/defense-supply push",
+    "Pre-/early-revenue status makes it highly sensitive to sentiment and financing conditions",
+    "Extreme volatility and headline-driven swings around the truce-expiry timeline"
+   ],
+   "confidence": 0.37
+  },
+  {
+   "ticker": "NEO.TO",
+   "name": "Neo Performance Materials",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.53,
+   "pUp3m": 0.55,
+   "pUp12m": 0.6,
+   "ev1m": 0.007,
+   "ev3m": 0.02,
+   "ev12m": 0.072,
+   "drivers": [
+    "Operates the only commercial rare-earth magnet/separation capacity in Europe (Estonia), a strategic ex-China asset amid the Dec-1 controls",
+    "Chinese bans on magnet-manufacturing tech transfer raise the value of Neo's established Western processing footprint",
+    "Diversified magnetics/specialty-materials revenue base cushions pure rare-earth-price volatility",
+    "Direct beneficiary of EU/Western supply-security diversification mandates"
+   ],
+   "confidence": 0.4
+  },
+  {
+   "ticker": "ILU.AX",
+   "name": "Iluka Resources",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.52,
+   "pUp3m": 0.54,
+   "pUp12m": 0.58,
+   "ev1m": 0.006,
+   "ev3m": 0.018,
+   "ev12m": 0.064,
+   "drivers": [
+    "Building the Australian-government-backed Eneabba rare-earth refinery, a strategic ex-China processing asset amplified by the Dec-1 controls",
+    "Core mineral-sands (zircon/titanium) business ties the stock partly to a separate cyclical demand cycle",
+    "Government funding de-risks the rare-earth-refinery build versus pure-play developers",
+    "Lower rare-earth beta than MP/Lynas given the diversified revenue mix"
+   ],
+   "confidence": 0.38
+  },
+  {
+   "ticker": "6680.HK",
+   "name": "JL MAG Rare-Earth",
+   "assetClass": "Equity/Materials",
+   "pUp1m": 0.49,
+   "pUp3m": 0.5,
+   "pUp12m": 0.52,
+   "ev1m": -0.002,
+   "ev3m": 0.004,
+   "ev12m": 0.03,
+   "drivers": [
+    "As a leading Chinese NdFeB magnet maker, JL MAG is the incumbent counter-bet that could gain pricing power as China tightens export licensing",
+    "New controls could restrict its own export volumes/tech even as they raise domestic magnet prices -- a two-sided effect",
+    "Directly exposed to US-China trade-escalation risk at the truce expiry, cutting both ways",
+    "HK tech/China equity weakness Tue (sector-wide) is a near-term sentiment headwind"
+   ],
+   "confidence": 0.35
+  }
+ ]
 }
