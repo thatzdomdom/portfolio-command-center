@@ -1,132 +1,136 @@
 {
-  "updated": "2026-12-03",
-  "note": "Wed 2 Dec 2026 07:03 SGT pre-Asia-open run. fearGreed/breadth refreshed off Tuesday 1 Dec's US close -- CNN's own site/API remained blocked to automated fetch (consistent with prior runs), so fearGreed's headline value is a cross-corroborated third-party reconstruction and its 7-component breakdown is from an independent proxy tracker that explicitly does not match CNN's own methodology (flagged below). Breadth signals genuinely improved (advancers/decliners roughly balanced, McClellan Oscillator positive) even as the Summation Index and new-highs/lows stay structurally negative. Flows is still the week-ended-25-Nov print, carried forward since no newer Lipper/EPFR edition has published (the week-ended-2-Dec edition is not out yet).",
+  "updated": "2026-12-04",
+  "note": "Fri 4 Dec 2026 run, off Thursday 3 Dec's US close (S&P 500 7405.98; VIX 18.46). CNN's own Fear & Greed site/API remained blocked to automated fetch yet again (403/451 on both edition.cnn.com and the production.dataviz.cnn.io API), so the headline value is a cross-corroborated third-party reconstruction (Benzinga's own quoted CNN figure plus a proxy tracker) and the 7-component breakdown is approximated from underlying market data rather than CNN's own component scores -- flagged throughout. Crypto sentiment is deep in Extreme Fear per alternative.me, consistent with Thursday's ~9% intraday BTC selloff toward ~$53.4k, though that selloff's full impact may not yet be reflected in a once-daily-updated index. Breadth: large-cap/S&P-level technicals (~61% of S&P 500 above its 200-DMA) are much stronger than the broad market (~35.6% of all US stocks above 200-DMA) -- a narrow, mega-cap-led bounce. Flows is still the week-ended-25-Nov print, re-verified today: no newer Lipper/EPFR edition (week ended 2 Dec) has published yet.",
   "fearGreed": {
-    "value": 34,
+    "value": 32,
     "rating": "Fear",
-    "asOf": "Wednesday 2026-12-02 US cash-equity close",
-    "prevClose": 35,
-    "prev1w": 11,
-    "prev1m": 26,
-    "prev1y": 23,
-    "cryptoValue": 12,
+    "asOf": "Thursday 2026-12-03 US cash-equity close",
+    "prevClose": 34,
+    "prev1w": 21,
+    "prev1m": 22,
+    "prev1y": 29,
+    "cryptoValue": 13,
     "cryptoRating": "Extreme Fear",
     "components": [
       {
         "name": "Market Momentum",
-        "reading": "S&P 500 holding ~0.6-0.8% above its 200-day average after the Nov30-Dec1 rally, flat-to-down Wed -- direct CNN component figure unavailable this run (source blocked), approximated from index behavior",
+        "reading": "S&P 500 at 7405.98, holding just above its 200-day average after the Nov 30-Dec 1 reclaim but still testing that level as support -- direct CNN component figure unavailable this run (source blocked), approximated from index behavior",
         "signal": "neutral"
       },
       {
         "name": "Stock Price Strength",
-        "reading": "S&P 500: 7 new 52-wk highs vs 0 lows (Dec 2); Nasdaq: 52 highs vs 118 lows -- mixed",
+        "reading": "S&P 500: 15 new 52-wk highs vs 0 lows (Dec 3); Nasdaq Composite: 79 highs vs 92 lows -- large-cap strength, broader list still net negative",
         "signal": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "reading": "McClellan Oscillator ~+34 (Nov 27, improving) but Summation Index still ~-698 (Nov 25) -- bouncing off a weak base",
+        "reading": "McClellan Oscillator ~-7 (Dec 3, ~41st percentile, near-neutral) while the Summation Index sits around -341 (Dec 2), improved from ~-698 in late Nov but still net negative",
         "signal": "fear"
       },
       {
         "name": "Put/Call Options",
-        "reading": "Not directly retrievable this run; inferred mildly bearish-skewed after the Nov selloff hangover -- approximated",
+        "reading": "Not directly retrievable this run (CNN component blocked); inferred mildly bearish-skewed given the Thursday bitcoin-crash risk-off spillover into equity hedging demand -- approximated",
         "signal": "fear"
       },
       {
         "name": "Market Volatility",
-        "reading": "VIX 18.38 (-4.57%), a 3rd straight sub-20 close, falling fast but still above its own quiet-regime lows",
+        "reading": "VIX 18.46 (+0.44%), holding near 6-week lows well below the Nov 20 35.89 spike, but the uptick (first in several sessions) keeps this shy of an outright greed signal",
         "signal": "neutral"
       },
       {
         "name": "Safe Haven Demand",
-        "reading": "Bonds likely outperformed stocks over the trailing 20 sessions given the November drawdown -- approximated",
+        "reading": "Gold jumped ~2-3% intraday Thursday and silver ~2.9% as bitcoin's crash drove safe-haven rotation into bullion; Treasuries likely also outperforming stocks over the trailing 20 sessions -- approximated",
         "signal": "fear"
       },
       {
         "name": "Junk Bond Demand",
-        "reading": "HY-IG spreads still elevated vs pre-Nov-selloff levels; Lipper shows HY bond fund outflows in late Nov",
+        "reading": "HY-IG spreads still elevated versus pre-Nov-selloff levels; Lipper showed US bond funds a net (small) outflow in the week ended Nov 25 -- approximated",
         "signal": "fear"
       }
     ],
     "sources": [
-      "https://feargreedmeter.com/fear-and-greed-index",
-      "https://api.alternative.me/fng/",
-      "https://www.mcoscillator.com/market_breadth_data/",
-      "https://www.benzinga.com/markets/market-summary/26/12/63779658/nasdaq-surges-over-300-points-amid-ai-strength-investor-sentiment-improves-but-greed-index-remains-in-fear-zone"
+      "https://www.benzinga.com/markets/market-summary/26/12/63819721/dow-surges-over-300-points-records-gains-for-seventh-session-fear-greed-index-remains-in-fear-zone",
+      "https://byul.ai/tools/market-indices/fear-greed",
+      "https://www.worldmonitor.app/tools/fear-and-greed-index/",
+      "https://alternative.me/crypto/fear-and-greed-index/",
+      "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "https://www.ctol.digital/news/bitcoin-crash-december-2026-liquidations-quantum-security-institutional-risk/"
     ]
   },
   "breadth": {
-    "asOf": "Dec 1-2, 2026 (mixed dates by metric, noted inline)",
+    "asOf": "Dec 2-3, 2026 (mixed dates by metric, noted inline)",
     "metrics": [
       {
         "label": "% S&P 500 above 200-day MA",
-        "value": "61.2% (Dec 1, 2026) -- index just reclaimed its 200-DMA on the Nov30-Dec1 rally",
+        "value": "~60.5%-62.0% (Dec 2, 2026; two trackers diverge slightly) -- holding just above its 200-DMA after the Nov30-Dec1 reclaim",
         "signal": "neutral",
         "pct": 61.2
       },
       {
         "label": "% of all US common stocks above 200-DMA (broad market)",
-        "value": "34.7% (Dec 1, 2026) -- materially narrower than the S&P-only figure",
+        "value": "35.6% (Dec 2, 2026) -- materially narrower than the S&P-only figure",
         "signal": "bearish",
-        "pct": 34.7
+        "pct": 35.6
       },
       {
         "label": "% of all US common stocks above 50-DMA (broad market)",
-        "value": "37% (Dec 1, 2026)",
+        "value": "38.8% (Dec 2, 2026)",
         "signal": "neutral",
-        "pct": 37
+        "pct": 38.8
       },
       {
         "label": "52-week new highs minus new lows",
-        "value": "S&P 500: 7 highs / 0 lows (net +7, Dec 2); Nasdaq Composite: 52 highs / 118 lows (net -66, Dec 2)",
-        "signal": "neutral",
+        "value": "S&P 500: 15 highs / 0 lows (net +15, Dec 3); Nasdaq Composite: 79 highs / 92 lows (net -13, Dec 3); combined NYSE+Nasdaq universe ~139 highs / 209 lows (net -70, Dec 3)",
+        "signal": "bearish",
         "pct": null
       },
       {
         "label": "McClellan Oscillator",
-        "value": "~+34 (Nov 27, 2026) -- short-term breadth momentum turning positive off a weak base",
-        "signal": "bullish",
+        "value": "~-7 (Dec 3, 2026, ~41st percentile) -- near neutral; a separate tracker's same-window reading of +105.6 appears to use a different scaling/methodology, a known cross-source discrepancy flagged rather than resolved",
+        "signal": "neutral",
         "pct": null
       },
       {
         "label": "McClellan Summation Index",
-        "value": "~-698 (Nov 25, 2026) -- still net negative, long-term breadth not yet repaired",
+        "value": "~-341 (Dec 2, 2026), improved from ~-698 in late Nov -- still net negative, intermediate-term breadth not yet fully repaired",
         "signal": "bearish",
         "pct": null
       },
       {
         "label": "Advance-decline line trend",
-        "value": "Bouncing off late-Nov lows into early Dec per multiple breadth trackers, but the Summation Index remains negative -- improving but fragile",
+        "value": "NYSE: 900 advancers vs 874 decliners; S&P 500: 243 advancers vs 254 decliners (Dec 3) -- essentially flat/balanced, a marked improvement from the late-Nov washout",
         "signal": "neutral",
         "pct": null
       },
       {
         "label": "S&P sectors above 200-DMA",
-        "value": "roughly 6-7 of 11 sectors (approximated from the 61.2% overall S&P breadth figure)",
+        "value": "approx. 6-7 of 11 sectors -- the freshest full sector-by-sector breakdown found is from Oct 2026 (Healthcare ~88%, Energy ~82%, Consumer Defensive ~72%, Tech ~71%, Financials ~70% above; Communication Services/Real Estate/Industrials/Consumer Cyclical below half), cross-walked to today's ~61% S&P aggregate; no fresher per-sector count located this run",
         "signal": "neutral",
         "pct": null
       }
     ],
-    "note": "Breadth is improving but narrow and fragile: the S&P reclaimed its 200-DMA on index-level strength with the McClellan Oscillator turning positive, yet the broader market (34.7% of all US stocks above 200-DMA) and the still-negative Summation Index show the rally has not yet broadened beneath large-cap/AI-tech leadership.",
+    "note": "Breadth is narrow: large-cap/S&P-level technical strength (~61% of S&P 500 above its 200-DMA) sits well above the broad market's (~35.6% of all US stocks above 200-DMA, ~38.8% above the 50-DMA), and the McClellan Summation Index, while improving from ~-698 to ~-341, remains net negative -- a mega-cap/AI-led bounce the median stock has not fully joined, even though the Dec 3 advance/decline count came in roughly balanced.",
     "sources": [
-      "https://en.macromicro.me/series/22718/sp-500-200ma-breadth",
       "https://www.thetrading.tools/stocks-above-moving-average",
-      "https://unusualwhales.com/news/amgen-procter-gamble-52-week-closing-highs-2026-12-02",
-      "https://www.mcoscillator.com/market_breadth_data/",
-      "https://journalarta.com/en/2026/12/02/sp-500-closes-above-200-day-average-as-technology-shares-rise/"
+      "https://en.macromicro.me/series/22718/sp-500-200ma-breadth",
+      "https://en.macromicro.me/collections/20868/global-sentiment-indicator/98990/sp500-sectors-200ma-breadth",
+      "https://www.thetrading.tools/manuals/mcclellan-oscillator",
+      "https://swingfolio.com/daily/us/2026-12-03/afternoon",
+      "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html",
+      "https://madefortrade.in/t/us-market-pulse-for-03-dec-2026/97093"
     ]
   },
   "flows": {
-    "asOf": "2026-12-03 -- re-checked, the week-ended-2-Dec edition has not published yet",
-    "period": "week ending Wed 25 Nov 2026 -- carried forward, confirmed still the latest edition",
-    "narrative": "The latest published weekly EPFR/Lipper print (week ended 25 Nov) showed a sharp reversal: LSEG Lipper reported the largest global equity-fund outflow in 14 months (-$22.73bn, including -$30.57bn from US equities) on AI-capex skepticism and hawkish Fed commentary, ending a 9-week, record $59bn inflow streak -- while EPFR data cited by Citi/BofA's Hartnett Flow Show showed the SAME week's US equity ETFs taking in +$23.4bn, a fund-universe/methodology gap (mutual funds vs ETFs) rather than a data error. EM demand stayed strong (+$36.7bn, 77% via China ETFs' +$28.3bn) even as US tech funds saw their sharpest outflow since Sept 9. Gold ETFs posted their fastest weekly outflow since June even as silver/other metals held up better -- tactical de-risking from the 'fear trade', not a durable turn. BofA's Bull & Bear indicator sits at 7.1 (prior 7.4), still shy of the >8 contrarian-sell threshold. Re-checked 3 Dec: Lipper's week-ended-25-Nov print remains the latest edition; the same week's EPFR/Citi EM read diverges sharply (+$36.7bn vs Lipper's +$971M for EM), a known cross-provider discrepancy flagged rather than resolved. Japan fund flows logged a second straight week of redemptions, reversing October's 'biggest Japan inflow since 2013' streak.",
+    "asOf": "2026-12-04 -- re-checked; the week-ended-2-Dec Lipper/EPFR edition has still not published",
+    "period": "week ending Wed 25 Nov 2026 -- carried forward, confirmed still the latest published edition",
+    "narrative": "The latest published weekly EPFR/Lipper print (week ended 25 Nov) showed a sharp reversal: LSEG Lipper reported the largest global equity-fund outflow in 14 months (-$22.73bn, including -$30.57bn from US equities) on AI-capex skepticism and hawkish Fed commentary, ending a 9-week, record $59bn inflow streak -- while EPFR data cited by Citi/BofA's Hartnett Flow Show showed the SAME week's US equity ETFs taking in +$23.4bn, a fund-universe/methodology gap (mutual funds vs ETFs) rather than a data error. EM demand stayed strong (+$36.7bn, 77% via China ETFs' +$28.3bn) even as US tech funds saw their sharpest outflow since Sept 9. Gold ETFs posted their fastest weekly outflow since June even as silver/other metals held up better -- tactical de-risking from the 'fear trade', not a durable turn. BofA's Bull & Bear indicator sat at 7.1 (prior 7.4) as of that print, still shy of the >8 contrarian-sell threshold; no confirmed fresher reading was found this run (unverified claims of 8.8-9.5 circulating couldn't be reliably dated to a specific week, so they are not used). Re-checked 4 Dec: Lipper's week-ended-25-Nov print remains the latest edition; the same week's EPFR/Citi EM read diverges sharply (+$36.7bn vs Lipper's +$971M for EM), a known cross-provider discrepancy flagged rather than resolved. Separately, as same-day (non-flow) color: Thursday 3 Dec saw bitcoin crash ~9% intraday toward ~$53.4k on an NSA quantum-security warning, triggering a real-time safe-haven bid into gold/silver (gold +~2-3%, silver +~2.9%) and fresh spot-bitcoin-ETF redemptions -- none of this is yet reflected in the lagged weekly fund-flow data above; it is the key swing factor to watch in the next (week-ended-2-Dec) EPFR/Lipper print.",
     "regions": [
       {
         "region": "US Equities",
         "direction": "outflow",
         "amount": "-$30.57bn (Lipper) vs +$23.4bn (EPFR/Citi ETF-only)",
         "amountUSD": -30570000000,
-        "note": "Lipper: largest US outflow since Sept 9, sector funds -$12.41bn (Tech -$7.57bn, Healthcare -$3.04bn, Industrials -$2.56bn), reversing the prior 9-week record inflow streak. EPFR/Citi's opposite-signed ETF-only figure implies mutual funds bore the bulk of the redemption."
+        "note": "Lipper: largest US outflow since Sept 9, sector funds -$12.41bn (Tech -$9.27bn to -$7.57bn depending on source, Healthcare -$2.36bn to -$3.04bn, Industrials -$2.26bn to -$2.56bn), reversing the prior 9-week record inflow streak. EPFR/Citi's opposite-signed ETF-only figure implies mutual funds bore the bulk of the redemption."
       },
       {
         "region": "Europe/Intl DM",
@@ -154,14 +158,14 @@
         "direction": "outflow",
         "amount": "~-$4.2bn",
         "amountUSD": -4200000000,
-        "note": "2nd consecutive weekly outflow, the biggest in ~6 months, per BofA Hartnett Flow Show commentary -- approximate."
+        "note": "2nd consecutive weekly outflow at the time of this print, the biggest in ~6 months, per BofA Hartnett Flow Show commentary -- approximate; separate later commentary referenced a 4th straight week of redemptions, but that figure could not be tied to a specific dollar amount this run."
       },
       {
         "region": "Money-market/Cash",
         "direction": "outflow",
         "amount": "-$18.15bn (US) / -$49.42bn (global)",
         "amountUSD": -49420000000,
-        "note": "3rd consecutive weekly outflow -- dry powder being deployed rather than hoarded, consistent with the neutral (not capitulatory) Bull & Bear reading."
+        "note": "3rd consecutive weekly outflow at the time of this print -- dry powder being deployed rather than hoarded, consistent with the neutral (not capitulatory) Bull & Bear reading. Note: ICI's separate weekly series (week ended Dec 2) shows total US money-market assets actually rising +$96.74bn to a record $8.08tn -- a different, more current, and non-conflicting data series since it measures total assets/AUM flows rather than the EPFR/Lipper long-term-fund-flow panel."
       },
       {
         "region": "Bonds/Credit",
@@ -175,14 +179,14 @@
         "direction": "outflow",
         "amount": "-$2.14bn to -$2.2bn",
         "amountUSD": -2140000000,
-        "note": "Fastest weekly gold-ETF outflow since June 2026 (North America -11.8t, Europe -6.4t, Asia -2.2t) -- predates the gold/silver bounce reflected elsewhere in this dashboard; the next print is the real test of whether flows follow price."
+        "note": "Fastest weekly gold-ETF outflow since June 2026 (North America -11.8t, Europe -6.4t, Asia -2.2t) -- this print predates Thursday 3 Dec's bitcoin-crash-driven gold price spike (+~2-3%); the next flow print is the real test of whether money follows price into bullion."
       }
     ],
     "movements": [
       {
         "from": "US tech mutual funds",
         "to": "cash/sidelines",
-        "amount": "-$30.57bn US equities incl. -$7.57bn Tech (Lipper)",
+        "amount": "-$30.57bn US equities incl. ~-$7.57bn to -$9.27bn Tech (Lipper)",
         "note": "AI-capex doubts triggered the broadest US equity-fund outflow since Sept 9, reversing the prior 9-week record $59bn inflow run."
       },
       {
@@ -201,16 +205,17 @@
         "from": "Gold ETFs",
         "to": "n/a (tactical de-risking, not a rotation)",
         "amount": "-$2.14bn, fastest since June 2026",
-        "note": "Silver and other precious metals held up better than gold -- a 'fear trade' unwind rather than a durable turn in safe-haven demand."
+        "note": "Silver and other precious metals held up better than gold in the week-ended-25-Nov print -- a 'fear trade' unwind that Thursday 3 Dec's bitcoin-crash safe-haven bid into gold/silver may now be reversing in real time, though that is price action, not yet confirmed fund-flow data."
       }
     ],
     "sources": [
       "https://piqmarkets.com/story/global-equity-funds-post-22-73b-weekly-outflow-largest-in-14-months",
-      "https://kfgo.com/2026/11/27/global-equity-funds-log-biggest-weekly-outflow-in-14-months/",
-      "https://longbridge.com/en/news/307005094",
-      "https://in.investing.com/news/stock-market-news/em-equity-funds-pull-in-367b-led-by-china-and-taiwan-etfs-93CH-5727929",
-      "https://longbridge.com/en/news/306767564",
-      "https://thedarksideoftheboom.substack.com/p/hartnett-flow-show-the-mag7-surprise"
+      "https://www.indexbox.io/blog/us-equity-funds-post-largest-outflows-in-nearly-three-months-as-ai-spending-concerns-weigh/",
+      "https://uk.advfn.com/market-news/article/27023/investors-withdraw-30-57-billion-from-us-equity-funds-amid-ai-profitability-concerns",
+      "https://thedarksideoftheboom.substack.com/p/hartnett-flow-show-the-mag7-surprise",
+      "https://www.bloomberg.com/news/articles/2026-12-02/us-money-market-assets-rise-to-record-8-52-trillion-crane-says",
+      "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "https://www.ctol.digital/news/bitcoin-crash-december-2026-liquidations-quantum-security-institutional-risk/"
     ]
   }
 }
