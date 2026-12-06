@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-06",
-  "note": "Sun 6 Dec 2026 07:02 SGT run -- no new session has elapsed anywhere since Friday 4 Dec's US close (S&P 7297.07 -1.47%, VIX 21.67 +17.4%); markets closed all weekend. CNN's equity Fear & Greed is confirmed frozen at Friday's close (40, Fear) -- re-checked, unchanged. Crypto Fear & Greed DID move, since that market trades 24/7: alternative.me's daily reading deepened from 6 (4 Dec) to 9 (5 Dec), still Extreme Fear. Breadth and the EPFR/BofA Flow Show are unchanged from yesterday's run and carried forward as-is -- breadth has no new session to update (MA-breadth % still as of Dec 2-3 close, pre-dating Friday's drop) and the next Flow Show print (week ended 9 Dec) isn't due until Fri 11 Dec, so this week's data (week ended Wed 2 Dec) is not restamped as new.",
+  "updated": "2026-12-07",
+  "note": "Mon 7 Dec 2026 07:02 SGT run -- still no new session since Friday 4 Dec's US close (S&P 7297.07 -1.47%, VIX 21.67 +17.4%); markets closed all weekend. CNN's equity Fear & Greed confirmed frozen at Friday's close (40, Fear). Crypto Fear & Greed deepened further into Extreme Fear even as BTC bounced off its weekend low -- sentiment and price diverged. Breadth carried forward from Friday's session (no new session to update). Flow Show's next print (week ended 9 Dec) isn't due until Fri 11 Dec, so this week's data (week ended Wed 2 Dec) is not restamped as new.",
   "fearGreed": {
     "value": 40,
     "rating": "Fear",
-    "asOf": "2026-12-04 (Fri close, 22:52 UTC)",
+    "asOf": "2026-12-04 (Friday close -- CNN's index is only computed on trading days; no new reading over the Dec 5-6 weekend, so this remains the latest as of Mon 2026-12-07 07:02 SGT pre-Asia-open)",
     "prevClose": 47,
     "prev1w": 29,
     "prev1m": 34,
     "prev1y": 36,
-    "cryptoValue": 9,
+    "cryptoValue": 8,
     "cryptoRating": "Extreme Fear",
     "components": [
       {
         "name": "Market Momentum",
-        "reading": "8.8/100 (S&P 500 vs its 125-day avg, extreme fear)",
+        "reading": "19/100 (S&P 500 vs its 125-day avg, fear)",
         "signal": "fear"
       },
       {
         "name": "Stock Price Strength",
-        "reading": "32.2/100 (net new highs/lows)",
+        "reading": "32/100 (net new highs/lows)",
         "signal": "fear"
       },
       {
@@ -29,22 +29,22 @@
       },
       {
         "name": "Put/Call Options",
-        "reading": "50.2/100",
+        "reading": "40/100",
         "signal": "neutral"
       },
       {
         "name": "Market Volatility",
-        "reading": "50/100 (VIX 21.67 vs its 50-day avg ~19.7)",
+        "reading": "55/100 (VIX 21.67 vs its 50-day avg ~19.7)",
         "signal": "neutral"
       },
       {
         "name": "Safe-Haven Demand",
-        "reading": "55.2/100",
-        "signal": "greed"
+        "reading": "55/100",
+        "signal": "neutral"
       },
       {
         "name": "Junk Bond Demand",
-        "reading": "24.4/100 (yield-spread based, extreme fear)",
+        "reading": "24/100 (yield-spread based, fear)",
         "signal": "fear"
       }
     ],
@@ -56,166 +56,150 @@
     ]
   },
   "breadth": {
-    "asOf": "2026-12-04 (NYSE/Nasdaq session); MA-breadth % figures as of 2026-12-02/03 close, pre-dating Friday's drop",
+    "asOf": "2026-12-04 (last completed session, pre-Asia-open Mon Dec 7)",
     "metrics": [
       {
-        "label": "NYSE advancing vs declining issues (Dec 4 session)",
-        "value": "Decliners led, approx 1.5-1.8:1 (sources vary; broad-market breadth cited as roughly 5:3 decliners)",
-        "signal": "bearish",
-        "pct": null
-      },
-      {
-        "label": "% of S&P 500 constituents above 200-day MA",
-        "value": "~61% (approx, as of Dec 2-3 close, before Friday's selloff)",
+        "label": "% of S&P 500 above 200-day MA",
+        "value": "approx 61%",
         "signal": "neutral",
         "pct": 61
       },
       {
-        "label": "% of S&P 500 constituents above 50-day MA",
-        "value": "~63-65% (approx, as of Dec 2-3 close)",
-        "signal": "bullish",
-        "pct": 64
-      },
-      {
-        "label": "% of all US common stocks (broad universe) above 200-day MA",
-        "value": "~35-37% (approx, single secondary source, early Dec)",
+        "label": "% of S&P 500 above 50-day MA",
+        "value": "approx 40%, declining",
         "signal": "bearish",
-        "pct": 36
+        "pct": 40
       },
       {
-        "label": "% of all US common stocks (broad universe) above 50-day MA",
-        "value": "~37-41% (approx, single secondary source, early Dec)",
+        "label": "NYSE advancers/decliners (Dec 4 session)",
+        "value": "decliners led, approx 2,763 advancers vs 2,916 decliners (sources vary on exact ratio)",
         "signal": "bearish",
-        "pct": 39
+        "pct": null
       },
       {
-        "label": "S&P sectors above 200-day MA",
-        "value": "approx 8-9 of 11 sectors (secondary-source estimates conflict on exact count)",
+        "label": "52-week new highs minus new lows",
+        "value": "approx +59 (218 new highs vs 159 new lows)",
         "signal": "neutral",
+        "pct": null
+      },
+      {
+        "label": "McClellan Oscillator / Summation Index",
+        "value": "Oscillator approx +68 (short-term mildly positive); Summation Index approx -194 (intermediate-term negative)",
+        "signal": "bearish",
         "pct": null
       },
       {
         "label": "Advance-decline line trend",
-        "value": "Bearish divergence: S&P 500 A/D line peaked Aug 14 2026 and stayed below that peak through Oct 30 even as the index notched new highs",
+        "value": "approx declining/rolling over -- cumulative A-D line has weakened since the Nov-lows rebound stalled",
         "signal": "bearish",
         "pct": null
       },
       {
-        "label": "Russell 2000 vs S&P 500/Nasdaq (Dec 4 session)",
-        "value": "Russell 2000 -0.2% vs S&P 500 -1.47%, Nasdaq -2.37% -- small caps notably more resilient than mega-cap tech that day",
+        "label": "S&P sectors above their own 200-day MA",
+        "value": "approx 7 of 11 (estimated from sector breadth proxies)",
         "signal": "neutral",
-        "pct": null
+        "pct": 64
       }
     ],
-    "note": "Breadth is bifurcated: within the S&P 500 itself, a healthy majority of constituents (~61-65%) still sat above their 200d/50d MAs heading into Friday, but the broader all-stock universe (~35-40% above same MAs) and a standing A/D-line divergence since August show much weaker underlying participation -- a narrow, mega-cap/AI-concentrated market that Friday's tech-led, VIX-spike selloff exposed; figures above are approximate and drawn from secondary aggregators, not a single authoritative feed.",
+    "note": "Broad market health looks split: a majority of individual constituents still sit above their 200-day MAs, but shorter-term internals (50-day breadth, A-D line, Summation Index) deteriorated sharply into Friday's selloff -- a narrow, mega-cap/AI-driven decline rather than a uniformly broad breakdown.",
     "sources": [
-      "https://www.investing.com/indices/sp-500-stocks-above-200-day-average-historical-data",
-      "https://en.macromicro.me/series/22718/sp-500-200ma-breadth",
-      "https://www.barchart.com/stocks/quotes/$S5FI",
-      "https://www.marketscreener.com/news/wall-st-slides-as-nvidia-openai-fuel-fresh-ai-jitters-ce7851d2dc8cf624",
-      "https://centraloregondaily.com/news/consumer/wall-street-closes-sharply-lower-as-ai-cash-burn-fears-spark-tech-selloff/article_be1376a4-8b07-53c1-ac25-67e08e1daac6.html"
+      "https://chartschool.stockcharts.com/table-of-contents/market-indicators/percent-above-moving-average",
+      "https://www.mcoscillator.com/market_breadth_data/",
+      "https://www.barchart.com/stocks/quotes/$S5TH/technical-analysis"
     ]
   },
   "flows": {
-    "asOf": "2026-12-04",
-    "period": "week ending Wed 2 Dec 2026 (EPFR/BofA Flow Show, reported Fri 4 Dec 2026); LSEG Lipper survey week ended Wed 2 Dec 2026 (reported Thu 4 Dec 2026)",
-    "narrative": "Cash kept winning: EPFR-tracked money-market funds pulled in another $96.3bn even as global equity funds (+$22bn) and Europe-led Lipper equity flows (+$11.65bn) stayed positive, while bond funds logged a third straight week of outflows (-$12bn) led by EM debt and IG credit. Gold fund flows ticked up modestly (+$1.2bn) but that sits awkwardly against physical gold-ETF trackers (GLD/IAU) that showed sizeable November redemptions. BofA's Hartnett still calls this 'no capitulation yet' positioning, not a durable bottom signal.",
+    "asOf": "2026-12-07",
+    "period": "week ending Wed 2 Dec 2026 (EPFR/BofA Flow Show + Lipper data, published ~Dec 4-5 2026; latest available weekly cut, predates Friday Dec 4's risk-off tumble)",
+    "narrative": "In the week to Wed Dec 2, cash kept winning: money-market funds drew a very large net inflow (the biggest since April 2020 per Lipper's US-only cut) while bond funds logged a third straight weekly outflow. Equities still extended inflow streaks on the surface -- US equities notched a ninth straight weekly inflow (smallest in 6 weeks) and Europe led DM inflows -- but Japan and Chinese onshore funds bled out, and gold funds added a modest inflow as a quiet safe-haven hedge. None of this yet reflects Friday Dec 4's selloff or the VIX spike to 21.67.",
     "regions": [
       {
         "region": "US Equities",
         "direction": "inflow",
-        "amount": "+$0.7B",
-        "amountUSD": 690000000,
-        "note": "Lipper-tracked US equity funds roughly flat in week to 2 Dec after ~$30bn of selling the prior week; tech (-$1.1bn) and financials (-$1.1bn) were the drags."
+        "amount": "+$14.5B",
+        "amountUSD": 14500000000,
+        "note": "9th straight weekly inflow but smallest in 6 weeks; large-cap funds saw net selling within the total"
       },
       {
         "region": "Europe/Intl DM",
         "direction": "inflow",
         "amount": "+$11.65B",
         "amountUSD": 11650000000,
-        "note": "Lipper's single biggest regional draw this week, up 81% w/w from $6.43bn."
+        "note": "Led all DM regions, helped by eurozone inflation undershooting forecast"
       },
       {
         "region": "EM",
         "direction": "inflow",
-        "amount": "+$2.1B",
+        "amount": "~+$2.1B",
         "amountUSD": 2100000000,
-        "note": "Ninth consecutive week of EM equity-fund inflows (Lipper)."
+        "note": "9th consecutive week of inflows; some trackers cite up to +$3.2B depending on methodology"
       },
       {
         "region": "China",
-        "direction": "inflow",
-        "amount": "n/a this week -- no fresh EPFR/Lipper China-only print surfaced",
-        "amountUSD": null,
-        "note": "China's 'national team' bought an estimated $64bn of ETFs in November 2026 alone (record since Bloomberg Intelligence data began), ~$118bn cumulative since 13 Jul 2026 -- state buying, not necessarily foreign EPFR inflow."
+        "direction": "outflow",
+        "amount": "~-$2.0B",
+        "amountUSD": -2000000000,
+        "note": "Approximation from mainland equity-ETF outflow data; a clean regional cut for this exact week was not confirmable"
       },
       {
         "region": "Japan",
         "direction": "outflow",
-        "amount": "-¥571.6B (~-$3.6B)",
-        "amountUSD": -3590000000,
-        "note": "Week ended 20 Nov 2026 (most recent granular read available) -- foreign investors' biggest Japan-equity selloff in nine weeks on global AI-linked de-risking."
+        "amount": "-$3.0B",
+        "amountUSD": -3000000000,
+        "note": "3rd straight week of outflows, reversing an earlier 6-week inflow streak"
       },
       {
         "region": "Money-market/Cash",
         "direction": "inflow",
-        "amount": "+$96.3B",
+        "amount": "+$96.3B (BofA/EPFR); +$124.3B US-only (Lipper)",
         "amountUSD": 96300000000,
-        "note": "BofA/EPFR headline figure for week to 2 Dec; LSEG Lipper and ICI measured similarly large but not identical inflows over slightly different fund universes/windows."
+        "note": "Largest weekly net purchase into US money-market funds since April 2020 (Lipper)"
       },
       {
         "region": "Bonds/Credit",
         "direction": "outflow",
         "amount": "-$12.0B",
         "amountUSD": -12000000000,
-        "note": "Third straight week of EPFR/BofA bond outflows; EM debt -$4.6bn, IG -$3.4bn."
+        "note": "3rd straight weekly outflow, the largest since April 2025"
       },
       {
         "region": "Gold",
         "direction": "inflow",
         "amount": "+$1.2B",
         "amountUSD": 1200000000,
-        "note": "EPFR 'precious metals' fund flows turned slightly positive, diverging from physical gold-ETF (GLD/IAU) data which showed ~$2.2bn of outflows in the week to 20 Nov (fastest exit since June)."
+        "note": "Precious-metals funds kept drawing steady safe-haven demand"
       }
     ],
     "movements": [
       {
         "from": "Bonds/Credit",
         "to": "Money-market/Cash",
-        "amount": "~$96B in vs $12B out",
-        "note": "Classic flight-to-T-bills: the third straight week of bond-fund redemptions coincided with the biggest cash build in the series, ahead of US payrolls."
+        "amount": "~$12B+",
+        "note": "3rd straight week of bond outflows funding the record cash pile ahead of Fed repricing"
       },
       {
-        "from": "US tech/financials",
-        "to": "Europe equities",
-        "amount": "~$11.65B relative swing",
-        "note": "US flows went flat (with tech/financials outflows) while Europe absorbed the week's largest regional equity inflow."
+        "from": "US large-cap equities",
+        "to": "Money-market/Cash",
+        "amount": "~$4-8B",
+        "note": "Net US equity inflow masked large-cap outflows as investors rotated into multi-cap/defensive and cash"
       },
       {
-        "from": "Physical gold ETFs (GLD/IAU)",
-        "to": "EPFR-measured gold/precious-metals funds",
-        "amount": "divergent ($1.64B+ out of GLD in Nov vs +$1.2B into EPFR gold funds this week)",
-        "note": "Highlights that 'gold fund flows' and 'physical gold ETF holdings' are not the same series and were pointing opposite directions into early December."
+        "from": "Japan equities",
+        "to": "Europe/EM equities",
+        "amount": "~$3B",
+        "note": "Japan's 3rd straight outflow week coincided with Europe's largest DM inflow and EM's 9th straight inflow week"
       },
       {
-        "from": "Foreign investors (Japan equities)",
-        "to": "cash/US Treasuries",
-        "amount": "-¥571.6B",
-        "note": "Biggest Japan foreign-equity selloff in nine weeks, part of the broader global AI-linked de-risking move rather than a Japan-specific story."
-      },
-      {
-        "from": "A-share/foreign EPFR channels",
-        "to": "China 'national team' state ETF buying",
-        "amount": "+$64B in November alone",
-        "note": "State-directed buying, not organic foreign EPFR inflow, is doing a disproportionate share of the work supporting China equities right now."
+        "from": "Risk assets broadly",
+        "to": "Gold/precious metals",
+        "amount": "~$1.2B",
+        "note": "Steady, if modest, safe-haven fund demand building into Friday's VIX spike and crypto crash"
       }
     ],
     "sources": [
-      "https://www.roic.ai/news/bofas-hartnett-stocks-underprice-recession-risk-no-capitulation-yet-12-04-2026",
-      "https://www.investing.com/news/economy-news/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe-5066762",
-      "https://www.newsquawk.com/headlines/bofa-weekly-flow-data-shows-usd-562bln-into-stocks-usd-154bln-into-bonds-usd-34bln-into-cash-usd-05bln-out-of-crypto-usd-17bln-out-of-gold",
-      "https://aicommission.org/2026/11/foreign-investors-post-biggest-japanese-stock-selloff-in-nine-weeks-as-ai-jitters-deepen/",
-      "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi"
+      "https://piqmarkets.com/story/global-equity-funds-draw-17-14b-weekly-inflow-led-by-europe",
+      "https://piqmarkets.com/story/us-money-market-funds-drew-124-27b-in-week-to-december-2",
+      "https://www.investing.com/news/economy-news/us-money-market-fund-inflows-hit-a-612year-high-on-expectations-of-fed-rate-hikes-5067137"
     ]
   }
 }

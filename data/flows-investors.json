@@ -1,305 +1,269 @@
 {
-  "updated": "2026-12-06",
-  "note": "Weekly/daily official splits exist only for Japan, Korea and Singapore; HK (Southbound Connect), China (margin/account-opening/national-team proxies) and the US (ICI/EPFR/Vanda/prime-brokerage proxies) have no true retail-vs-institutional split and are labelled isProxy accordingly.",
+  "updated": "2026-12-07",
+  "note": "Only Japan, Korea and Singapore publish genuine official/semi-official investor-type splits. HK (Southbound Connect proxy), China (margin/account-opening/national-team proxies) and the US (ICI/EPFR/Vanda/prime-brokerage proxies) have no true retail-vs-institutional split and are labelled isProxy accordingly. Checked Mon 7 Dec 2026 ~07:00 SGT, before Asia's open; where no fresher print existed, the prior real reading is carried forward and flagged as stale rather than fabricated.",
   "markets": [
     {
       "market": "Japan (TSE)",
       "available": true,
-      "cadence": "Weekly, JPX 'Trading by Type of Investors' (Tokyo Prime/Standard/Growth cash equities); published Thursdays, ~1-week lag.",
-      "latestPeriod": "Week of 24-27 Nov 2026 (full investor-type split, published ~4 Dec 2026)",
-      "asOf": "2026-12-06",
+      "cadence": "weekly, JPX 'Trading by Type of Investors', published Thursdays, ~1-week lag",
+      "latestPeriod": "week of 24-27 Nov 2026 (published ~4 Dec 2026)",
+      "asOf": "2026-12-04",
       "flows": [
         {
           "investorType": "Foreign investors",
           "direction": "outflow",
           "amount": "-3948",
-          "unit": "JPY billion",
+          "unit": "JPY bn",
           "period": "24-27 Nov 2026",
           "isProxy": false,
-          "note": "Fifth straight week of net selling, though the pace eased sharply from -9,188bn the prior week (16-20 Nov)."
+          "note": "Fifth straight week of net selling, though the pace eased sharply from -9,188bn the prior week"
         },
         {
           "investorType": "Individuals",
           "direction": "outflow",
           "amount": "-5396",
-          "unit": "JPY billion",
+          "unit": "JPY bn",
           "period": "24-27 Nov 2026",
           "isProxy": false,
-          "note": "Individuals flipped back to net selling, taking profit into the week's 4%+ Nikkei rally."
+          "note": "Individuals flipped back to net selling, taking profit into the week's 4%+ Nikkei rally"
         },
         {
           "investorType": "Business corporations",
           "direction": "inflow",
           "amount": "+2933",
-          "unit": "JPY billion",
+          "unit": "JPY bn",
           "period": "24-27 Nov 2026",
           "isProxy": false,
-          "note": "Buybacks/cross-holding buying continued."
+          "note": "Buybacks/cross-holding buying continued"
         },
         {
           "investorType": "Trust banks",
           "direction": "inflow",
           "amount": "+5492",
-          "unit": "JPY billion",
+          "unit": "JPY bn",
           "period": "24-27 Nov 2026",
           "isProxy": false,
-          "note": "Record net purchase of cash equities by trust banks (pension/asset-manager money) -- the largest weekly buy in JPX's series, surpassing the prior record from Feb 2016."
+          "note": "Record net purchase of cash equities by trust banks (pension/asset-manager money) -- the largest weekly buy in JPX's series"
         }
       ],
-      "trend": "Foreign investors logged a fifth consecutive week of net selling (decelerating sharply from the prior week) and individuals flipped back to selling, but a record trust-bank buy wave more than absorbed both, coinciding with a 4%+ weekly Nikkei gain.",
-      "interpretation": "The book has no direct Japan equity exposure, but the pattern -- foreign and retail selling fully absorbed by record domestic institutional buying -- suggests the Nikkei rally is domestically underwritten rather than foreign-led, a read-through for Asia risk appetite that also touches HK/China tech sentiment and yen-driven gold/silver pricing.",
+      "trend": "Foreign investors logged a fifth consecutive week of net selling (decelerating) and individuals flipped to selling, but a record trust-bank buy wave more than absorbed both, coinciding with a 4%+ weekly Nikkei gain.",
+      "interpretation": "No direct Japan equity exposure in the book, but foreign/retail selling fully absorbed by record domestic institutional buying suggests the Nikkei rally is domestically underwritten rather than foreign-led -- a read-through for Asia risk appetite that also touches HK/China tech sentiment and yen-driven gold/silver pricing.",
       "sources": [
-        "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/index.html",
-        "https://www.nikkei.com/article/DGXZQOFL0353HTT01C26A2000000",
-        "https://kabutan.jp/news/marketnews/?b=n202612050074"
+        "https://www.jpx.co.jp/english/markets/statistics-equities/investor-type/index.html"
       ],
       "dataGaps": [
-        "JPX's weekly release lags live trading by about a week and is equities-only; no same-day or intraday splits. No newer weekly print has dropped since the 24-27 Nov week as of this 6 Dec run (next due ~Thu 11 Dec, covering 1-4 Dec)."
+        "JPX's weekly release lags live trading by about a week and is equities-only. No newer weekly print has dropped since the 24-27 Nov week; next due ~Thu 11 Dec, covering 1-4 Dec."
       ]
     },
     {
       "market": "South Korea",
       "available": true,
-      "cadence": "Daily, KRX investor-type net buy/sell (foreigners, institutions, individuals); published same day after close.",
-      "latestPeriod": "2-4 Dec 2026 (daily)",
-      "asOf": "2026-12-06",
+      "cadence": "daily, KRX investor-type net buy/sell (foreigners, institutions, individuals), published same day after close",
+      "latestPeriod": "3-4 Dec 2026 (daily)",
+      "asOf": "2026-12-04",
       "flows": [
         {
           "investorType": "Foreigners",
           "direction": "outflow",
           "amount": "-957.9",
-          "unit": "KRW billion",
+          "unit": "KRW bn",
           "period": "4 Dec 2026",
           "isProxy": false,
-          "note": "Ended a six-session net-buying streak: foreigners sold over KRW1tn intraday (a sell-sidecar was triggered) as an OpenAI revenue-growth scare plus crypto weakness hit KOSPI, which closed -5.01% at 5,241.55."
+          "note": "Ended a six-session net-buying streak as a regional AI-growth scare plus crypto weakness hit KOSPI, which closed -5.01% at 5,241.55"
         },
         {
           "investorType": "Institutions",
           "direction": "inflow",
           "amount": "+463.3",
-          "unit": "KRW billion",
+          "unit": "KRW bn",
           "period": "4 Dec 2026",
           "isProxy": false,
-          "note": "Institutions were the sole net buyer, taking the other side of the foreign/retail selloff."
+          "note": "Institutions were the sole net buyer, taking the other side of the foreign/retail selloff"
         },
         {
           "investorType": "Individuals",
           "direction": "outflow",
           "amount": "-444.2",
-          "unit": "KRW billion",
+          "unit": "KRW bn",
           "period": "4 Dec 2026",
           "isProxy": false,
-          "note": "Individuals sold alongside foreigners rather than buying the dip."
-        },
-        {
-          "investorType": "Foreigners",
-          "direction": "inflow",
-          "amount": "+973.0",
-          "unit": "KRW billion",
-          "period": "3 Dec 2026",
-          "isProxy": false,
-          "note": "Fifth straight day of net buying; +7.49tn KRW cumulative over six sessions since 26 Nov -- the streak that reversed the very next session."
-        },
-        {
-          "investorType": "Institutions",
-          "direction": "outflow",
-          "amount": "-993.0",
-          "unit": "KRW billion",
-          "period": "3 Dec 2026",
-          "isProxy": false,
-          "note": "Institutions net sellers into the foreign-led rally."
-        },
-        {
-          "investorType": "Individuals",
-          "direction": "outflow",
-          "amount": "-865.0",
-          "unit": "KRW billion",
-          "period": "3 Dec 2026",
-          "isProxy": false,
-          "note": "-7.98tn KRW cumulative over five sessions to 3 Dec, betting against the rally."
+          "note": "Individuals sold alongside foreigners rather than buying the dip"
         }
       ],
-      "trend": "Foreigners' six-session buying streak -- which had pushed KOSPI as high as ~5,700 intraday -- reversed hard on Friday 4 Dec: an OpenAI growth scare plus crypto weakness triggered a sell-sidecar and a >5% KOSPI drop, with foreigners and individuals both net sellers and institutions the lone net buyer.",
+      "trend": "Foreigners' six-session buying streak reversed hard on Friday 4 Dec as a regional AI-growth scare plus crypto weakness triggered a >5% KOSPI drop, with foreigners and individuals both net sellers and institutions the lone net buyer.",
       "interpretation": "No direct book holding in Korea, but the sharp one-day foreign reversal is a live cross-check on how fast AI/tech risk appetite can flip in the region -- relevant to HK/China tech sentiment given both trade as correlated AI-sensitive Asia risk.",
       "sources": [
-        "https://en.sedaily.com/market/2026/12/03/kospi-opens-above-5350-as-foreigners-buy-for-fifth-day",
-        "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494",
-        "https://en.bloomingbit.io/feed/news/125888"
+        "https://www.ajupress.com/view/20261203105633055"
       ],
       "dataGaps": [
-        "KRX publishes daily data only; no distinct official weekly/monthly aggregate beyond summing the daily series."
+        "KRX publishes daily data only. Monday 7 Dec's session had not yet traded/settled at check time; Friday 4 Dec remains the latest printed session."
       ]
     },
     {
       "market": "Hong Kong",
       "available": false,
-      "cadence": "No official HK retail-vs-institutional split exists. Best available: HKEX Stock Connect Southbound net buy/sell, daily.",
-      "latestPeriod": "1-4 Dec 2026 (daily)",
-      "asOf": "2026-12-06",
+      "cadence": "no official retail/institutional split; HKEX Stock Connect Southbound net buy/sell is the best proxy, daily",
+      "latestPeriod": "4 Dec 2026 (daily)",
+      "asOf": "2026-12-04",
       "flows": [
         {
-          "investorType": "Southbound Stock Connect (mainland China investors into HK)",
+          "investorType": "Southbound Stock Connect (mainland investors into HK)",
           "direction": "inflow",
-          "amount": "+13.8 (cumulative 1-4 Dec: +1.3, +7.502, +1.212, +3.781)",
-          "unit": "HKD billion",
-          "period": "1-4 Dec 2026",
-          "isProxy": false,
-          "note": "Official HKEX Stock Connect data (mainland-into-HK flow), not a retail/institutional classification -- no true investor-type split exists for HK."
+          "amount": "+3.781 (SSE leg +3.711, SZSE leg +0.070)",
+          "unit": "HKD bn",
+          "period": "4 Dec 2026",
+          "isProxy": true,
+          "note": "Official HKEX Stock Connect data, not a true retail/institutional classification"
         }
       ],
-      "trend": "Southbound buying has stayed persistently positive through early December, continuing mainland conviction-buying into HK-listed names even as A-shares absorbed a margin-rule policy change.",
-      "interpretation": "Positive read for the book's HK/China tech sleeve -- sustained Southbound inflows have been one of the more reliable supports for HK-listed China tech this year, partly offsetting Friday's AI-led selloff; a sharp reversal in Southbound flow would be a key risk signal.",
+      "trend": "Southbound buying stayed positive into the first week of December despite Friday's AI-led regional selloff, continuing mainland conviction-buying into HK-listed names.",
+      "interpretation": "Positive read for the book's HK/China tech sleeve -- sustained Southbound inflows have been one of the more reliable supports for HK-listed China tech this year; a sharp reversal in Southbound flow would be a key risk signal.",
       "sources": [
         "https://www.hkex.com.hk/Mutual-Market/Stock-Connect?sc_lang=en"
       ],
       "dataGaps": [
-        "HKEX/SFC publish no official retail-vs-institutional breakdown; Southbound data only captures mainland-to-HK flow, not foreign-institutional-vs-HK-domestic-retail activity.",
-        "Re-checked 6 Dec 2026: Friday 4 Dec remains the latest session (HK/mainland markets closed over the weekend), so this entry is unchanged, not newly fetched."
+        "HKEX/SFC publish no official retail-vs-institutional breakdown; Southbound data only captures mainland-to-HK flow, not foreign-institutional-vs-HK-domestic-retail activity. Monday's HK session had not yet traded at check time."
       ]
     },
     {
       "market": "China (A-shares)",
       "available": false,
-      "cadence": "Northbound real-time disclosure discontinued 19 Aug 2024; only quarterly aggregate shareholding disclosure remains. Margin balance daily (T+1). New A-share account openings monthly. 'National team' state ETF buying: monthly, third-party (Bloomberg Intelligence) estimate.",
-      "latestPeriod": "Margin balance: 3 Dec 2026 (daily); new accounts: October 2026 (monthly); national-team buying: November 2026 (monthly estimate)",
-      "asOf": "2026-12-06",
+      "cadence": "northbound real-time disclosure discontinued Aug 2024; margin balance (daily/weekly), new account openings (monthly) and 'national team' ETF buying (monthly estimate) are the available proxies",
+      "latestPeriod": "margin balance week of 27 Nov-3 Dec 2026; new accounts Oct 2026; national-team buying Nov 2026",
+      "asOf": "2026-12-03",
       "flows": [
         {
-          "investorType": "Margin financing + securities-lending balance (leveraged retail+institutional proxy)",
+          "investorType": "Margin financing balance (leveraged proxy)",
           "direction": "inflow",
-          "amount": "~2.231 trillion (5th straight daily rise; +CNY5.2bn d/d, +CNY102.9bn cumulative since the rule change)",
-          "unit": "CNY",
-          "period": "as of 3 Dec 2026",
+          "amount": "~2.207 trillion balance; net financing purchases +100.07 for the week",
+          "unit": "CNY trn (balance) / CNY bn (weekly net buy)",
+          "period": "week of 27 Nov-3 Dec 2026",
           "isProxy": true,
-          "note": "Jumped after exchanges cut the minimum margin ratio to 80% from 100% on 30 Nov 2026; financing-only (ex securities-lending) leg is ~CNY2.2tn, split Shanghai ~CNY1.15tn / Shenzhen ~CNY1.05tn."
+          "note": "Balance rose after exchanges cut the minimum margin ratio to 80% from 100% on 30 Nov 2026; electronics/AI-chip names led single-stock buying"
         },
         {
           "investorType": "New A-share account openings (retail proxy)",
           "direction": "outflow",
-          "amount": "1.50 million accounts, -35.0% YoY, -27.4% MoM",
+          "amount": "1.50 million accounts, -35.0% YoY",
           "unit": "accounts",
           "period": "October 2026",
           "isProxy": true,
-          "note": "A year-to-date low, even though the 10-month 2026 total still exceeds all of 2025."
+          "note": "A year-to-date low; November figure not yet published"
         },
         {
           "investorType": "'National team' state-backed ETF buying (state institutional proxy)",
           "direction": "inflow",
           "amount": "+64",
-          "unit": "USD billion",
+          "unit": "USD bn",
           "period": "November 2026",
           "isProxy": true,
-          "note": "Record since Bloomberg Intelligence data began (2024); ~$118bn cumulative since 13 Jul 2026 -- a policy support mechanism, not organic demand."
+          "note": "Record since Bloomberg Intelligence data began (2024) -- a policy support mechanism, not organic demand"
         }
       ],
-      "trend": "Retail participation signals are soft (new account openings at a YTD low) even as leveraged positioning re-accelerates on a policy-driven margin-rule relaxation, while state 'national team' buying continues at a record pace.",
-      "interpretation": "Matters for the book's HK/China tech sleeve because A-share policy support is a sentiment anchor that spills into HK-listed China tech via Southbound flow, but weak new-account growth suggests retail isn't chasing -- upside looks policy-driven rather than demand-driven.",
+      "trend": "Retail participation signals remain soft (new account openings at a YTD low) even as leveraged positioning re-accelerates on the margin-rule relaxation, concentrated in AI/semis rather than broad-based, while state buying continues at a record pace.",
+      "interpretation": "A-share policy support is a sentiment anchor that spills into HK-listed China tech via Southbound flow; the margin-driven leverage pickup looks policy/leverage-driven rather than demand-driven, which is a cautionary read for the book's HK tech sleeve.",
       "sources": [
-        "https://www.caixinglobal.com/2026-12-04/chinas-margin-borrowing-tops-22-trillion-yuan-after-rule-change-102511506.html",
-        "https://www.caiwennews.com/article/1733609.shtml",
-        "https://www.bloomberg.com/news/articles/2026-12-04/china-s-national-team-bought-record-etfs-in-november-says-bi"
+        "https://www.caixinglobal.com/2026-12-04/chinas-margin-borrowing-tops-22-trillion-yuan-after-rule-change-102511506.html"
       ],
       "dataGaps": [
-        "Real-time/daily northbound buy-sell data ended 19 Aug 2024; no official retail-vs-institutional A-share trading split -- margin balance, account openings and national-team buying are all indirect proxies."
+        "No official retail-vs-institutional A-share trading split exists; margin balance, account openings and national-team buying are all indirect proxies. December figures not due until early/mid-Jan 2027."
       ]
     },
     {
       "market": "Singapore (SGX)",
       "available": true,
-      "cadence": "Weekly, SGX Research institutional-vs-retail net fund flow (broker/trade-size heuristic), typically published the following Mon-Tue for the week ended the prior Friday.",
-      "latestPeriod": "Week ended 20 Nov 2026 (most recent granular figures found); sector-rotation data point for week of ~30 Oct-4 Nov 2026",
-      "asOf": "2026-12-06",
+      "cadence": "weekly, SGX Research institutional-vs-retail net fund flow, typically published Mon-Tue for the prior week",
+      "latestPeriod": "week ended 20 Nov 2026 (most recent granular split found); no fresher split has surfaced for weeks ended 27 Nov or 4 Dec",
+      "asOf": "2026-11-20",
       "flows": [
         {
           "investorType": "Institutional (overall)",
           "direction": "inflow",
           "amount": "+38",
-          "unit": "USD million",
+          "unit": "USD mn",
           "period": "week ended 20 Nov 2026",
           "isProxy": false,
-          "note": "Net institutional buying overall, but institutions were net SELLERS (-$137m) of the 15 stocks that fell >=10% in the global semiconductor selloff that week."
+          "note": "Net institutional buying overall, but institutions were net sellers (-$137m) of the 15 stocks that fell >=10% in the global semiconductor selloff that week"
         },
         {
           "investorType": "Retail (overall)",
           "direction": "inflow",
           "amount": "+257.4",
-          "unit": "USD million",
+          "unit": "USD mn",
           "period": "week ended 20 Nov 2026",
           "isProxy": false,
-          "note": "Retail net bought the tech-linked laggards (+$133m across the same 15 worst-hit stocks) -- opposite positioning to institutions."
+          "note": "Retail net bought the tech-linked laggards -- opposite positioning to institutions"
         },
         {
           "investorType": "Institutional - REITs sector",
           "direction": "inflow",
           "amount": "+95.4",
-          "unit": "USD million",
+          "unit": "USD mn",
           "period": "week of ~30 Oct-4 Nov 2026",
           "isProxy": false,
-          "note": "CapitaLand Ascendas REIT +$46.4m, CapitaLand Integrated Commercial Trust +$13.1m led buying as rate-cut expectations built."
+          "note": "CapitaLand Ascendas REIT and CapitaLand Integrated Commercial Trust led buying as rate-cut expectations built"
         },
         {
           "investorType": "Institutional - Banks sector",
           "direction": "outflow",
           "amount": "-88.2",
-          "unit": "USD million",
+          "unit": "USD mn",
           "period": "week of ~30 Oct-4 Nov 2026",
           "isProxy": false,
-          "note": "DBS -$63.4m, OCBC -$24.7m, UOB -$10.2m -- institutions rotated out of the big three banks into REITs the same week."
+          "note": "DBS, OCBC and UOB all saw institutional outflows the same week institutions rotated into REITs"
         }
       ],
-      "trend": "A clear institutional rotation out of Singapore's three big banks into REITs has been underway as rate-cut expectations build, while retail and institutions have been trading in opposite directions on tech-linked names.",
-      "interpretation": "Directly relevant to the owner's largest book exposure (SG REITs/banks/developers): institutional buying supports the REIT sleeve near-term but institutional selling of DBS/OCBC/UOB is a caution flag for the bank sleeve; retail being the only buyer of tech weakness is not a reliable support signal.",
+      "trend": "The STI eked out a modest 0.40% gain over 30 Nov-4 Dec (to 5,008.41); no formal SGX Research institutional-vs-retail split for the weeks ended 27 Nov or 4 Dec had surfaced as of this check, so the week-ended-20-Nov institutional rotation out of banks into REITs remains the latest verified split-level read -- now over two weeks stale.",
+      "interpretation": "Directly relevant to the owner's largest book exposure: the most recent verified split showed institutional buying supporting the REIT sleeve while institutions sold DBS/OCBC/UOB -- a caution flag for the bank sleeve that has since been corroborated by the banks' 16-19% drawdown from highs reported this week, though this specific flow entry is stale and should not be treated as current positioning.",
       "sources": [
         "https://www.tradingview.com/news/moodys:d21dcc6dce119:0-singapore-reits-attract-inflows-as-banks-tech-slide/"
       ],
       "dataGaps": [
-        "No single comprehensive official weekly report covers every counter -- the retail/institutional classification is a broker-code/trade-size heuristic, not a formal regulatory split (unlike Korea's KRX); re-checked 6 Dec 2026 and neither a week-ended-27-Nov nor a week-ended-4-Dec report had surfaced yet, so this entry is carried forward unchanged from the week ended 20 Nov 2026."
+        "No single comprehensive official weekly report covers every counter -- the retail/institutional classification is a broker-code/trade-size heuristic, not a formal regulatory split (unlike Korea's KRX). This entry is carried forward unchanged from the week ended 20 Nov 2026 -- a real reporting gap, not a non-event, given this is the book's largest exposure."
       ]
     },
     {
       "market": "United States",
       "available": false,
-      "cadence": "No official US investor-type split exists. Proxies: ICI weekly fund flows (~2-day lag); LSEG Lipper/EPFR via BofA 'Flow Show' (weekly, Fridays); Vanda Research retail order flow (daily/monthly); JPMorgan Prime Brokerage leverage index (weekly).",
-      "latestPeriod": "Fund flows: week ended 2 Dec 2026; Retail: November 2026 monthly plus ~3 Dec 2026 intraday; Prime-brokerage leverage: late-Nov 2026",
-      "asOf": "2026-12-06",
+      "cadence": "no official split; ICI/Lipper weekly fund flows (~2-day lag), BofA/EPFR global Flow Show (weekly, Fridays), Vanda Research retail order flow (daily/monthly), JPMorgan Prime Brokerage leverage index (weekly) are all proxies",
+      "latestPeriod": "fund flows week ended 2 Dec 2026; retail Nov 2026 monthly + week ended ~3 Dec 2026; prime-brokerage leverage late-Nov 2026",
+      "asOf": "2026-12-03",
       "flows": [
         {
-          "investorType": "All investors (Lipper fund-flow proxy)",
+          "investorType": "All investors (Lipper/ICI fund-flow proxy)",
           "direction": "inflow",
           "amount": "+690",
-          "unit": "USD million",
+          "unit": "USD mn",
           "period": "week ended 2 Dec 2026",
           "isProxy": true,
-          "note": "Essentially flat after ~$30bn of net selling the prior week."
+          "note": "Essentially flat after ~$30bn of net selling the prior week"
         },
         {
           "investorType": "Retail (Vanda Research proxy)",
           "direction": "outflow",
-          "amount": "-1.4 (November total, ex-Nvidia/Anthropic); -338 (single-stock, intraday ~3 Dec)",
-          "unit": "USD billion / USD million",
-          "period": "November 2026 / 3 Dec 2026",
+          "amount": "-1.53 (Nov, ex-Nvidia/Anthropic, third-worst month since 2012); +82 (week ended ~3 Dec, ex-Nvidia/Anthropic, first positive week since Oct)",
+          "unit": "USD bn (Nov) / USD mn (week)",
+          "period": "Nov 2026 / week ended ~3 Dec 2026",
           "isProxy": true,
-          "note": "Weakest retail showing since the pandemic -- retail had been the market's reliable dip-buyer and turned net seller in November."
+          "note": "Retail turned net seller ex-mega-cap-AI in November with early signs of stabilization in December; predates Friday 4 Dec's regional risk-off"
         },
         {
-          "investorType": "Hedge funds / institutions (JPMorgan Prime Brokerage proxy)",
+          "investorType": "Hedge funds/institutions (JPMorgan Prime Brokerage proxy)",
           "direction": "flat",
-          "amount": "Net leverage 11th pct (1yr) / 58th pct (longer history); gross leverage 336% = 95th pct",
+          "amount": "net leverage 11th pct (1yr); gross leverage 336% = 95th pct",
           "unit": "percentile",
           "period": "late Nov 2026",
           "isProxy": true,
-          "note": "Funds have de-grossed net exposure significantly but retain historically high gross leverage, a latent amplifier of volatility."
+          "note": "Funds de-grossed net exposure after a ~4% average November loss but retain historically high gross leverage via long/short restructuring"
         }
       ],
-      "trend": "Retail capitulated after months as the dip-buyer, while hedge funds reduced net exposure but still run elevated gross leverage -- a broad de-risking even though BofA's own 'no capitulation' framing is about valuation/sentiment extremes, not positioning direction.",
+      "trend": "Retail capitulated for most of November as the dip-buyer before showing tentative stabilization in early December (still ex-mega-cap-AI), while hedge funds reduced net exposure but retain elevated gross leverage.",
       "interpretation": "No direct book exposure to US equities, but this is the dominant global risk-appetite backdrop: a genuine US retail/institutional de-risking wave would likely pressure the dollar-liquidity and real-rate channel that also supports both HK/China tech (via risk appetite) and silver/gold miners (via real rates and the dollar).",
       "sources": [
-        "https://ceoeconomy.com/article/retail-traders-sell-stocks-outside-nvidia-margin-debt-falls",
         "https://www.ici.org/research/stats/combined_flows"
       ],
       "dataGaps": [
-        "No US regulator or exchange publishes an official retail-vs-institutional trading split; ICI, EPFR/Lipper, Vanda and JPMorgan Prime Brokerage data are all third-party estimates.",
-        "Next weekly EPFR/Lipper print (week ended 9 Dec 2026) is not due until Fri 11 Dec; this entry is carried forward unchanged from the week ended 2 Dec 2026 as of this 6 Dec run."
+        "No US regulator or exchange publishes an official retail-vs-institutional trading split. Next weekly EPFR/Lipper print (week ended 9 Dec) not due until Fri 11 Dec; no Vanda read yet reflects Friday 4 Dec's selloff."
       ]
     }
   ]
