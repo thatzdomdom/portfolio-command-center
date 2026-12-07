@@ -1,145 +1,147 @@
 {
-  "updated": "2026-12-07",
-  "note": "Mon 7 Dec 2026 07:02 SGT run -- still no new session since Friday 4 Dec's US close (S&P 7297.07 -1.47%, VIX 21.67 +17.4%); markets closed all weekend. CNN's equity Fear & Greed confirmed frozen at Friday's close (40, Fear). Crypto Fear & Greed deepened further into Extreme Fear even as BTC bounced off its weekend low -- sentiment and price diverged. Breadth carried forward from Friday's session (no new session to update). Flow Show's next print (week ended 9 Dec) isn't due until Fri 11 Dec, so this week's data (week ended Wed 2 Dec) is not restamped as new.",
+  "updated": "2026-12-08",
+  "note": "Tue 8 Dec 2026 07:02 SGT run -- Mon 7 Dec US close now the latest session (S&P -1.02% to 7222.54, Nasdaq -1.49% to 23826.0, VIX +7.3% to 23.26). CNN equity Fear & Greed fell to 32 (Fear) at Monday's close per two independent direct fetches (worldmonitor.app, finhacker.cz) -- down from Friday's 40; the 7-component breakdown could not be re-verified for Monday specifically, so the Friday Dec 4 component set is kept with an honest note rather than fabricated. Crypto Fear & Greed read 6 (Extreme Fear) from alternative.me's live API, consistent with the ongoing (though now-debunked) quantum-scare crypto selloff. Breadth: Monday's session breadth (approximate, sourced via aggregated Reuters wrap) shows clear deterioration vs Friday; some figures are aggregator-sourced and flagged lower-confidence where a primary table could not be directly verified. Flows: EPFR/BofA + Lipper week-ended-2-Dec cut is unchanged (next print due Fri 11 Dec) but corroborated via a second data provider (Lipper) with closely matching figures.",
   "fearGreed": {
-    "value": 40,
+    "value": 32,
     "rating": "Fear",
-    "asOf": "2026-12-04 (Friday close -- CNN's index is only computed on trading days; no new reading over the Dec 5-6 weekend, so this remains the latest as of Mon 2026-12-07 07:02 SGT pre-Asia-open)",
-    "prevClose": 47,
-    "prev1w": 29,
-    "prev1m": 34,
+    "asOf": "2026-12-07 (Monday close -- two independent direct fetches confirm 32/Fear; down from Friday's 40 as the selloff deepened)",
+    "prevClose": 40,
+    "prev1w": 47,
+    "prev1m": 29,
     "prev1y": 36,
-    "cryptoValue": 8,
+    "cryptoValue": 6,
     "cryptoRating": "Extreme Fear",
     "components": [
       {
         "name": "Market Momentum",
-        "reading": "19/100 (S&P 500 vs its 125-day avg, fear)",
+        "reading": "19/100 (S&P 500 vs its 125-day avg, Fri 4 Dec reading -- Monday's component-level reading could not be independently verified, likely lower given the further selloff)",
         "signal": "fear"
       },
       {
         "name": "Stock Price Strength",
-        "reading": "32/100 (net new highs/lows)",
+        "reading": "32/100 (net new highs/lows, Fri 4 Dec reading)",
         "signal": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "reading": "58/100 (NYSE volume breadth)",
+        "reading": "58/100 (NYSE volume breadth, Fri 4 Dec reading -- likely lower after Monday's ~2.7:1 decliner/advancer ratio)",
         "signal": "greed"
       },
       {
         "name": "Put/Call Options",
-        "reading": "40/100",
+        "reading": "40/100 (Fri 4 Dec reading)",
         "signal": "neutral"
       },
       {
         "name": "Market Volatility",
-        "reading": "55/100 (VIX 21.67 vs its 50-day avg ~19.7)",
-        "signal": "neutral"
+        "reading": "VIX 23.26 Mon (+7.3%), above its 50-day average and up from Friday's 21.67",
+        "signal": "fear"
       },
       {
         "name": "Safe-Haven Demand",
-        "reading": "55/100",
+        "reading": "55/100 (Fri 4 Dec reading)",
         "signal": "neutral"
       },
       {
         "name": "Junk Bond Demand",
-        "reading": "24/100 (yield-spread based, fear)",
+        "reading": "24/100 (yield-spread based, Fri 4 Dec reading, fear)",
         "signal": "fear"
       }
     ],
     "sources": [
-      "https://www.cnn.com/markets/fear-and-greed",
-      "https://production.dataviz.cnn.io/index/fearandgreed/graphdata/2026-11-01",
+      "https://www.worldmonitor.app/tools/fear-and-greed-index/",
+      "https://www.finhacker.cz/en/fear-and-greed-index-historical-data-and-chart/",
       "https://alternative.me/crypto/fear-and-greed-index/",
-      "https://api.alternative.me/fng/?limit=3"
+      "https://api.alternative.me/fng/?limit=5"
     ]
   },
   "breadth": {
-    "asOf": "2026-12-04 (last completed session, pre-Asia-open Mon Dec 7)",
+    "asOf": "2026-12-07 (Monday's session -- figures below are aggregator-sourced/approximate; flagged where a primary table could not be directly verified)",
     "metrics": [
       {
         "label": "% of S&P 500 above 200-day MA",
-        "value": "approx 61%",
+        "value": "approx 61% as of Dec 3-4 (pre-selloff); no Monday-specific S&P-500-only figure verified",
         "signal": "neutral",
         "pct": 61
       },
       {
         "label": "% of S&P 500 above 50-day MA",
-        "value": "approx 40%, declining",
+        "value": "approx 33% post-selloff (broader-universe proxy, Dec 7), declining from ~40% Dec 4",
         "signal": "bearish",
-        "pct": 40
+        "pct": 33
       },
       {
-        "label": "NYSE advancers/decliners (Dec 4 session)",
-        "value": "decliners led, approx 2,763 advancers vs 2,916 decliners (sources vary on exact ratio)",
+        "label": "NYSE advancers/decliners (Mon Dec 7 session)",
+        "value": "decliners led roughly 2.7-to-1 on NYSE; Nasdaq decliners led roughly 2.3-to-1 (Reuters wrap via aggregator, not independently verified against a primary table)",
         "signal": "bearish",
         "pct": null
       },
       {
         "label": "52-week new highs minus new lows",
-        "value": "approx +59 (218 new highs vs 159 new lows)",
-        "signal": "neutral",
+        "value": "approx -187 on NYSE (58 new highs vs 245 new lows, Mon Dec 7, aggregator-sourced)",
+        "signal": "bearish",
         "pct": null
       },
       {
         "label": "McClellan Oscillator / Summation Index",
-        "value": "Oscillator approx +68 (short-term mildly positive); Summation Index approx -194 (intermediate-term negative)",
+        "value": "no verified numeric reading found for Dec 7/8 -- carried forward as unconfirmed; prior reads were Oscillator approx +68, Summation approx -194 (early Dec, pre-selloff)",
         "signal": "bearish",
         "pct": null
       },
       {
         "label": "Advance-decline line trend",
-        "value": "approx declining/rolling over -- cumulative A-D line has weakened since the Nov-lows rebound stalled",
+        "value": "declining/rolling over -- Monday's decliner-led session (see above) extends the deterioration since the Nov-lows rebound stalled",
         "signal": "bearish",
         "pct": null
       },
       {
         "label": "S&P sectors above their own 200-day MA",
-        "value": "approx 7 of 11 (estimated from sector breadth proxies)",
+        "value": "approx 7-9 of 11 as of Dec 1-4 (pre-selloff, two slightly differing StockCharts cuts); very likely fewer after Monday's broad decline but no Dec 7-specific count verified",
         "signal": "neutral",
         "pct": 64
       }
     ],
-    "note": "Broad market health looks split: a majority of individual constituents still sit above their 200-day MAs, but shorter-term internals (50-day breadth, A-D line, Summation Index) deteriorated sharply into Friday's selloff -- a narrow, mega-cap/AI-driven decline rather than a uniformly broad breakdown.",
+    "note": "Breadth deteriorated further into Monday's close: the post-selloff 50-DMA/200-DMA breadth proxy (33%/31%, broader universe) is sharply worse than the pre-selloff S&P-500-only cut (61%/40%), and NYSE decliners led roughly 2.7-to-1 with new lows outnumbering new highs for the first time in weeks -- a narrow, AI-mega-cap-led decline is now showing signs of broadening into weaker overall participation, not just the mega-cap complex.",
     "sources": [
       "https://chartschool.stockcharts.com/table-of-contents/market-indicators/percent-above-moving-average",
       "https://www.mcoscillator.com/market_breadth_data/",
-      "https://www.barchart.com/stocks/quotes/$S5TH/technical-analysis"
+      "https://www.barchart.com/stocks/quotes/$S5TH/technical-analysis",
+      "https://stockmarketwatch.com/market-trends/technicals",
+      "https://condoredge.com/stocks/market-breadth"
     ]
   },
   "flows": {
-    "asOf": "2026-12-07",
-    "period": "week ending Wed 2 Dec 2026 (EPFR/BofA Flow Show + Lipper data, published ~Dec 4-5 2026; latest available weekly cut, predates Friday Dec 4's risk-off tumble)",
-    "narrative": "In the week to Wed Dec 2, cash kept winning: money-market funds drew a very large net inflow (the biggest since April 2020 per Lipper's US-only cut) while bond funds logged a third straight weekly outflow. Equities still extended inflow streaks on the surface -- US equities notched a ninth straight weekly inflow (smallest in 6 weeks) and Europe led DM inflows -- but Japan and Chinese onshore funds bled out, and gold funds added a modest inflow as a quiet safe-haven hedge. None of this yet reflects Friday Dec 4's selloff or the VIX spike to 21.67.",
+    "asOf": "2026-12-08",
+    "period": "week ending Wed 2 Dec 2026 (EPFR/BofA Flow Show + LSEG Lipper data, published ~Dec 4-5 2026; still the latest available weekly cut -- next print due Fri 11 Dec; corroborated this run via a second provider, LSEG Lipper, with closely matching figures)",
+    "narrative": "Re-verified against a second data provider (LSEG Lipper via Reuters) this run, closely matching the prior BofA/EPFR read: in the week to Wed Dec 2, global equity funds drew +$17.14B led by Europe (+$11.65B, up 81% w/w) while US equity funds added only +$690M. Cash kept winning -- US money-market funds drew +$124.27B, the largest since April 2020, as investors positioned for the Dec 9-10 FOMC -- while global bond funds fell -$4.49B even as US bond funds eked out a small +$248M inflow. EM equities extended a 9th straight weekly inflow (+$2.1B) while EM bonds fell. None of this yet reflects Friday Dec 4's selloff or Monday's further slide, both of which land in the next (Fri 11 Dec) print.",
     "regions": [
       {
         "region": "US Equities",
         "direction": "inflow",
-        "amount": "+$14.5B",
-        "amountUSD": 14500000000,
-        "note": "9th straight weekly inflow but smallest in 6 weeks; large-cap funds saw net selling within the total"
+        "amount": "+$689.73M (Lipper) / +$14.5B (BofA/EPFR, broader cut)",
+        "amountUSD": 689730000,
+        "note": "Modest rebound after the prior week's ~$30bn outflow per Lipper; BofA/EPFR's broader-scope figure is larger but both sources agree on a 9th straight week of inflow and a deceleration vs prior weeks"
       },
       {
         "region": "Europe/Intl DM",
         "direction": "inflow",
         "amount": "+$11.65B",
         "amountUSD": 11650000000,
-        "note": "Led all DM regions, helped by eurozone inflation undershooting forecast"
+        "note": "Led all DM regions, up 81% w/w from +$6.43B the prior week"
       },
       {
         "region": "EM",
         "direction": "inflow",
-        "amount": "~+$2.1B",
+        "amount": "+$2.1B",
         "amountUSD": 2100000000,
-        "note": "9th consecutive week of inflows; some trackers cite up to +$3.2B depending on methodology"
+        "note": "9th consecutive week of inflows; EM bond funds fell -$1.27B the same week, a split rotation within EM"
       },
       {
         "region": "China",
         "direction": "outflow",
         "amount": "~-$2.0B",
         "amountUSD": -2000000000,
-        "note": "Approximation from mainland equity-ETF outflow data; a clean regional cut for this exact week was not confirmable"
+        "note": "Approximation from mainland equity-ETF outflow data; a clean regional cut for this exact week was not confirmable from either provider"
       },
       {
         "region": "Japan",
@@ -151,55 +153,56 @@
       {
         "region": "Money-market/Cash",
         "direction": "inflow",
-        "amount": "+$96.3B (BofA/EPFR); +$124.3B US-only (Lipper)",
-        "amountUSD": 96300000000,
-        "note": "Largest weekly net purchase into US money-market funds since April 2020 (Lipper)"
+        "amount": "+$124.27B (Lipper, US-only, largest since April 2020); +$96.3B (BofA/EPFR, global)",
+        "amountUSD": 124270000000,
+        "note": "Both providers confirm a multi-year-high cash-hoarding week ahead of the Fed decision"
       },
       {
         "region": "Bonds/Credit",
         "direction": "outflow",
-        "amount": "-$12.0B",
-        "amountUSD": -12000000000,
-        "note": "3rd straight weekly outflow, the largest since April 2025"
+        "amount": "-$4.49B (Lipper, global bond funds); -$12.0B (BofA/EPFR cut)",
+        "amountUSD": -4490000000,
+        "note": "US bond funds alone were roughly flat (+$248M, ending 2 weeks of outflow); the net global outflow is concentrated in non-US credit/sovereign bonds"
       },
       {
         "region": "Gold",
         "direction": "inflow",
-        "amount": "+$1.2B",
-        "amountUSD": 1200000000,
-        "note": "Precious-metals funds kept drawing steady safe-haven demand"
+        "amount": "+$257M (Lipper) / +$1.2B (BofA/EPFR cut)",
+        "amountUSD": 257000000,
+        "note": "Precious-metals funds drew a modest safe-haven inflow on both readings, a partial reversal of prior outflows"
       }
     ],
     "movements": [
       {
         "from": "Bonds/Credit",
         "to": "Money-market/Cash",
-        "amount": "~$12B+",
-        "note": "3rd straight week of bond outflows funding the record cash pile ahead of Fed repricing"
+        "amount": "~$100B+",
+        "note": "Record-since-April-2020 cash hoarding funded in part by continued global bond outflows ahead of the Dec 9-10 FOMC"
       },
       {
-        "from": "US large-cap equities",
-        "to": "Money-market/Cash",
-        "amount": "~$4-8B",
-        "note": "Net US equity inflow masked large-cap outflows as investors rotated into multi-cap/defensive and cash"
+        "from": "US equities (relative)",
+        "to": "Europe/Intl DM equities",
+        "amount": "~$11B",
+        "note": "Europe's inflow (+$11.65B, +81% w/w) vastly outpaced the US's modest +$690M rebound"
       },
       {
-        "from": "Japan equities",
-        "to": "Europe/EM equities",
-        "amount": "~$3B",
-        "note": "Japan's 3rd straight outflow week coincided with Europe's largest DM inflow and EM's 9th straight inflow week"
+        "from": "EM bonds",
+        "to": "EM equities",
+        "amount": "~$3.4B combined swing",
+        "note": "EM equities' 9th straight inflow week came alongside an EM bond outflow -- a split rotation within the EM complex itself"
       },
       {
         "from": "Risk assets broadly",
         "to": "Gold/precious metals",
-        "amount": "~$1.2B",
-        "note": "Steady, if modest, safe-haven fund demand building into Friday's VIX spike and crypto crash"
+        "amount": "~$0.3-1.2B",
+        "note": "Small but positive safe-haven fund demand building into the VIX spike and Monday's continued equity slide"
       }
     ],
     "sources": [
       "https://piqmarkets.com/story/global-equity-funds-draw-17-14b-weekly-inflow-led-by-europe",
       "https://piqmarkets.com/story/us-money-market-funds-drew-124-27b-in-week-to-december-2",
-      "https://www.investing.com/news/economy-news/us-money-market-fund-inflows-hit-a-612year-high-on-expectations-of-fed-rate-hikes-5067137"
+      "https://kfgo.com/2026/12/04/weekly-inflows-return-to-global-equity-funds-led-by-purchases-in-europe/",
+      "https://en.coinotag.com/bank-of-america-money-market-rush-no-bottom-signal"
     ]
   }
 }
