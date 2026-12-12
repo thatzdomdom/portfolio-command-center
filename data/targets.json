@@ -1,0 +1,823 @@
+{
+ "asOf": "2026-12-07",
+ "generatedAt": "2026-12-07T23:02:32.056Z",
+ "status": "SHADOW — published and diffed daily, no action asked. Shadow started 2026-09-12; ratification is the owner's after 90 days.",
+ "regime": {
+  "status": "default · CIO recommendation · unconfirmed",
+  "asOf": "2026-09-12",
+  "expected": "~13% CAGR at ~-25% max drawdown at the risk-sleeve level (post-mortem); roughly -12% to -15% at net-worth level once property, SSB, T-bill and cash ballast is counted",
+  "notRules": [
+   "P&L-triggered de-grossing (tested: harmful, return/drawdown 0.67 vs 0.80)",
+   "volatility ceiling (tested: harmful; high-vol bucket was the best over 12y)"
+  ],
+  "killSwitch": "a signal is switched off when its live realised slope turns negative — calibration, not P&L"
+ },
+ "policy": {
+  "riskPerNameVolTarget": 0.04,
+  "maxSingleName": 0.1,
+  "maxCluster": 0.2,
+  "clusterMergeCorrelation": 0.75,
+  "lookbackDays": 60
+ },
+ "quotedSleeveSGD": 1649250,
+ "portfolioVolActualPct": 14.9,
+ "portfolioVolTargetPct": 3.2,
+ "cash": {
+  "target": 0.9
+ },
+ "eligible": 1,
+ "universe": 39,
+ "clusters": [
+  {
+   "name": "GDX+SILJ+SLVP+XAG",
+   "members": [
+    "GDX",
+    "SILJ",
+    "SLVP",
+    "XAG"
+   ],
+   "actualWeight": 0.2177,
+   "targetWeight": 0,
+   "actualRiskShare": 0.6111,
+   "targetRiskShare": 0,
+   "overCapActual": true
+  },
+  {
+   "name": "0981",
+   "members": [
+    "0981"
+   ],
+   "actualWeight": 0.0568,
+   "targetWeight": 0,
+   "actualRiskShare": 0.109,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "1810",
+   "members": [
+    "1810"
+   ],
+   "actualWeight": 0.0646,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0909,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "0700",
+   "members": [
+    "0700"
+   ],
+   "actualWeight": 0.0373,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0409,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "H13",
+   "members": [
+    "H13"
+   ],
+   "actualWeight": 0.0255,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0161,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "F99",
+   "members": [
+    "F99"
+   ],
+   "actualWeight": 0.08,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0149,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "C09",
+   "members": [
+    "C09"
+   ],
+   "actualWeight": 0.0305,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0148,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "Z25",
+   "members": [
+    "Z25"
+   ],
+   "actualWeight": 0.0187,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0132,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "U14",
+   "members": [
+    "U14"
+   ],
+   "actualWeight": 0.0234,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0111,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "AU8U",
+   "members": [
+    "AU8U"
+   ],
+   "actualWeight": 0.0231,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0111,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "D05",
+   "members": [
+    "D05"
+   ],
+   "actualWeight": 0.1197,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0107,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "W05",
+   "members": [
+    "W05"
+   ],
+   "actualWeight": 0.0282,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0107,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "BS6",
+   "members": [
+    "BS6"
+   ],
+   "actualWeight": 0.0259,
+   "targetWeight": 0.1,
+   "actualRiskShare": 0.0106,
+   "targetRiskShare": 1,
+   "overCapActual": false
+  },
+  {
+   "name": "S20",
+   "members": [
+    "S20"
+   ],
+   "actualWeight": 0.047,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0096,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "WJP",
+   "members": [
+    "WJP"
+   ],
+   "actualWeight": 0.0629,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0078,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "T24",
+   "members": [
+    "T24"
+   ],
+   "actualWeight": 0.008,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0034,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "5E2",
+   "members": [
+    "5E2"
+   ],
+   "actualWeight": 0.0153,
+   "targetWeight": 0,
+   "actualRiskShare": 0.003,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "K71U",
+   "members": [
+    "K71U"
+   ],
+   "actualWeight": 0.0067,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0023,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "M01",
+   "members": [
+    "M01"
+   ],
+   "actualWeight": 0.0076,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0019,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "BQM",
+   "members": [
+    "BQM"
+   ],
+   "actualWeight": 0.0058,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0019,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "Z74",
+   "members": [
+    "Z74"
+   ],
+   "actualWeight": 0.0182,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0017,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "N2IU",
+   "members": [
+    "N2IU"
+   ],
+   "actualWeight": 0.004,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0016,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "VNM",
+   "members": [
+    "VNM"
+   ],
+   "actualWeight": 0.0056,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0015,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "S08",
+   "members": [
+    "S08"
+   ],
+   "actualWeight": 0.0015,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0013,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "G92",
+   "members": [
+    "G92"
+   ],
+   "actualWeight": 0.0015,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0011,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "O5RU",
+   "members": [
+    "O5RU"
+   ],
+   "actualWeight": 0.0048,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0009,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "B73",
+   "members": [
+    "B73"
+   ],
+   "actualWeight": 0.0203,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0008,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "B28",
+   "members": [
+    "B28"
+   ],
+   "actualWeight": 0.0052,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0007,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "C38U",
+   "members": [
+    "C38U"
+   ],
+   "actualWeight": 0.0021,
+   "targetWeight": 0,
+   "actualRiskShare": 0.0002,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "E5H",
+   "members": [
+    "E5H"
+   ],
+   "actualWeight": 0.0027,
+   "targetWeight": 0,
+   "actualRiskShare": 0,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "H07",
+   "members": [
+    "H07"
+   ],
+   "actualWeight": 0.0058,
+   "targetWeight": 0,
+   "actualRiskShare": -0.0001,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "A7RU",
+   "members": [
+    "A7RU"
+   ],
+   "actualWeight": 0.0033,
+   "targetWeight": 0,
+   "actualRiskShare": -0.0002,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "S7OU",
+   "members": [
+    "S7OU"
+   ],
+   "actualWeight": 0.0014,
+   "targetWeight": 0,
+   "actualRiskShare": -0.0002,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "F03",
+   "members": [
+    "F03"
+   ],
+   "actualWeight": 0.0062,
+   "targetWeight": 0,
+   "actualRiskShare": -0.0004,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "H18",
+   "members": [
+    "H18"
+   ],
+   "actualWeight": 0.0047,
+   "targetWeight": 0,
+   "actualRiskShare": -0.0015,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  },
+  {
+   "name": "L19",
+   "members": [
+    "L19"
+   ],
+   "actualWeight": 0.0078,
+   "targetWeight": 0,
+   "actualRiskShare": -0.0024,
+   "targetRiskShare": 0,
+   "overCapActual": false
+  }
+ ],
+ "diff": [
+  {
+   "t": "D05",
+   "n": "DBS Group",
+   "gateOn": false,
+   "vol60": 16.2,
+   "target": 0,
+   "actual": 0.1197,
+   "delta": -0.1197,
+   "riskShareActual": 0.0107
+  },
+  {
+   "t": "F99",
+   "n": "Fraser & Neave",
+   "gateOn": false,
+   "vol60": 18.6,
+   "target": 0,
+   "actual": 0.08,
+   "delta": -0.08,
+   "riskShareActual": 0.0149
+  },
+  {
+   "t": "BS6",
+   "n": "YZJ Shipbuilding",
+   "gateOn": true,
+   "vol60": 31.8,
+   "target": 0.1,
+   "actual": 0.0259,
+   "delta": 0.0741,
+   "riskShareActual": 0.0106
+  },
+  {
+   "t": "1810",
+   "n": "Xiaomi Corp",
+   "gateOn": false,
+   "vol60": 49.4,
+   "target": 0,
+   "actual": 0.0646,
+   "delta": -0.0646,
+   "riskShareActual": 0.0909
+  },
+  {
+   "t": "GDX",
+   "n": "VanEck Gold Miners (GDX)",
+   "gateOn": false,
+   "vol60": 51.1,
+   "target": 0,
+   "actual": 0.0645,
+   "delta": -0.0645,
+   "riskShareActual": 0.1766
+  },
+  {
+   "t": "XAG",
+   "n": "Silver — unallocated (IBKR)",
+   "gateOn": false,
+   "vol60": 45.8,
+   "target": 0,
+   "actual": 0.0633,
+   "delta": -0.0633,
+   "riskShareActual": 0.155
+  },
+  {
+   "t": "WJP",
+   "n": "VICOM",
+   "gateOn": false,
+   "vol60": 12,
+   "target": 0,
+   "actual": 0.0629,
+   "delta": -0.0629,
+   "riskShareActual": 0.0078
+  },
+  {
+   "t": "0981",
+   "n": "SMIC",
+   "gateOn": false,
+   "vol60": 60.9,
+   "target": 0,
+   "actual": 0.0568,
+   "delta": -0.0568,
+   "riskShareActual": 0.109
+  },
+  {
+   "t": "S20",
+   "n": "Straits Trading",
+   "gateOn": false,
+   "vol60": 19.8,
+   "target": 0,
+   "actual": 0.047,
+   "delta": -0.047,
+   "riskShareActual": 0.0096
+  },
+  {
+   "t": "SLVP",
+   "n": "iShares Global Silver",
+   "gateOn": false,
+   "vol60": 56.2,
+   "target": 0,
+   "actual": 0.0454,
+   "delta": -0.0454,
+   "riskShareActual": 0.1393
+  },
+  {
+   "t": "SILJ",
+   "n": "ETFMG Jr Silver Miners",
+   "gateOn": false,
+   "vol60": 57.4,
+   "target": 0,
+   "actual": 0.0445,
+   "delta": -0.0445,
+   "riskShareActual": 0.1402
+  },
+  {
+   "t": "0700",
+   "n": "Tencent Holdings",
+   "gateOn": false,
+   "vol60": 35.2,
+   "target": 0,
+   "actual": 0.0373,
+   "delta": -0.0373,
+   "riskShareActual": 0.0409
+  },
+  {
+   "t": "C09",
+   "n": "City Developments",
+   "gateOn": false,
+   "vol60": 31.2,
+   "target": 0,
+   "actual": 0.0305,
+   "delta": -0.0305,
+   "riskShareActual": 0.0148
+  },
+  {
+   "t": "W05",
+   "n": "Wing Tai Holdings",
+   "gateOn": false,
+   "vol60": 18.9,
+   "target": 0,
+   "actual": 0.0282,
+   "delta": -0.0282,
+   "riskShareActual": 0.0107
+  },
+  {
+   "t": "H13",
+   "n": "Ho Bee Land",
+   "gateOn": false,
+   "vol60": 29,
+   "target": 0,
+   "actual": 0.0255,
+   "delta": -0.0255,
+   "riskShareActual": 0.0161
+  },
+  {
+   "t": "U14",
+   "n": "UOL Group",
+   "gateOn": false,
+   "vol60": 22.6,
+   "target": 0,
+   "actual": 0.0234,
+   "delta": -0.0234,
+   "riskShareActual": 0.0111
+  },
+  {
+   "t": "AU8U",
+   "n": "CapLand China Trust",
+   "gateOn": false,
+   "vol60": 19.5,
+   "target": 0,
+   "actual": 0.0231,
+   "delta": -0.0231,
+   "riskShareActual": 0.0111
+  },
+  {
+   "t": "B73",
+   "n": "Global Investments",
+   "gateOn": false,
+   "vol60": 10.5,
+   "target": 0,
+   "actual": 0.0203,
+   "delta": -0.0203,
+   "riskShareActual": 0.0008
+  },
+  {
+   "t": "Z25",
+   "n": "Yanlord Land",
+   "gateOn": false,
+   "vol60": 42.7,
+   "target": 0,
+   "actual": 0.0187,
+   "delta": -0.0187,
+   "riskShareActual": 0.0132
+  },
+  {
+   "t": "Z74",
+   "n": "Singtel",
+   "gateOn": false,
+   "vol60": 18.9,
+   "target": 0,
+   "actual": 0.0182,
+   "delta": -0.0182,
+   "riskShareActual": 0.0017
+  },
+  {
+   "t": "5E2",
+   "n": "Seatrium",
+   "gateOn": false,
+   "vol60": 41.4,
+   "target": 0,
+   "actual": 0.0153,
+   "delta": -0.0153,
+   "riskShareActual": 0.003
+  },
+  {
+   "t": "T24",
+   "n": "Tuan Sing Holdings",
+   "gateOn": false,
+   "vol60": 45.1,
+   "target": 0,
+   "actual": 0.008,
+   "delta": -0.008,
+   "riskShareActual": 0.0034
+  },
+  {
+   "t": "L19",
+   "n": "Lum Chang Holdings",
+   "gateOn": false,
+   "vol60": 39.2,
+   "target": 0,
+   "actual": 0.0078,
+   "delta": -0.0078,
+   "riskShareActual": -0.0024
+  },
+  {
+   "t": "M01",
+   "n": "Metro Holdings",
+   "gateOn": false,
+   "vol60": 40.4,
+   "target": 0,
+   "actual": 0.0076,
+   "delta": -0.0076,
+   "riskShareActual": 0.0019
+  },
+  {
+   "t": "K71U",
+   "n": "Keppel REIT",
+   "gateOn": false,
+   "vol60": 19.6,
+   "target": 0,
+   "actual": 0.0067,
+   "delta": -0.0067,
+   "riskShareActual": 0.0023
+  },
+  {
+   "t": "F03",
+   "n": "Food Empire",
+   "gateOn": false,
+   "vol60": 41.7,
+   "target": 0,
+   "actual": 0.0062,
+   "delta": -0.0062,
+   "riskShareActual": -0.0004
+  },
+  {
+   "t": "BQM",
+   "n": "Tiong Woon",
+   "gateOn": false,
+   "vol60": 25.2,
+   "target": 0,
+   "actual": 0.0058,
+   "delta": -0.0058,
+   "riskShareActual": 0.0019
+  },
+  {
+   "t": "H07",
+   "n": "Stamford Land",
+   "gateOn": false,
+   "vol60": 20.4,
+   "target": 0,
+   "actual": 0.0058,
+   "delta": -0.0058,
+   "riskShareActual": -0.0001
+  },
+  {
+   "t": "VNM",
+   "n": "VanEck Vietnam (VNM)",
+   "gateOn": false,
+   "vol60": 19.1,
+   "target": 0,
+   "actual": 0.0056,
+   "delta": -0.0056,
+   "riskShareActual": 0.0015
+  },
+  {
+   "t": "B28",
+   "n": "Bonvests Holdings",
+   "gateOn": false,
+   "vol60": 15.6,
+   "target": 0,
+   "actual": 0.0052,
+   "delta": -0.0052,
+   "riskShareActual": 0.0007
+  },
+  {
+   "t": "O5RU",
+   "n": "AIMS APAC REIT",
+   "gateOn": false,
+   "vol60": 18.3,
+   "target": 0,
+   "actual": 0.0048,
+   "delta": -0.0048,
+   "riskShareActual": 0.0009
+  },
+  {
+   "t": "H18",
+   "n": "Hotel Grand Central",
+   "gateOn": false,
+   "vol60": 21.6,
+   "target": 0,
+   "actual": 0.0047,
+   "delta": -0.0047,
+   "riskShareActual": -0.0015
+  },
+  {
+   "t": "N2IU",
+   "n": "Mapletree PACT",
+   "gateOn": false,
+   "vol60": 19.4,
+   "target": 0,
+   "actual": 0.004,
+   "delta": -0.004,
+   "riskShareActual": 0.0016
+  },
+  {
+   "t": "A7RU",
+   "n": "Keppel Infra Trust",
+   "gateOn": false,
+   "vol60": 14,
+   "target": 0,
+   "actual": 0.0033,
+   "delta": -0.0033,
+   "riskShareActual": -0.0002
+  },
+  {
+   "t": "E5H",
+   "n": "Golden Agri-Resources",
+   "gateOn": false,
+   "vol60": 34.5,
+   "target": 0,
+   "actual": 0.0027,
+   "delta": -0.0027,
+   "riskShareActual": 0
+  },
+  {
+   "t": "C38U",
+   "n": "CapLand Integrated Comm",
+   "gateOn": false,
+   "vol60": 16.5,
+   "target": 0,
+   "actual": 0.0021,
+   "delta": -0.0021,
+   "riskShareActual": 0.0002
+  },
+  {
+   "t": "G92",
+   "n": "China Aviation Oil",
+   "gateOn": false,
+   "vol60": 38.6,
+   "target": 0,
+   "actual": 0.0015,
+   "delta": -0.0015,
+   "riskShareActual": 0.0011
+  },
+  {
+   "t": "S08",
+   "n": "SingPost",
+   "gateOn": false,
+   "vol60": 35.1,
+   "target": 0,
+   "actual": 0.0015,
+   "delta": -0.0015,
+   "riskShareActual": 0.0013
+  },
+  {
+   "t": "S7OU",
+   "n": "Asian Pay TV Trust",
+   "gateOn": false,
+   "vol60": 31.5,
+   "target": 0,
+   "actual": 0.0014,
+   "delta": -0.0014,
+   "riskShareActual": -0.0002
+  }
+ ]
+}
