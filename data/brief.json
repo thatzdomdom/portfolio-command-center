@@ -1,45 +1,65 @@
 {
-  "date": "2026-12-16T07:30:00+08:00",
+  "date": "2026-12-18T07:30:00+08:00",
   "tldr": [
-    "Tuesday's US close was the sharpest down day of the stretch -- S&P -1.30%, Dow -1.62%, VIX +3.21% to 25.40 -- on a hot core PPI print (0.4% m/m vs 0.2% consensus) that revived Fed-hike bets; the Dow and Nasdaq erased their 2026 gains.",
-    "The AI-capex financing-contagion story escalated from spread-widening to project-level construction halts (Nscale's WV data-center halt, CoreWeave's bond-to-equity pivot) -- the regime is now 'risk-off entrenches', riskOnProb down to 0.35 from 0.40.",
-    "Gold/silver caught a genuine safe-haven bid (SLV +2.2%, GDX +0.7%, GC=F +1.0%) WHILE equities, oil and even rare earths (MP -2.4%, Lynas -2.4%, UUUU -5.0%) traded with broad risk-off beta -- precious metals, not rare earths, are this cycle's hedge.",
-    "The levered silver margin-call distance is thin: stressed call $44.23 is only ~3% above SI=F's $42.96, and leverage sits at 2.306x against a 1.4x ceiling -- the one-action engine flags this as the dominant risk item again today.",
-    "Fear & Greed fell to 23 (Extreme Fear); breadth confirms a genuinely broad selloff (all 11 S&P sectors red, ~3:1 declining NYSE issues), not a narrow mega-cap air-pocket.",
-    "SGX banks (DBS -2.2%, OCBC -1.6%) sold off on sentiment despite minimal direct AI-loan exposure (both under 1-5% of loan books) -- several desks are framing this as a dividend-yield buying opportunity rather than a credit warning."
+    "Chip-led melt-up extended a second day (S&P +3.19% to 7196.60, Nasdaq +4.14%, VIX -14.26% to 20.38) on Trump-Xi G20 chip-export remarks, but breadth stayed negative underneath -- a 74th straight session with more 52-week new lows than new highs -- a narrow, mega-cap rally, not a broad one.",
+    "Silver and gold rallied WITH equities, not instead of them (silver futures +5.39% to $43.61, gold +2.07% to $3714): COMEX silver stocks hit a 5-year low with backwardation and lease rates spiking -- physical tightness, not just safe-haven flow, backs the levered-silver sleeve.",
+    "Central banks diverged sharply overnight: ECB hiked to a 2.90% refi rate (deposit 2.75%), the BOE surprised with a 5-4 hold at 4.00% against a priced-in hike, and the BOJ decides TODAY at 11:30 SGT (expected: hike to 1.50%, a 30-year high) -- live yen-carry-unwind risk right before SGX/HKEX open.",
+    "AI-credit stress remains unresolved beneath the rally: CoreWeave's 5Y CDS sits near record levels (~1,300bp, ~68% implied 5yr default probability) and Oracle's swaps are at record wides -- credit markets have not confirmed the equity melt-up.",
+    "Two genuine SGX-sleeve deteriorations, not just sentiment: Seatrium down >27% in two weeks with ~220 job cuts and a shrinking order backlog, and DBS/OCBC down 17.5-22% off 2026 highs on deposit-cost margin compression.",
+    "Smart-money convergence: NVDA is the single most-discussed ticker across congress, 13F whales and Reddit simultaneously this week, but conviction is split -- the highest-variance name on the board into year-end."
   ],
   "whatChanged": [
-    "intel.json: 15 fresh Congress trades (Jensen Huang NVDA whipsaw, Tuberville's largest-ever AAPL/GOOGL/ORCL trim) and 6 consensus signals refreshed; 11 insider filings refreshed across SEC/SGXNet/HKEX, including a correction -- a prior BlackRock 1810.HK entry was mislabeled 'sell' and is now corrected to 'buy' (Nov 30, pushing BlackRock back above the 5% Xiaomi threshold).",
-    "model.json: macro regime deepened to 'Risk-off entrenches' (riskOnProb 0.35, was 0.40) on the construction-halt escalation; all 40 calls + 9 rare-earth priors re-grounded in Tuesday's session and current credit-spread/Fed data.",
-    "market.json: Fear & Greed fell to 23 (Extreme Fear, was 24); breadth and flows refreshed -- flows remain a week stale (week-ended-9-Dec cuts), next cadence Thu/Fri 17-18 Dec.",
-    "news.json: 14 items refreshed (PPI print, Williams Fed remarks, AI-debt contagion, Lynas/Meteoric court hearing, Xiaomi outlook cut, Mapletree SGX IPO filing); corrected one item that had incorrectly referenced UOB, a stock not held on this book.",
-    "flows-investors.json: Korea and HK daily prints refreshed to 15 Dec; Japan and Singapore weekly splits remain stale (unpublished / ~26 days old respectively) and are labelled as carried forward.",
-    "investors.json: Trump profile note extended for a genuine disclosure item -- Senate Democrats flagged a 49% UAE-linked stake in World Liberty Financial via a November 2026 OGE 278-T; Forbes' headline net worth (~$6.0B) is unchanged, so totalValue/categories were held fixed. sectorConcentration untouched (Q4 13Fs not due until mid-Feb 2027).",
-    "track.json: today's 40-call snapshot appended; a truncation bug that would have deleted two historical snapshots (2026-08-04, 2026-08-06) was caught and the lost snapshots were restored from git history before writing -- append-only history is intact at 122 snapshots."
+    "Intel: 15 fresh congressional trades from a mix of members + 6 multi-investor convergence signals (NVDA, AMD, AVGO, MU, MSFT, SPCX); insiders section unchanged -- a 14-day sweep of all 14 tracked US/SGX/HKEX names found no new filings beyond the Xiaomi (Lin Bin) and Wing Tai (Cheng Wai Keung) items already on file.",
+    "Model: macro regime re-framed as 'chip-led melt-up colliding with hawkish global tightening & AI-credit stress' (riskOnProb 0.44 -> 0.58); all 40 universe calls and all 9 rare-earth calls refreshed off Thursday 17 Dec's close.",
+    "Market: Fear & Greed at 32 (Fear), with a bearish breadth divergence underneath Thursday's rally (McClellan Summation -593.6, a 74-session new-lows streak); the latest weekly fund-flow print still predates Thursday's move.",
+    "News: 14 fresh items refreshed (COMEX silver 5-year-low stocks, Nvidia's ~10% rally, today's BOJ decision preview, the ECB hike / BOE surprise hold, Seatrium's job cuts, DBS/OCBC's drawdown).",
+    "Flows: Japan, Korea, Hong Kong and China refreshed to their latest available prints; Singapore's institutional/retail split remains ~28 days stale (no newer SGX Research release found despite another dedicated check); the US remains proxy-only.",
+    "Investors.json: left untouched this run -- sectorConcentration is quarterly (no new quarter since Q3 2026) and profiles were already refreshed two days ago, within the at-most-weekly cadence.",
+    "Track: today's snapshot appended with correct ticker symbols. Note: yesterday's (17 Dec) snapshot was written with placeholder array indices ('0'..'39') instead of real tickers -- a bug from that run. Left unmodified per the append-only rule; flagging for a code-side fix rather than rewriting history."
   ],
   "regime": {
-    "label": "Risk-off entrenches: AI-capex financing contagion escalates from spread-widening to project-level construction halts as a hawkish Fed chokes off liquidity -- gold/silver catch a genuine safe-haven bid while equities, oil, and even rare earths trade with broad risk-off beta",
-    "riskOn": 0.35,
-    "oneLiner": "A second distinct VIX pop this week (25.40) confirms the AI-financing stress has moved from balance sheets to actual project cancellations, with little room for a durable bounce until credit spreads stop widening."
+    "label": "Chip-Led Melt-Up Colliding With Hawkish Global Tightening & AI-Credit Stress",
+    "riskOn": 0.58,
+    "oneLiner": "A genuine two-day chip-led equity and commodity melt-up is running directly against a synchronized global hiking cycle and unresolved AI-infrastructure credit stress -- constructive near-term momentum, not a clean macro all-clear."
   },
   "topNews": [
-    { "headline": "Dow sheds 786 points, S&P falls 1.3% as hot core PPI reignites Fed hike fears", "impact": "bearish", "actionable": "This was a genuine fear-spike risk-off session, so expect HK tech and SGX risk assets to gap lower in sympathy at today's Asia open even though gold/silver held up." },
-    { "headline": "AI debt bonanza cools as Fed hikes bite: CoreWeave's $3bn stock sale, Oracle 5-yr default odds triple, Fitch flags contagion risk", "impact": "bearish", "actionable": "Rising AI credit stress is now a standalone systemic risk-off driver that can hit HK tech and SGX bank risk appetite even without direct AI-loan exposure." },
-    { "headline": "NY Fed's Williams: further rate hikes likely needed in 2027 as AI fuels persistent inflation", "impact": "bearish", "actionable": "A Fed committed to hiking through 2027 is a structural headwind for non-yielding gold/silver unless credit-contagion fear keeps suppressing real yields." },
-    { "headline": "DBS and OCBC well off their 2026 highs as AI-credit jitters hit SGX banks despite limited direct exposure", "impact": "mixed", "actionable": "With AI-loan exposure limited but yields pushed up on sentiment-driven selling, several desks read this as a valuation opportunity to add to the bank basket." },
-    { "headline": "Hang Seng falls as a firm dollar and AI-valuation reset hit tech, but mainland Southbound buying cushions Tencent and SMIC", "impact": "mixed", "actionable": "Persistent southbound inflows into the dip are a signal to watch for whether HK tech decouples from the Wall Street AI selloff at today's open." }
+    {
+      "headline": "Nvidia jumps ~10%, chip stocks drive 2.9%+/4% Wall St rally on China chip-export signals",
+      "impact": "bullish",
+      "actionable": "The overnight US chip-sector relief rally and China chip-export speculation should carry into Friday's HK open, supportive for SMIC (0981.HK) sentiment, though the export-easing headline is unconfirmed policy, not fact."
+    },
+    {
+      "headline": "COMEX silver stocks hit 5-year low as backwardation and lease rates spike",
+      "impact": "bullish",
+      "actionable": "Physical tightness and a structural deficit back the long silver/miners thesis into the Asia open; let Thursday's +5.39% silver futures move and miner strength run rather than fade it."
+    },
+    {
+      "headline": "BOJ rate decision due 11:30 SGT today; markets price a hike to 1.50%, a 30-year high",
+      "impact": "mixed",
+      "actionable": "A confirmed BOJ hike would strengthen JPY and could pressure carry-trade-funded risk assets right at Asia's open -- watch for knee-jerk weakness in HK tech and SGX financials if the hike is delivered."
+    },
+    {
+      "headline": "Seatrium down >27% in two weeks; cuts ~220 Singapore jobs as backlog shrinks",
+      "impact": "bearish",
+      "actionable": "A shrinking order backlog and workforce cuts point to a genuine order-book air pocket, not just sentiment -- Seatrium looks like the weakest link in the SGX industrials book right now."
+    },
+    {
+      "headline": "DBS, OCBC, UOB shares down 17.5-22% from 2026 highs on margin and AI-linked jitters",
+      "impact": "bearish",
+      "actionable": "The bank sleeve is in a valuation reset driven by margin compression, not just a one-day wobble -- reassess DBS/OCBC position sizing rather than buying the dip until deposit-cost trends stabilize."
+    }
   ],
   "signals": [
-    "No model call currently clears the pUp3m >=0.6/<=0.4-with-confidence->=0.55 bar -- the risk-off regime is deliberately being priced with low-conviction, near-coin-flip probabilities rather than a fabricated edge.",
-    "Consider watching NVDA: Congress is trading both directions through the Jensen Huang resignation/reinstatement saga (Meuser sold before the scandal, Rand Paul bought into it, Salazar added after reinstatement) -- a crowded, two-way name rather than a directional tell.",
-    "Consider watching ORCL as the live test case for AI-capex debt fears: default-probability pricing has nearly tripled to 29% even as Tuesday's earnings beat (cloud infra +146%) offered some relief.",
-    "Rare-earth basket (MP, LYC.AX, UUUU) traded as risk-off beta today (-2.4% to -5.0%), not as a hedge -- the Pentagon's case-by-case waiver reporting is a live threat to the China-de-risking thesis worth watching, separate from today's broad selloff.",
-    "Consider watching the SGX bank basket (DBS, OCBC) for a sentiment-vs-fundamentals gap: direct AI-financing exposure is under 1-5% of loan books per multiple desks, which several outlets are framing as a yield-driven buying opportunity rather than a credit warning."
+    "SHY (short-duration Treasuries) is the only model call crossing the high-confidence threshold this run (pUp3m 0.60, confidence 0.55) -- consider it the 'safe' carry parking spot while the Fed/ECB/BOJ hiking cycle stays synchronized.",
+    "Energy Fuels (UUUU) rallied +8.56% on a Germany/Netherlands government-backed rare-earth magnet MoU, contingent on closing its VAC acquisition -- watch for the deal's regulatory close as the next confirming catalyst for the rare-earth basket.",
+    "NVDA shows the rare triple convergence of congress, 13F and Reddit attention simultaneously, but conviction is split (bulls and sellers on all three fronts) -- the highest-variance, not highest-conviction, name on the radar.",
+    "MU (Micron) is the cleaner convergence trade: Bridgewater's Q3 13F rotated into memory/storage the same week retail flagged MU as a top dip-buy -- institutional and retail positioning are pointing the same direction.",
+    "SPCX (SpaceX, pre-IPO) continues drawing unusually broad bipartisan congressional interest (11 disclosed trades, 7 members since mid-2026) -- worth watching for any pre-listing or secondary-market signal."
   ],
   "watch": [
-    "US Retail Sales + Core Retail Sales, tonight 21:30 SGT (core consensus -0.1% m/m vs +0.6% prior) -- a weak print would reinforce AI-capex-driven consumer softness on top of the hawkish Fed path.",
-    "Bank of England rate decision, 17 Dec 20:00 SGT (consensus hike to 4.25% from 4.00%) and ECB rate decision, 17 Dec 21:15 SGT (consensus hike to 2.90% from 2.65%) -- a synchronized global tightening signal alongside the Fed's own Dec 9 hike.",
-    "Next BofA/EPFR Flow Show and LSEG Lipper weekly cuts due Thu/Fri 17-18 Dec -- the first editions that will actually capture Tuesday 15 Dec's selloff.",
-    "Q4 2026 13F filing deadline not due until mid-Feb 2027 (Q3 season already fully reflected in investors.json); next JPX weekly investor-type print (capturing the FOMC hike reaction) due ~17-18 Dec."
+    "BOJ policy decision & Governor Ueda's press conference -- today, 11:30 / 14:30 SGT. Widely expected 25bp hike to 1.50% (30-year high); live yen-carry-unwind risk for HK tech and SGX financials at the open.",
+    "US Revised UMich Consumer Sentiment & Inflation Expectations -- today, 23:00 SGT.",
+    "China's rare-earth export-control pause expires 10 Jan 2027, with tighter dual-use licensing on seven elements scheduled to take effect 11 Jan 2027 -- a hard cliff for MP, UUUU, LYC.AX, REMX and 6680.HK.",
+    "Next BofA/EPFR Flow Show (week ended 16 Dec) will be the first weekly fund-flow print to capture Thursday's chip-led rally -- due early next week."
   ]
 }
