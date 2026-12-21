@@ -1,9 +1,9 @@
 {
- "asOf": "2026-12-14",
- "generatedAt": "2026-12-14T10:01:49.437Z",
+ "asOf": "2026-12-21",
+ "generatedAt": "2026-12-21T01:22:31.158Z",
  "source": "SEC EDGAR full-text search (efts.sec.gov, keyless); distinct filers counted by paging hits, never from the entity_filter aggregation; insider link on filer CIK identity against data/signals.json",
  "scan": {
-  "checkedAt": "2026-12-14T10:01:49.437Z",
+  "checkedAt": "2026-12-21T01:22:31.158Z",
   "ok": true,
   "requests": 23,
   "errors": []
@@ -18,33 +18,33 @@
    "stagePrev": null,
    "changedOn": "2026-09-17",
    "why": [
-    "2026 Q4 is still open (counted through 2026-12-14) — reported but never scored, because a part-quarter count reads as a collapse",
+    "2026 Q4 is still open (counted through 2026-12-21) — reported but never scored, because a part-quarter count reads as a collapse",
     "Candidate since 2026 Q1: distinct filers went 15 → 34 between 2025 Q4 and 2026 Q1, at least 2× from a base above 10",
     "Evidenced by insiders: MP (3 insiders bought by 2026-11-12) — a cluster among the theme's own filers",
     "only 1 of the theme's names are priced here (MP), so co-movement cannot be measured — the rung stays Evidenced and the price leg is not invented",
-    "Crowded: 10 distinct trusts have an EFFECTIVE (485BPOS) filing naming the theme, across 34 filings — WisdomTree Trust 2026-12-07; Tidal Trust V 2026-12-04; ETF Opportunities Trust 2026-11-30; Managed Portfolio Series 2026-10-07"
+    "Crowded: 10 distinct trusts have an EFFECTIVE (485BPOS) filing naming the theme, across 36 filings — ETF Opportunities Trust 2026-12-15; WisdomTree Trust 2026-12-14; Tidal Trust V 2026-12-04; Managed Portfolio Series 2026-10-07"
    ],
    "candidateOn": "2026-03-31",
    "crowding": {
     "level": "crowded",
     "effectiveTrusts": 10,
-    "effectiveFilings": 34,
-    "proposedFilings": 33,
+    "effectiveFilings": 36,
+    "proposedFilings": 35,
     "initiations": 0,
     "trusts": [
      {
+      "trust": "ETF Opportunities Trust",
+      "date": "2026-12-15",
+      "form": "485BPOS"
+     },
+     {
       "trust": "WisdomTree Trust",
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "form": "485BPOS"
      },
      {
       "trust": "Tidal Trust V",
       "date": "2026-12-04",
-      "form": "485BPOS"
-     },
-     {
-      "trust": "ETF Opportunities Trust",
-      "date": "2026-11-30",
       "form": "485BPOS"
      },
      {
@@ -165,12 +165,12 @@
     {
      "q": "2026 Q4",
      "from": "2026-10-01",
-     "to": "2026-12-14",
-     "filings": 144,
-     "filingsDistinct": 130,
-     "filers": 67,
+     "to": "2026-12-21",
+     "filings": 155,
+     "filingsDistinct": 140,
+     "filers": 70,
      "filersAgg": 30,
-     "pagedDocs": 144,
+     "pagedDocs": 155,
      "truncated": false,
      "partial": true
     }
@@ -180,18 +180,24 @@
      "cik": "1805521",
      "name": "FARADAY FUTURE INTELLIGENT ELECTRIC INC.",
      "ticker": "FFAI",
-     "filings": 12
+     "filings": 16
     },
     {
      "cik": "1460702",
      "name": "FF EAI Robotics Ecosystem Inc.",
      "ticker": "FFR",
-     "filings": 8
+     "filings": 9
     },
     {
      "cik": "1818274",
      "name": "Arrive AI Inc.",
      "ticker": "ARAI",
+     "filings": 7
+    },
+    {
+     "cik": "2074973",
+     "name": "Agility Robotics, Inc.",
+     "ticker": "AGLT",
      "filings": 7
     },
     {
@@ -207,21 +213,15 @@
      "filings": 6
     },
     {
-     "cik": "2074973",
-     "name": "Churchill Capital Corp XI",
-     "ticker": "CCXI",
-     "filings": 6
+     "cik": "1854445",
+     "name": "Brightline Interactive, Inc./NV",
+     "ticker": "BTLN",
+     "filings": 5
     },
     {
      "cik": "1832483",
      "name": "Serve Robotics Inc. /DE/",
      "ticker": "SERV",
-     "filings": 4
-    },
-    {
-     "cik": "1854445",
-     "name": "Brightline Interactive, Inc./NV",
-     "ticker": "BTLN",
      "filings": 4
     },
     {
@@ -282,6 +282,12 @@
      "cik": "1045810",
      "name": "NVIDIA CORP",
      "ticker": "NVDA",
+     "filings": 2
+    },
+    {
+     "cik": "1070235",
+     "name": "BLACKBERRY Ltd",
+     "ticker": "BB",
      "filings": 2
     },
     {
@@ -525,6 +531,12 @@
      "filings": 1
     },
     {
+     "cik": "2043630",
+     "name": "StoneBridge Acquisition II Corp",
+     "ticker": "APAC",
+     "filings": 1
+    },
+    {
      "cik": "2049662",
      "name": "Factorial Energy Inc.",
      "ticker": "FAC",
@@ -567,6 +579,12 @@
      "filings": 1
     },
     {
+     "cik": "883241",
+     "name": "SYNOPSYS INC",
+     "ticker": "SNPS",
+     "filings": 1
+    },
+    {
      "cik": "903651",
      "name": "INNODATA INC",
      "ticker": "INOD",
@@ -580,6 +598,42 @@
     }
    ],
    "etfs": [
+    {
+     "trust": "WisdomTree Trust",
+     "cik": "1350487",
+     "form": "485APOS",
+     "date": "2026-12-17",
+     "adsh": "0001214659-26-015553",
+     "url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015553/0001214659-26-015553-index.htm",
+     "effective": false
+    },
+    {
+     "trust": "WisdomTree Trust",
+     "cik": "1350487",
+     "form": "485APOS",
+     "date": "2026-12-17",
+     "adsh": "0001214659-26-015554",
+     "url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015554/0001214659-26-015554-index.htm",
+     "effective": false
+    },
+    {
+     "trust": "ETF Opportunities Trust",
+     "cik": "1771146",
+     "form": "485BPOS",
+     "date": "2026-12-15",
+     "adsh": "0001771146-26-002524",
+     "url": "https://www.sec.gov/Archives/edgar/data/1771146/000177114626002524/0001771146-26-002524-index.htm",
+     "effective": true
+    },
+    {
+     "trust": "WisdomTree Trust",
+     "cik": "1350487",
+     "form": "485BPOS",
+     "date": "2026-12-14",
+     "adsh": "0001214659-26-015408",
+     "url": "https://www.sec.gov/Archives/edgar/data/1350487/000121465926015408/0001214659-26-015408-index.htm",
+     "effective": true
+    },
     {
      "trust": "ETF Opportunities Trust",
      "cik": "1771146",
@@ -1186,36 +1240,36 @@
    ],
    "sic": [
     {
+     "code": "7372",
+     "count": 21
+    },
+    {
      "code": "3674",
      "count": 19
     },
     {
-     "code": "7372",
-     "count": 18
+     "code": "3711",
+     "count": 16
     },
     {
      "code": "3569",
-     "count": 12
-    },
-    {
-     "code": "3711",
-     "count": 12
+     "count": 13
     },
     {
      "code": "6199",
-     "count": 8
+     "count": 9
     },
     {
      "code": "7389",
      "count": 8
     },
     {
-     "code": "7340",
+     "code": "6770",
      "count": 7
     },
     {
-     "code": "6770",
-     "count": 6
+     "code": "7340",
+     "count": 7
     },
     {
      "code": "3577",
@@ -1226,11 +1280,11 @@
      "count": 5
     },
     {
-     "code": "1000",
-     "count": 4
+     "code": "7371",
+     "count": 5
     },
     {
-     "code": "7371",
+     "code": "1000",
      "count": 4
     },
     {
@@ -1324,9 +1378,9 @@
      "cik": "1743725",
      "ticker": "GDYN",
      "name": "GRID DYNAMICS HOLDINGS, INC.",
-     "filings": 16,
+     "filings": 12,
      "buys": 0,
-     "sells": 16,
+     "sells": 12,
      "latest": "2026-12-03",
      "side": "sell",
      "cluster": false,
@@ -1339,7 +1393,43 @@
      "filings": 12,
      "buys": 0,
      "sells": 12,
-     "latest": "2026-12-03",
+     "latest": "2026-12-15",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1804176",
+     "ticker": "BFLY",
+     "name": "Butterfly Network, Inc.",
+     "filings": 8,
+     "buys": 0,
+     "sells": 8,
+     "latest": "2026-12-11",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1816581",
+     "ticker": "OUST",
+     "name": "Ouster, Inc.",
+     "filings": 8,
+     "buys": 0,
+     "sells": 8,
+     "latest": "2026-12-16",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "804328",
+     "ticker": "QCOM",
+     "name": "QUALCOMM INC/DE",
+     "filings": 8,
+     "buys": 0,
+     "sells": 8,
+     "latest": "2026-12-17",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
@@ -1357,13 +1447,13 @@
      "clusterOn": null
     },
     {
-     "cik": "1804176",
-     "ticker": "BFLY",
-     "name": "Butterfly Network, Inc.",
+     "cik": "2488",
+     "ticker": "AMD",
+     "name": "ADVANCED MICRO DEVICES INC",
      "filings": 7,
      "buys": 0,
      "sells": 7,
-     "latest": "2026-12-04",
+     "latest": "2026-12-17",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
@@ -1393,18 +1483,6 @@
      "clusterOn": null
     },
     {
-     "cik": "804328",
-     "ticker": "QCOM",
-     "name": "QUALCOMM INC/DE",
-     "filings": 6,
-     "buys": 0,
-     "sells": 6,
-     "latest": "2026-11-30",
-     "side": "sell",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
      "cik": "1667011",
      "ticker": "AIP",
      "name": "Arteris, Inc.",
@@ -1429,6 +1507,30 @@
      "clusterOn": null
     },
     {
+     "cik": "1832483",
+     "ticker": "SERV",
+     "name": "Serve Robotics Inc. /DE/",
+     "filings": 4,
+     "buys": 0,
+     "sells": 4,
+     "latest": "2026-12-14",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1970622",
+     "ticker": "USAR",
+     "name": "USA Rare Earth, Inc.",
+     "filings": 4,
+     "buys": 3,
+     "sells": 1,
+     "latest": "2026-12-17",
+     "side": "both",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
      "cik": "2023554",
      "ticker": "SNDK",
      "name": "Sandisk Corp",
@@ -1441,49 +1543,13 @@
      "clusterOn": null
     },
     {
-     "cik": "2488",
-     "ticker": "AMD",
-     "name": "ADVANCED MICRO DEVICES INC",
-     "filings": 4,
-     "buys": 0,
-     "sells": 4,
-     "latest": "2026-11-19",
-     "side": "sell",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
-     "cik": "1467373",
-     "ticker": "ACN",
-     "name": "Accenture plc",
-     "filings": 3,
-     "buys": 2,
-     "sells": 1,
-     "latest": "2026-11-05",
-     "side": "both",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
-     "cik": "1832483",
-     "ticker": "SERV",
-     "name": "Serve Robotics Inc. /DE/",
-     "filings": 3,
-     "buys": 0,
-     "sells": 3,
-     "latest": "2026-11-17",
-     "side": "sell",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
      "cik": "817720",
      "ticker": "SYNA",
      "name": "SYNAPTICS Inc",
-     "filings": 3,
+     "filings": 4,
      "buys": 0,
-     "sells": 3,
-     "latest": "2026-12-02",
+     "sells": 4,
+     "latest": "2026-12-14",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
@@ -1492,11 +1558,23 @@
      "cik": "855658",
      "ticker": "LSCC",
      "name": "LATTICE SEMICONDUCTOR CORP",
-     "filings": 3,
+     "filings": 4,
      "buys": 1,
-     "sells": 2,
-     "latest": "2026-12-03",
+     "sells": 3,
+     "latest": "2026-12-11",
      "side": "both",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1045810",
+     "ticker": "NVDA",
+     "name": "NVIDIA CORP",
+     "filings": 3,
+     "buys": 0,
+     "sells": 3,
+     "latest": "2026-12-16",
+     "side": "sell",
      "cluster": false,
      "clusterOn": null
     },
@@ -1504,10 +1582,10 @@
      "cik": "1058290",
      "ticker": "CTSH",
      "name": "COGNIZANT TECHNOLOGY SOLUTIONS CORP",
-     "filings": 2,
+     "filings": 3,
      "buys": 0,
-     "sells": 2,
-     "latest": "2026-12-03",
+     "sells": 3,
+     "latest": "2026-12-16",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
@@ -1516,11 +1594,23 @@
      "cik": "1413447",
      "ticker": "NXPI",
      "name": "NXP Semiconductors N.V.",
-     "filings": 2,
+     "filings": 3,
      "buys": 0,
-     "sells": 2,
-     "latest": "2026-11-13",
+     "sells": 3,
+     "latest": "2026-12-17",
      "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1853138",
+     "ticker": "KDK",
+     "name": "Kodiak AI, Inc.",
+     "filings": 3,
+     "buys": 1,
+     "sells": 2,
+     "latest": "2026-12-16",
+     "side": "both",
      "cluster": false,
      "clusterOn": null
     },
@@ -1549,6 +1639,18 @@
      "clusterOn": null
     },
     {
+     "cik": "1662684",
+     "ticker": "KULR",
+     "name": "KULR Technology Group, Inc.",
+     "filings": 2,
+     "buys": 2,
+     "sells": 0,
+     "latest": "2026-12-14",
+     "side": "buy",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
      "cik": "1701605",
      "ticker": "BKR",
      "name": "Baker Hughes Co",
@@ -1557,18 +1659,6 @@
      "sells": 1,
      "latest": "2026-11-16",
      "side": "both",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
-     "cik": "1816581",
-     "ticker": "OUST",
-     "name": "Ouster, Inc.",
-     "filings": 2,
-     "buys": 0,
-     "sells": 2,
-     "latest": "2026-11-12",
-     "side": "sell",
      "cluster": false,
      "clusterOn": null
     },
@@ -1585,26 +1675,14 @@
      "clusterOn": null
     },
     {
-     "cik": "1853138",
-     "ticker": "KDK",
-     "name": "Kodiak AI, Inc.",
+     "cik": "1892704",
+     "ticker": "FBDT",
+     "name": "First Breach, Inc.",
      "filings": 2,
-     "buys": 1,
-     "sells": 1,
-     "latest": "2026-11-25",
-     "side": "both",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
-     "cik": "1970622",
-     "ticker": "USAR",
-     "name": "USA Rare Earth, Inc.",
-     "filings": 2,
-     "buys": 1,
-     "sells": 1,
-     "latest": "2026-12-03",
-     "side": "both",
+     "buys": 2,
+     "sells": 0,
+     "latest": "2026-12-16",
+     "side": "buy",
      "cluster": false,
      "clusterOn": null
     },
@@ -1621,13 +1699,13 @@
      "clusterOn": null
     },
     {
-     "cik": "1045810",
-     "ticker": "NVDA",
-     "name": "NVIDIA CORP",
-     "filings": 1,
+     "cik": "880631",
+     "ticker": "WT",
+     "name": "WisdomTree, Inc.",
+     "filings": 2,
      "buys": 0,
-     "sells": 1,
-     "latest": "2026-11-23",
+     "sells": 2,
+     "latest": "2026-12-11",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
@@ -1645,6 +1723,18 @@
      "clusterOn": null
     },
     {
+     "cik": "1114925",
+     "ticker": "LTRX",
+     "name": "LANTRONIX INC",
+     "filings": 1,
+     "buys": 1,
+     "sells": 0,
+     "latest": "2026-12-14",
+     "side": "buy",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
      "cik": "1283699",
      "ticker": "TMUS",
      "name": "T-Mobile US, Inc.",
@@ -1652,6 +1742,30 @@
      "buys": 0,
      "sells": 1,
      "latest": "2026-11-03",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1467373",
+     "ticker": "ACN",
+     "name": "Accenture plc",
+     "filings": 1,
+     "buys": 0,
+     "sells": 1,
+     "latest": "2026-11-05",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1768267",
+     "ticker": "CRNC",
+     "name": "Cerence Inc.",
+     "filings": 1,
+     "buys": 0,
+     "sells": 1,
+     "latest": "2026-12-11",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
@@ -1689,18 +1803,6 @@
      "sells": 1,
      "latest": "2026-12-02",
      "side": "sell",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
-     "cik": "1892704",
-     "ticker": "FBDT",
-     "name": "First Breach, Inc.",
-     "filings": 1,
-     "buys": 1,
-     "sells": 0,
-     "latest": "2026-12-03",
-     "side": "buy",
      "cluster": false,
      "clusterOn": null
     },
@@ -1765,18 +1867,6 @@
      "clusterOn": null
     },
     {
-     "cik": "880631",
-     "ticker": "WT",
-     "name": "WisdomTree, Inc.",
-     "filings": 1,
-     "buys": 0,
-     "sells": 1,
-     "latest": "2026-11-18",
-     "side": "sell",
-     "cluster": false,
-     "clusterOn": null
-    },
-    {
      "cik": "903651",
      "ticker": "INOD",
      "name": "INNODATA INC",
@@ -1828,7 +1918,7 @@
    "stagePrev": null,
    "changedOn": "2026-09-20",
    "why": [
-    "2026 Q4 is still open (counted through 2026-12-14) — reported but never scored, because a part-quarter count reads as a collapse",
+    "2026 Q4 is still open (counted through 2026-12-21) — reported but never scored, because a part-quarter count reads as a collapse",
     "not a Candidate: no complete quarter has doubled its distinct filers from a base above 10 (latest 2026 Q2 8 → 2026 Q3 9)",
     "Crowded: 5 distinct trusts have an EFFECTIVE (485BPOS) filing naming the theme, across 7 filings — Tidal Trust V 2026-12-04; Collaborative Investment Series Trust 2026-08-28; Krane Shares Trust 2026-07-29; Roundhill ETF Trust 2026-04-30"
    ],
@@ -1968,12 +2058,12 @@
     {
      "q": "2026 Q4",
      "from": "2026-10-01",
-     "to": "2026-12-14",
-     "filings": 18,
-     "filingsDistinct": 16,
+     "to": "2026-12-21",
+     "filings": 19,
+     "filingsDistinct": 17,
      "filers": 9,
-     "filersAgg": 11,
-     "pagedDocs": 18,
+     "filersAgg": 12,
+     "pagedDocs": 19,
      "truncated": false,
      "partial": true
     }
@@ -1982,8 +2072,8 @@
     {
      "cik": "2074973",
      "name": "Agility Robotics, Inc.",
-     "ticker": "CCXI",
-     "filings": 6
+     "ticker": "AGLT",
+     "filings": 7
     },
     {
      "cik": "1805521",
@@ -2174,7 +2264,7 @@
    "sic": [
     {
      "code": "3569",
-     "count": 6
+     "count": 7
     },
     {
      "code": "3711",
@@ -2206,10 +2296,34 @@
      "cik": "1606242",
      "ticker": "VTIX",
      "name": "Virtuix Holdings Inc.",
-     "filings": 8,
-     "buys": 8,
+     "filings": 9,
+     "buys": 9,
      "sells": 0,
-     "latest": "2026-12-04",
+     "latest": "2026-12-14",
+     "side": "buy",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1045810",
+     "ticker": "NVDA",
+     "name": "NVIDIA CORP",
+     "filings": 3,
+     "buys": 0,
+     "sells": 3,
+     "latest": "2026-12-16",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1306830",
+     "ticker": "CE",
+     "name": "Celanese Corp",
+     "filings": 2,
+     "buys": 2,
+     "sells": 0,
+     "latest": "2026-12-16",
      "side": "buy",
      "cluster": false,
      "clusterOn": null
@@ -2227,13 +2341,25 @@
      "clusterOn": null
     },
     {
-     "cik": "1045810",
-     "ticker": "NVDA",
-     "name": "NVIDIA CORP",
+     "cik": "1318605",
+     "ticker": "TSLA",
+     "name": "Tesla, Inc.",
      "filings": 1,
      "buys": 0,
      "sells": 1,
-     "latest": "2026-11-23",
+     "latest": "2026-12-16",
+     "side": "sell",
+     "cluster": false,
+     "clusterOn": null
+    },
+    {
+     "cik": "1768267",
+     "ticker": "CRNC",
+     "name": "Cerence Inc.",
+     "filings": 1,
+     "buys": 0,
+     "sells": 1,
+     "latest": "2026-12-11",
      "side": "sell",
      "cluster": false,
      "clusterOn": null
