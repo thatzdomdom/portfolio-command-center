@@ -1,51 +1,50 @@
 {
-  "updated": "2026-12-19",
-  "note": "Sat 19 Dec 2026 07:02 SGT run, reflecting Friday 18 Dec cash close (S&P +1.46% to 7301.33, 3rd straight up day; VIX -14.67% to 17.39, back below 20). Fear&Greed: two independent trackers (feargreedtracker.com, worldmonitor.app) both show CNN's gauge jumping from 32 to ~40-41, still 'Fear' on CNN's own 25-44 band but a real improvement; crypto F&G independently confirmed at 8 (Extreme Fear, unchanged). Component-level CNN figures are directionally estimated (CNN's own site returned HTTP 451 to automated fetches), not scraped verbatim -- treat those seven readings as approximations anchored to the known VIX collapse and breadth pickup. Breadth genuinely widened on the day itself: NYSE/Nasdaq advance-decline ratios flipped to a strong ~3:1-3.6:1 in favor of advancers, all 11 S&P sectors closed green (vs Thursday's narrow chip-led move), and %S&P500>50-DMA/200-DMA both rose to ~42%/50% per thetrading.tools. But the slower, longer-horizon breadth confirmations have NOT flipped: Nasdaq+S&P 52-week new lows still outnumbered new highs (~168 vs ~78), extending the multi-month low>high streak, and the McClellan Summation Index's last confirmed print (Dec 17, -597.4) remains deeply negative with no fresher official read found. Net read: real one-day broadening, not yet a confirmed trend change. Flows: a genuinely NEW print has landed -- both BofA/EPFR and LSEG Lipper released week-ended-Wed-Dec-16 data, the first cut to span this week's crash-then-melt-up swing. The two providers diverge sharply on headline direction (EPFR: equities +$72.5B global incl. +$50.8B into US, a Hartnett 'contrarian buy signal' week; Lipper: global equity only +$12.5B with US equities actually -$8.1B), but they closely agree on one striking fact -- money-market/cash funds saw their first outflow in weeks (-$97.4B EPFR / -$98.8B Lipper), consistent with cash being redeployed into the risk rally. China-specific figures were contradictory across secondary sources this week and are flagged unverified."
-  ,
+  "updated": "2026-12-22",
+  "note": "Tue 22 Dec 2026 ~07:00 SGT run: first run able to see the actual Monday 21 Dec US close (S&P 500 +0.66% to 7,349.16, Nasdaq +0.52% to 25,017.28, VIX -2.24% to 17.00 -- all per data/.prices.json -- a fourth straight up session). CNN's own site again returned HTTP 451/418 to the automated fetch, so the equity Fear&Greed value/asOf is taken from secondary trackers (worldmonitor.app, directly fetched, showed 40/Fear at a Dec 21 18:00 UTC page timestamp; a separate search snippet showed 39 at 12:04 UTC the same day -- i.e. hovering 39-40 intraday, unchanged in substance from the prior run's 40/Fear). The 7-component breakdown was refreshed using two independently-fetched secondary trackers (stockstobuynow.ai and whendomarketsopen.com) that corroborated an identical, more extreme-looking component set with each other (Momentum 14 Extreme Fear, Safe-Haven 94 Extreme Greed, Junk Bond 13 Extreme Fear) -- both tagged it 'Dec 18, 2026', so it is carried in as the best-available refresh of the Dec 18 print rather than a genuinely new Dec 21 reading; treat as directionally indicative, not CNN-verbatim. Crypto's alternative.me index (updates daily, independent of equity hours) ticked up again to 14/Extreme Fear for Dec 21 (from 13 on Dec 20), consistent with BTC holding its weekend bounce. Breadth was rebuilt off real Dec 21 data: S&P 500 members above 200-DMA rose to 52% (thetrading.tools) and above 50-DMA held at 42%; within the S&P 500, advancers led decliners 291-198 at the close and 10 of 11 sectors closed green (Consumer Staples the lone laggard) -- a real but narrower breadth day than Dec 18's roughly 3:1, all-11-sectors-green session. McClellan readings are mixed-scale across providers (NYSE-only Summation improved to -536.4 on Dec 18 from -597.4 on Dec 17; a broader all-US-stocks cut on Dec 21 showed Oscillator +26.9 but Summation still -2,009), and the 74+ consecutive-session streak of more 52-week lows than highs (a 10-year record per Benzinga) was not reported as broken by Dec 21 even though a same-day exact count could not be located. Flows: explicitly re-verified via fresh searches that neither BofA/EPFR's Flow Show nor LSEG Lipper have published a cut newer than the week-ended-16-Dec release (BofA's next, covering week-ended-23-Dec, is still not due until ~25 Dec) -- the week-ended-16-Dec figures and sourcing caveats below are therefore carried forward unchanged, re-confirmed rather than silently reused.",
   "fearGreed": {
     "value": 40,
     "rating": "Fear",
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "prevClose": 32,
     "prev1w": 28,
     "prev1m": 30,
     "prev1y": 42,
-    "cryptoValue": 8,
+    "cryptoValue": 14,
     "cryptoRating": "Extreme Fear",
     "components": [
       {
         "name": "Market Momentum",
-        "reading": 36,
+        "reading": 14,
         "signal": "fear"
       },
       {
         "name": "Stock Price Strength",
-        "reading": 30,
+        "reading": 42,
         "signal": "fear"
       },
       {
         "name": "Stock Price Breadth",
-        "reading": 48,
-        "signal": "neutral"
-      },
-      {
-        "name": "Put/Call Options",
-        "reading": 48,
-        "signal": "neutral"
-      },
-      {
-        "name": "Market Volatility",
-        "reading": 70,
-        "signal": "greed"
-      },
-      {
-        "name": "Safe-Haven Demand",
-        "reading": 38,
+        "reading": 42,
         "signal": "fear"
       },
       {
+        "name": "Put/Call Options",
+        "reading": 28,
+        "signal": "fear"
+      },
+      {
+        "name": "Market Volatility",
+        "reading": 50,
+        "signal": "neutral"
+      },
+      {
+        "name": "Safe-Haven Demand",
+        "reading": 94,
+        "signal": "greed"
+      },
+      {
         "name": "Junk Bond Demand",
-        "reading": 40,
+        "reading": 13,
         "signal": "fear"
       }
     ],
@@ -54,79 +53,86 @@
       "https://www.worldmonitor.app/tools/fear-and-greed-index/",
       "https://feargreedtracker.com/fear-greed-index-stock-market",
       "https://www.stockstobuynow.ai/fear-and-greed-index/",
-      "https://tokenpost.com/news/investing/77832",
+      "https://www.whendomarketsopen.com/fear-and-greed-index/",
       "https://alternative.me/crypto/fear-and-greed-index/"
     ]
   },
   "breadth": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "metrics": [
       {
         "label": "S&P 500 stocks above 200-day MA",
-        "value": "approx 50.0% (thetrading.tools, Dec 18 reading) -- up from ~45% on Dec 16-17; other trackers this week ranged 41.8%-51%",
+        "value": "52% (thetrading.tools, Dec 21 reading) -- up from ~50% on Dec 18, continuing to climb off the Dec 15 correction low",
         "signal": "neutral",
-        "pct": 50
+        "pct": 52
       },
       {
         "label": "S&P 500 stocks above 50-day MA",
-        "value": "approx 41.8% (thetrading.tools, Dec 18) -- up sharply from ~29-30% on Dec 16",
+        "value": "42% (thetrading.tools, Dec 21) -- essentially flat vs ~41.8% on Dec 18 despite the index's four-session, +6% rally off the Dec 15 low",
         "signal": "neutral",
         "pct": 42
       },
       {
-        "label": "NYSE advancers vs decliners (Dec 18)",
-        "value": "approx 2,098 advancers vs 587 decliners (~3.6:1); other wire counts cited a 3.2:1 ratio -- either way, a sharp broadening vs Thursday's roughly flat tape",
+        "label": "S&P 500 advancers vs decliners (Dec 21 close)",
+        "value": "291 advancers vs 198 decliners within the S&P 500 (~1.5:1) -- positive but a markedly narrower tilt than Dec 18's roughly 3:1 NYSE-wide ratio; a wider NYSE/Nasdaq-market-wide advance-decline count for Dec 21 specifically could not be located",
         "signal": "bullish",
         "pct": null
       },
       {
-        "label": "Nasdaq advancers vs decliners (Dec 18)",
-        "value": "approx 3,779 advancers vs 1,222 decliners (~3.1:1)",
+        "label": "Sectors higher on the day",
+        "value": "10 of 11 S&P 500 sectors closed higher on Dec 21 (Communication Services and Energy led, +1.4-2.2%; Consumer Staples was the lone decliner, -1.1%) -- slightly narrower than Dec 18's all-11-sectors-green session but still a broad advance",
         "signal": "bullish",
-        "pct": null
+        "pct": 91
       },
       {
-        "label": "52-week new highs minus new lows (Dec 18, S&P500+Nasdaq combined, approx)",
-        "value": "Nasdaq ~76 highs vs ~160 lows; S&P 500 ~2 highs vs ~8 lows -- net approx -90; the multi-month streak of more new lows than new highs (74+ sessions as of Dec 17) appears to have extended, not reversed, despite the index-level rally",
+        "label": "52-week new highs minus new lows",
+        "value": "No clean same-day count for Dec 21 was located; the mid-December streak of more new 52-week lows than new highs across NYSE+Nasdaq had already reached 74+ consecutive sessions by Dec 17 (flagged as a 10-year market-breadth warning by Benzinga/Bloomberg coverage) and was not reported as broken by the Dec 21 close despite the index-level rally",
         "signal": "bearish",
         "pct": null
       },
       {
-        "label": "McClellan Summation Index (NYSE)",
-        "value": "-597.4 (last confirmed print, Dec 17); no fresher official Dec 18 figure located -- still deeply negative, though the daily Oscillator component was improving into the rally",
+        "label": "McClellan Oscillator / Summation Index",
+        "value": "NYSE-specific Summation Index improved to -536.4 on Dec 18 (from -597.4 on Dec 17). A broader all-US-stocks cut (thetrading.tools, Dec 21) shows Oscillator +26.9 (accelerating vs the prior session) but Summation Index still -2,009 (S&P 500 members: Osc +23.0 / Summation -1,318; Nasdaq-100: Osc +40.5 / Summation -808) -- short-term breadth momentum has turned clearly positive, but the intermediate-term Summation measure remains deeply negative on every cut",
         "signal": "bearish",
         "pct": null
       },
       {
         "label": "Advance-Decline line trend",
-        "value": "Declining over the trailing month overall, but Dec 18's sharp, broad advancing-volume day is the strongest single-day breadth reading of the stretch; not yet enough to reverse the longer A-D downtrend",
+        "value": "Still declining over the trailing month overall, but the Dec 17-21 four-session rally has produced the best clustered breadth readings of the stretch -- Dec 21's S&P-member tally (291 up/198 down) and 10-of-11 sector participation add to, but do not yet reverse, the longer A-D downtrend",
         "signal": "neutral",
         "pct": null
       },
       {
-        "label": "Sectors positive on the day / sectors with majority above 200-DMA",
-        "value": "All 11 S&P 500 sectors closed green on Dec 18 (Energy led, then Consumer Discretionary and Info Tech; Healthcare weakest but still positive) -- a genuine broadening vs Dec 17's chip-concentrated move. Separately, the mid-Dec (pre-rally) count of sectors with a majority of members above their 200-DMA was approx 9 of 11 (not refreshed for Dec 18)",
+        "label": "VIX / volatility backdrop",
+        "value": "17.00, -2.24% on Dec 21 (vs 17.39 on Dec 18 and 25.40 on Dec 15) -- the lowest close of the rally and consistent with a genuine, if not yet fully confirmed, fear unwind",
         "signal": "bullish",
-        "pct": 100
+        "pct": null
+      },
+      {
+        "label": "Sectors with majority of members above 200-DMA",
+        "value": "approx 9 of 11 (mid-December estimate, not refreshed for Dec 21 -- flagged as an approximation carried forward)",
+        "signal": "neutral",
+        "pct": null
       }
     ],
-    "note": "Breadth DID genuinely improve on this third straight up day, not just the index-level price: advance-decline ratios flipped to roughly 3:1 in favor of advancers on both NYSE and Nasdaq, all 11 S&P sectors participated (vs a narrow chip rally on Dec 17), and the %-above-50/200-DMA readings both climbed meaningfully. But the slower-moving, longer-horizon confirmations -- the 52-week new-high/new-low streak and the McClellan Summation Index -- remain deeply negative and have not flipped, so this reads as a real one-day broadening of participation rather than a confirmed, durable trend change.",
+    "note": "Breadth continued to genuinely improve through Dec 21, the fourth straight up session, but by less than Dec 18's standout broadening: %-above-50/200-DMA both ticked up or held, 10 of 11 S&P sectors closed green, and VIX fell to the rally's lowest close yet. But the slower-moving, longer-horizon confirmations -- the 74+ session new-high/new-low streak and the deeply negative McClellan Summation Index on every provider's cut -- still have not flipped, so this continues to read as a real but incomplete broadening of participation rather than a confirmed, durable trend change.",
     "sources": [
       "https://www.thetrading.tools/stocks-above-moving-average",
+      "https://www.thetrading.tools/mcclellan-oscillator",
       "https://en.macromicro.me/series/22718/sp-500-200ma-breadth",
       "https://en.macromicro.me/series/18331/sp500-50ma-breadth",
-      "https://www.greenwichtime.com/business/article/how-major-us-stock-indexes-fared-friday-12-18-2026-22588292.php",
-      "https://investinglive.com/stocks/us-stocks-extend-the-rally-nasdaq-leads-the-way-as-buying-broadens/",
-      "https://www.swissinfo.ch/eng/stocks-rise-with-s&p-500-on-broadest-rally-of-2026:-markets-wrap/92564074",
-      "https://www.zacks.com/stock/news/3047739/stock-market-news-for-dec-18-2026",
+      "https://pro.thestreet.com/stock-market-today/2026-12-21",
+      "https://swingfolio.com/daily/us/2026-12-21/afternoon",
+      "https://traderxresearch.com/digest/2026-12-21",
+      "https://investrade.com/market-review-december-21-2026/",
       "https://www.benzinga.com/markets/market-summary/26/12/64193513/wall-streets-rally-is-hiding-an-ugly-reality-us-stocks-just-hit-a-10-year-market-breadth-warning",
       "https://www.mcoscillator.com/"
     ]
   },
   "flows": {
-    "asOf": "2026-12-19",
-    "period": "week ending Wed Dec 16, 2026 -- a NEW BofA/EPFR Flow Show and LSEG Lipper release (confirmed via multiple outlets published Dec 18), superseding the prior week-ended-Dec-9 cut and now spanning the week's full crash-then-rally swing",
-    "narrative": "The first flow data to cover this week's violent round trip has landed, and the two main trackers tell different headline stories: BofA/EPFR's Hartnett Flow Show shows a risk-on week (global equity funds +$72.5B, US equities +$50.8B, their 11th straight inflow week) and separately flagged a 'contrarian buy signal' after BofA's Global Breadth Rule found 91% of country equity indices oversold. LSEG Lipper's parallel cut is far more muted -- global equity funds only +$12.5B, with US-domiciled funds actually net -$8.1B -- while Europe stood out as the single strongest draw in either dataset (Lipper: +$13.6B, the largest weekly European buy since Nov 18; EPFR: a smaller but consistent 3rd-straight-week +$1.7B). Both providers agree closely on one hard number: money-market/cash funds swung to their first outflow in roughly three weeks (-$97.4B EPFR, -$98.8B Lipper), consistent with cash being redeployed into the rally even as the two trackers disagree on exactly where that cash went.",
+    "asOf": "2026-12-22",
+    "period": "week ending Wed Dec 16, 2026 -- re-verified on the Tue 22 Dec recheck as still the latest published BofA/EPFR Flow Show and LSEG Lipper release (next Flow Show, covering week-ended-23-Dec, not due until ~25 Dec)",
+    "narrative": "The first flow data to cover this week's violent round trip has landed, and the two main trackers tell different headline stories: BofA/EPFR's Hartnett Flow Show shows a risk-on week (global equity funds +$72.5B, US equities +$50.8B, their 11th straight inflow week) and separately flagged a 'contrarian buy signal' after BofA's Global Breadth Rule found 91% of country equity indices oversold. LSEG Lipper's parallel cut is far more muted -- global equity funds only +$12.5B, with US-domiciled funds actually net -$8.1B -- while Europe stood out as the single strongest draw in either dataset (Lipper: +$13.6B, the largest weekly European buy since Nov 18; EPFR: a smaller but consistent 3rd-straight-week +$1.7B). Both providers agree closely on one hard number: money-market/cash funds swung to their first outflow in roughly three weeks (-$97.4B EPFR, -$98.8B Lipper), consistent with cash being redeployed into the rally even as the two trackers disagree on exactly where that cash went. No newer weekly cut has surfaced as of this Dec 22 recheck.",
     "regions": [
       {
         "region": "US Equities",
@@ -223,7 +229,9 @@
       "https://www.aol.com/articles/european-funds-lead-weekly-inflows-100623000.html",
       "https://www.newsquawk.com/headlines/bofa-weekly-flow-data-shows-usd-562bln-into-stocks-usd-154bln-into-bonds-usd-34bln-into-cash-usd-05bln-out-of-crypto-usd-17bln-out-of-gold",
       "https://www.roic.ai/news/bofas-global-breadth-rule-triggers-contrarian-buy-signal-as-91-of-equity-indexes-oversold-12-18-2026",
-      "https://leprivatebanker.com/2026/12/18/bofas-hartnett-says-december-selloff-has-triggered-a-contrarian-buy-signal-with-91-of-country-indexes-below-key-averages/"
+      "https://leprivatebanker.com/2026/12/18/bofas-hartnett-says-december-selloff-has-triggered-a-contrarian-buy-signal-with-91-of-country-indexes-below-key-averages/",
+      "https://piqmarkets.com/story/global-equity-funds-draw-17-14b-weekly-inflow-led-by-europe",
+      "https://www.benzinga.com/etfs/emerging-market-etfs/26/12/64359227/global-equity-fund-flows-reveal-a-shift-investors-are-looking-beyond-us-stocks"
     ]
   }
 }
