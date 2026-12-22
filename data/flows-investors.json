@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22",
-  "note": "Tue 22 Dec 2026 ~07:00+ SGT refresh. Genuinely newer prints landed for Korea (Mon 21 Dec KRX daily), Hong Kong (Mon 21 Dec Southbound), Singapore's S-REIT daily proxy (Mon 21 Dec), China's margin-balance proxy (a cleaner exchange-sourced print for 18 Dec, published 21 Dec, that resolves last run's unreconciled absolute-level discrepancy), and the US Goldman Prime Brokerage proxy (a COB 17 Dec snapshot surfaced via a secondary citation, resolving last run's data gap). Carried forward honestly where no newer official print exists yet: Japan's JPX weekly cut (still due Thu 24 Dec per JPX's own 4th-business-day rule), Singapore's SGX Research weekly institutional/retail split and banks sub-split (week-to-22-Dec cut not yet published), China's new-account-openings monthly print (not due until ~5-7 Jan 2027), and the US Lipper/EPFR weekly cut and FINRA margin debt (their next prints aren't due until ~25 Dec and ~mid-Jan respectively).",
+  "updated": "2026-12-23",
+  "note": "Wed 23 Dec 2026 ~07:00+ SGT refresh. Genuinely newer prints landed for Korea (Tue 22 Dec KRX daily -- a sharp reversal on a US chip-export-control shock) and the trend/dataGaps text for Japan, Hong Kong, China and the US was re-verified and re-stamped Wed 23 Dec where their underlying data had not changed since Tue. Carried forward honestly where no newer official print exists yet: Japan JPX weekly cut (due Thu 24 Dec), Hong Kong/China/US entries unchanged from Tue 22 Dec Singapore SGX Research weekly split (week-to-22-Dec cut not yet published), China new-account-openings monthly print (due ~5-7 Jan 2027), US Lipper/EPFR weekly cut (due ~25 Dec) and FINRA margin debt (due ~mid-Jan).",
   "markets": [
     {
       "market": "Japan (TSE)",
@@ -55,7 +55,7 @@
           "note": "6th consecutive week of buying (buybacks), up from +247.8bn the prior week."
         }
       ],
-      "trend": "Confirmed again this run (via JPX's own 4th-business-day publication rule and corroborated by Japanese market-news searches turning up nothing newer) that the 14-18 Dec week has not yet published; it is due Thu 24 Dec 2026. Foreign investors extended net selling to a 7th straight week while domestic institutions, corporates and retail all continued to absorb it, though at a reduced pace.",
+      "trend": "Re-checked Wed 23 Dec 2026 ~07:00+ SGT (Japanese-language searches for '12月第3週' / 14-18 Dec investor-type data) and confirmed again that the week of 14-18 Dec has not yet published; per JPX's own 4th-business-day rule it remains due Thu 24 Dec 2026. Foreign investors extended net selling to a 7th straight week (as of the last published cut) while domestic institutions, corporates and retail all continued to absorb it, though at a reduced pace.",
       "interpretation": "Persistent foreign selling met by decelerating-but-still-positive domestic absorption is consistent with a market digesting the Fed/ECB/BOJ hiking cycle without panic. Read-through for the book's HK-tech/SGX sleeve: North Asia foreign outflows remain a multi-week trend, a mild headwind for regional risk appetite into year-end -- though the subsequent week's chip-led melt-up and BOJ's muted market reaction are not yet captured in this data.",
       "sources": [
         "https://www.jpx.co.jp/markets/statistics-equities/investor-type/index.html",
@@ -63,7 +63,7 @@
         "https://www.nikkei.com/article/DGXZQOFL176YATX11C26A2000000/"
       ],
       "dataGaps": [
-        "Week of 14-18 Dec 2026 (capturing the mid-week regional risk-off-then-melt-up and the BOJ decision) not due until Thu 24 Dec 2026 per JPX's own publication-lag rule -- re-checked Tue 22 Dec, still carried forward from the prior run, no silent restamping.",
+        "Week of 14-18 Dec 2026 (capturing the mid-week regional risk-off-then-melt-up and the BOJ decision) not due until Thu 24 Dec 2026 per JPX's own publication-lag rule -- re-checked Wed 23 Dec, still carried forward from the prior run, no silent restamping.",
         "JPX publishes a year-end/New Year publication-schedule notice that may adjust some holiday-period dates; could not confirm it changes the 14-18 Dec week's Thu 24 Dec due date specifically."
       ]
     },
@@ -71,56 +71,66 @@
       "market": "South Korea",
       "available": true,
       "cadence": "daily, KRX investor-type net buy/sell, published same day after close",
-      "latestPeriod": "21 Dec 2026 (daily)",
-      "asOf": "2026-12-21",
+      "latestPeriod": "22 Dec 2026 (daily)",
+      "asOf": "2026-12-22",
       "flows": [
         {
           "investorType": "Foreigners",
           "direction": "outflow",
-          "amount": "-413.6",
+          "amount": "-1135.8",
           "unit": "KRW bn",
-          "period": "21 Dec 2026",
+          "period": "22 Dec 2026",
           "isProxy": false,
-          "note": "KOSPI-only; 12th consecutive session of net selling even as the index surged +2.72%. Two sources gave slightly different figures (-413.6bn vs -421.0bn); direction and rough magnitude agree. On KOSDAQ, foreigners net sold -102.6bn."
+          "note": "KOSPI-only; 13th consecutive session of net selling. Sources disagree on magnitude across two clusters (-1,135.8bn to -1,143.5bn vs a second cluster at -1,528.5bn to -1,530.3bn); could not independently confirm KRX's own final figure, so treat as approximate with a wide band. On KOSDAQ, foreigners net sold -150bn to -151bn."
         },
         {
           "investorType": "Individuals",
-          "direction": "outflow",
-          "amount": "-907.5",
+          "direction": "inflow",
+          "amount": "+1004.4",
           "unit": "KRW bn",
-          "period": "21 Dec 2026",
+          "period": "22 Dec 2026",
           "isProxy": false,
-          "note": "KOSPI-only; sold into the rally, the largest daily net-sell by individuals in this file's recent run of data. On KOSDAQ individuals were marginal net buyers, +4.6bn."
+          "note": "KOSPI-only; bought the dip (second cluster of sources put this +1,364.2bn to +1,366.4bn -- same wide-band caveat as the foreigner figure). On KOSDAQ individuals were the dominant buyer, +316.8bn to +318bn."
         },
         {
           "investorType": "Institutions",
           "direction": "inflow",
-          "amount": "+1296.2",
+          "amount": "+4.6",
           "unit": "KRW bn",
-          "period": "21 Dec 2026",
+          "period": "22 Dec 2026",
           "isProxy": false,
-          "note": "KOSPI-only; the dominant buyer, driving the index's +2.72% surge to 5,290.34 alongside Samsung Electronics (+~4%) and Hyundai Motor (+~15%). On KOSDAQ institutions also bought, +128.4bn."
+          "note": "KOSPI-only; roughly flat (+4.6bn to +62bn across sources). On KOSDAQ institutions were net sellers, -149.9bn."
         }
       ],
-      "trend": "KOSPI jumped +2.72% to 5,290.34 (KOSDAQ +1.64% to 759.19) on heavy institutional buying (+KRW1.30tn on KOSPI) that absorbed a 12th consecutive session of foreign net selling and fresh individual profit-taking; large-cap tech and autos led gains on spillover from the global chip-led rally.",
-      "interpretation": "Institutions have now anchored the market through 12+ sessions of foreign selling, and did so again on the single best risk-on day of the stretch -- domestic sponsorship, not returning foreign conviction, continues to be the marginal buyer. Mixed-to-cautious for the book's North Asia/HK-tech exposure despite the strong headline print.",
+      "trend": "KOSPI fell -2.21% to 5,173.41 (KOSDAQ -1.97% to 744.27) on 22 Dec, reversing the prior day's rally, as a new US semiconductor export-control bill targeting China plus an S&P downgrade of Nvidia hit chip sentiment: Samsung Electronics -3.6% to -3.8%, SK Hynix -5.2% to -5.5%. Foreign net selling extended to a 13th straight session (2026 YTD cumulative foreign net selling reported at over KRW232tn), met this time by individuals buying the dip rather than institutions, which had been the prior day's anchor buyer.",
+      "interpretation": "The chip-sector shock is a US-policy event (export controls + Nvidia downgrade), not Korea-specific, but it is directly read-across to the book's HK-tech sleeve (SMIC, Tencent, Xiaomi) given the shared semiconductor-supply-chain exposure -- a risk factor to flag into Asia's open, not yet reflected in the HK/SG price-spine bars which still lag a session.",
       "sources": [
-        "https://biz.newdaily.co.kr/site/data/html/2026/12/21/2026122150336.html",
-        "https://view.asiae.co.kr/article/2026122116025795689",
-        "https://www.g-enews.com/article/Economy/2026/12/202612211408245118923c501012_1"
+        "https://www.fnnews.com/news/202612221634564611",
+        "https://view.asiae.co.kr/article/2026122215460969436",
+        "https://www.koreatimes.co.kr/economy/20261218/kospi-fails-to-ride-wall-street-rally-as-foreign-selling-persists",
+        "https://en.sedaily.com/market/2026/12/22/foreigners-sell-for-13th-straight-session-kospi-ends-down-2"
       ],
       "dataGaps": [
-        "Foreign net-sell figure for 21 Dec shows a small cross-outlet discrepancy (-413.6bn vs -421.0bn KRW); treat as approximate, direction and order of magnitude are consistent.",
-        "Checked Tue 22 Dec ~07:00+ SGT: Monday 21 Dec's session is the genuine latest print -- Korea does not trade weekends and Tuesday's session has not yet closed."
+        "22 Dec net buy/sell figures show a material cross-outlet discrepancy (two distinct clusters, differing by ~35-40%); KRX's own portal could not be fetched directly to resolve which is the official final tally -- direction agrees, magnitude does not.",
+        "Checked Wed 23 Dec ~07:00+ SGT: Wednesday's session had not yet opened (KST market opens 09:00, 1hr ahead of SGT) -- 22 Dec is the genuine latest print."
       ]
     },
     {
       "market": "Hong Kong",
       "available": false,
       "cadence": "no official retail/institutional split; HKEX Stock Connect Southbound net buy/sell is the best proxy, daily",
-      "latestPeriod": "21 Dec 2026 (daily)",
-      "asOf": "2026-12-21",
+      "latestPeriod": "22 Dec 2026 (daily)",
+      "asOf": "2026-12-22",
       "flows": [
+        {
+          "investorType": "Southbound Stock Connect (mainland investors into HK)",
+          "direction": "outflow",
+          "amount": "-1.408",
+          "unit": "HKD bn",
+          "period": "22 Dec 2026",
+          "isProxy": true,
+          "note": "Reversed Monday's +HK$1.351bn inflow (turnover ~HK$86.82bn). SH-HK leg net buy +HK$2.298bn, SZ-HK leg net sell -HK$3.707bn. Top net buys: MINIMAX-W (0100.HK) +HK$260m (14th straight day of buying, cumulative HK$4.567bn), HQVT/Haipu (1392.HK) +HK$195m, Zhipu (2513.HK) +HK$162m. Top net sells: SMIC (0981.HK) -HK$1.2bn (5th straight day of selling, cumulative -HK$1.913bn), Tencent (0700.HK) -HK$624m, CCB (0939.HK) -HK$196m -- a broad-based AI-hardware/chip retreat (Hang Seng Tech Index -2.66% intraday) directly hitting two of the book's three HK holdings, coinciding with the US chip-export-control bill/Nvidia-downgrade shock that also hit Korea semis the same session."
+        },
         {
           "investorType": "Southbound Stock Connect (mainland investors into HK)",
           "direction": "inflow",
@@ -128,46 +138,38 @@
           "unit": "HKD bn",
           "period": "21 Dec 2026",
           "isProxy": true,
-          "note": "Rebounded from Friday's -HK$12.65bn outflow -- SH-HK leg net buy +HK$1.479bn, SZ-HK leg net sell -HK$0.128bn. Top net buys: China Construction Bank (0939.HK) +HK$720m, MINIMAX-W (0100.HK) +HK$430m, WuXi Biologics (2269.HK) +HK$198m. Top net sell: Tencent (0700.HK) -HK$1.007bn -- looks like narrow single-stock rotation (out of Tencent, into a state bank and AI/biotech names) rather than a broad risk sentiment shift."
-        },
-        {
-          "investorType": "Southbound Stock Connect (mainland investors into HK)",
-          "direction": "outflow",
-          "amount": "-12.65",
-          "unit": "HKD bn",
-          "period": "18 Dec 2026",
-          "isProxy": true,
           "note": "Prior session, retained for trend context."
         }
       ],
-      "trend": "HSI rose +0.95% to 22,214.8 on 21 Dec as Southbound flows flipped back to net buying after Friday's heavy ETF-driven outflow, though the net buy was thin (HK$1.35bn) and narrowly concentrated in a handful of names against continued selling in Tencent.",
-      "interpretation": "Mainland conviction turned modestly positive again but on a much smaller scale and narrower basis (one state bank, one AI name, one biotech) than the steady broad inflows seen earlier in December, with Tencent itself still being sold -- a tepid, stock-specific signal rather than a renewed wholesale re-rating for the book's HK-tech sleeve.",
+      "trend": "HSI still closed +0.07% to 22,230.68 on 22 Dec (up from 22,214.80) even as Southbound flipped to a net sell (-HK$1.41bn) and Hang Seng Tech dropped -2.66% intraday on the AI-hardware selloff -- gains in shipping/banks/restaurant names offset the chip-sector hit, so the headline index masks a sharp rotation out of SMIC and Tencent specifically.",
+      "interpretation": "Both SMIC and Tencent -- two of the book's three HK holdings -- were the top-two Southbound net sells on the day the US chip-export-control bill and Nvidia downgrade hit North Asia semis broadly (see South Korea entry); SMIC's 5-session selling streak is the sharper signal given it's a direct China-chip-policy play, while Tencent's sell looks more like broad AI-hardware de-risking than a Tencent-specific catalyst.",
       "sources": [
-        "https://www.moomoo.com/hans/news/post/1008187950",
-        "https://www.21jingji.com/article/20261221/herald/083e694b8fc27a7f08577360298ed1a4.html",
-        "https://www.caiwennews.com/article/1757702.shtml"
+        "http://stock.10jqka.com.cn/20261222/c683152267.shtml",
+        "https://finance.eastmoney.com/a/202612223961602382.html",
+        "https://news.futunn.com/en/post/1008035271/southbound-capital-tracker-net-sales-of-approximately-hk-1-4",
+        "https://www.bbntimes.com/financial/hang-seng-index-edges-up-to-22-230-as-ai-hardware-stocks-plunge"
       ],
       "dataGaps": [
         "HKEX/SFC publish no official retail-vs-institutional breakdown; Southbound data only captures mainland-to-HK flow.",
         "Northbound disclosure remains restricted since 13 May 2026 to an intraday quota-sufficiency signal only.",
-        "Checked Tue 22 Dec ~07:00+ SGT: Monday 21 Dec's session is the genuine latest print -- HK does not trade weekends and Tuesday's session has not yet closed."
+        "Checked Wed 23 Dec ~07:00+ SGT: Tuesday 22 Dec's session is the genuine latest print -- Wednesday's session has not opened yet (HKEX opens 09:30 SGT)."
       ]
     },
     {
       "market": "China (A-shares)",
       "available": false,
       "cadence": "northbound real-time disclosure discontinued Aug 2024, further restricted 13 May 2026; margin balance (daily, ~1-business-day lag) and new account openings (monthly) remain the available proxies",
-      "latestPeriod": "margin balance through 18 Dec 2026 (published Mon 21 Dec after the weekend gap); new accounts November 2026 (unchanged)",
-      "asOf": "2026-12-18",
+      "latestPeriod": "margin balance through 21 Dec 2026 (published Tue 22 Dec); new accounts November 2026 (unchanged)",
+      "asOf": "2026-12-21",
       "flows": [
         {
           "investorType": "Margin financing balance (SSE+SZSE, 融资余额 only)",
-          "direction": "outflow",
-          "amount": "-6.488",
-          "unit": "CNY bn (balance now CNY 2,190.104bn: SSE 1,152.846bn + SZSE 1,037.258bn)",
-          "period": "18 Dec 2026",
+          "direction": "inflow",
+          "amount": "+5.320",
+          "unit": "CNY bn (balance now CNY 2,195.425bn: SSE 1,156.649bn + SZSE 1,038.776bn)",
+          "period": "21 Dec 2026",
           "isProxy": true,
-          "note": "Published Mon 21 Dec (data has a 1-business-day lag; Fri 18 Dec's print surfaces the next trading day, pushed to Monday by the weekend) via Sina/Cailianshe citing exchange-level SSE+SZSE figures directly -- a 2nd straight daily decline. This run's implied 17-Dec balance (2,190.104+6.488=CNY 2,196.592bn) matches exactly what this file reported for 17 Dec last run, which strongly suggests the Sina/exchange-sourced series is the correct, reconcilable one, and that last run's 18-Dec figure (CNY 2,474.841bn, sourced from Sohu/36Kr/Caiwennews) was a sourcing/scope error now effectively superseded."
+          "note": "Published Tue 22 Dec (1-business-day lag) via Sina/Cailianshe citing exchange-level SSE+SZSE figures directly -- reverses the prior two sessions' declines. Reconciles cleanly against this file's own 18-Dec balance (2,190.104+5.320=2,195.424bn ≈ 2,195.425bn reported, rounding only), confirming the exchange-sourced series. 22 Dec's session print was not yet published as of this check (normal T+1 lag puts it the morning of 23 Dec Beijing time)."
         },
         {
           "investorType": "New A-share account openings (retail proxy)",
@@ -179,18 +181,17 @@
           "note": "Institutional account openings hit a year-to-date monthly high in November. December's print not due until ~5-7 Jan 2027 -- unchanged, carried forward."
         }
       ],
-      "trend": "A cleaner, exchange-sourced margin-balance print surfaced this run (-CNY6.49bn on 18 Dec, a 2nd straight decline) that also resolves last run's flagged reconciliation gap: the Sina/Cailianshe-sourced SSE+SZSE total lines up exactly with this file's own 17-Dec figure, pointing to the previously-used Sohu/36Kr-sourced number as the outlier rather than a genuine scope difference in the underlying official series.",
-      "interpretation": "A mildly cautious retail-leverage signal for A-shares broadly (2nd straight down day on a now better-reconciled series); still only an indirect sentiment read for HK-tech/SMIC exposure since it carries no Stock Connect read-through.",
+      "trend": "Margin balance rose +CNY5.32bn on 21 Dec, reversing two straight days of decline (18 Dec: -6.49bn); the exchange-sourced Sina/Cailianshe series continues to reconcile cleanly day-over-day, resolving the sourcing instability flagged in prior runs.",
+      "interpretation": "A mild re-acceleration in retail leverage after a brief pause -- still only an indirect sentiment read for HK-tech/SMIC exposure since it carries no Stock Connect read-through, and arrives just as 22 Dec's US chip-export-control/Nvidia-downgrade shock hit North Asia tech sentiment (see South Korea entry) -- worth watching whether the 22 Dec margin print (not yet published) shows any pullback in response.",
       "sources": [
         "https://k.sina.cn/article_5044281310_12ca99fde02002miip.html",
         "https://k.sina.cn/article_2868676035_aafc85c3020020o8s.html",
-        "https://36kr.com/newsflashes/4121271464349696?f=rss"
+        "https://k.sina.cn/article_5115326071_130e5ae77020035u20.html"
       ],
       "dataGaps": [
         "No official retail-vs-institutional A-share trading split exists.",
         "December's new-account-openings print is not due until roughly 5-7 Jan 2027.",
-        "Margin-balance absolute level has been unstable across runs/sources historically; this run's Sina/exchange-sourced figure reconciles cleanly with the file's own 17-Dec figure, but the pipeline should keep preferring this exchange-level-citing source over secondary aggregators (Sohu/36Kr/Caiwennews) going forward to avoid recurrence.",
-        "No print yet exists for Monday 21 Dec's trading session (would typically surface Tue 22 Dec evening/Wed 23 Dec morning Beijing time) -- checked Tue 22 Dec ~07:00+ SGT, too early for it to have published."
+        "No print yet exists for Tuesday 22 Dec's trading session (would typically surface the morning of 23 Dec Beijing time) -- checked Wed 23 Dec ~07:00+ SGT, slightly too early for it to have published."
       ]
     },
     {
