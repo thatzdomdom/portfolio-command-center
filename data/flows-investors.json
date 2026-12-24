@@ -1,127 +1,148 @@
 {
-  "updated": "2026-12-23",
-  "note": "Wed 23 Dec 2026 ~07:00+ SGT refresh. Genuinely newer prints landed for Korea (Tue 22 Dec KRX daily -- a sharp reversal on a US chip-export-control shock) and the trend/dataGaps text for Japan, Hong Kong, China and the US was re-verified and re-stamped Wed 23 Dec where their underlying data had not changed since Tue. Carried forward honestly where no newer official print exists yet: Japan JPX weekly cut (due Thu 24 Dec), Hong Kong/China/US entries unchanged from Tue 22 Dec Singapore SGX Research weekly split (week-to-22-Dec cut not yet published), China new-account-openings monthly print (due ~5-7 Jan 2027), US Lipper/EPFR weekly cut (due ~25 Dec) and FINRA margin debt (due ~mid-Jan).",
+  "updated": "2026-12-25",
+  "note": "Fri 25 Dec 2026 ~07:10+ SGT refresh (Christmas Day -- SGX, HKEX, KRX fully closed; Japan TSE open but mid-session). Genuinely newer prints landed for Japan (week of 14-18 Dec JPX weekly, published Thu 24 Dec, superseding the week of 7-11 Dec), Korea (Thu 24 Dec KRX daily, before Korea's own Christmas closure), Hong Kong (Wed 23 Dec full session + Thu 24 Dec Christmas-Eve half-day Southbound, before Stock Connect's 25-27 Dec suspension), China margin balance (23 Dec print, a 24 Dec headline was investigated and rejected as likely 2025-data contamination), and the US entry (new ICI weekly release 23 Dec covering the same week-ended-16-Dec window, plus a new Vanda Research full-year/Q4 retail-flow synthesis published 22 Dec; Goldman Prime Brokerage COB 17 Dec re-confirmed by sources dated through 24 Dec, unchanged). Carried forward honestly where no newer release exists yet: Singapore SGX Research weekly institutional/retail split (still week-to-15-Dec; week-to-22-Dec not due until ~28-29 Dec) and banks sub-split (still two weeks ended 27 Nov), China new-account-openings monthly print (due ~5-7 Jan 2027), BofA/EPFR Flow Show and LSEG Lipper weekly cuts (still week-ended-16-Dec; BofA's Hartnett published a year-end 'Quiz Show' retrospective, not a new weekly cut, so next releases are expected early Jan 2027) and FINRA margin debt (still Sep-Nov 2026, explicitly confirmed unreleased for December as of 24 Dec; due ~mid-Jan).",
   "markets": [
     {
       "market": "Japan (TSE)",
       "available": true,
       "cadence": "weekly, JPX 'Trading by Type of Investors', published the 4th business day of the week following the collection week at 15:30 JST, ~1-week lag",
-      "latestPeriod": "week of 7-11 Dec 2026",
-      "asOf": "2026-12-11",
+      "latestPeriod": "week of 14-18 Dec 2026",
+      "asOf": "2026-12-18",
       "flows": [
         {
           "investorType": "Foreign investors",
           "direction": "outflow",
-          "amount": "-531.3",
+          "amount": "-33.6",
           "unit": "JPY bn",
-          "period": "7-11 Dec 2026",
+          "period": "14-18 Dec 2026",
           "isProxy": false,
-          "note": "7th consecutive week of net selling (cash/spot), the longest such streak in ~4 years 3 months; cumulative 7-week outflow ~-3.04 trillion JPY. Separately net bought futures +257.6bn JPY this week."
+          "note": "8th consecutive week of net selling (cash/spot), though the pace slowed sharply vs the prior week's -531.3bn. Separately net SOLD futures -363.2bn JPY this week, reversing the prior week's +257.6bn net buy -- the first net-sell on a combined cash+futures basis in 3 weeks. Published Thu 24 Dec 2026 per JPX's 4th-business-day rule, superseding the week of 7-11 Dec."
         },
         {
           "investorType": "Individuals",
-          "direction": "inflow",
-          "amount": "+400.1",
+          "direction": "outflow",
+          "amount": "-427.6",
           "unit": "JPY bn",
-          "period": "7-11 Dec 2026",
+          "period": "14-18 Dec 2026",
           "isProxy": false,
-          "note": "First net buying in 3 weeks, reversing the prior week's -260.1bn."
+          "note": "First net selling in 2 weeks, reversing the prior week's +400.1bn inflow."
         },
         {
           "investorType": "Trust banks",
           "direction": "inflow",
-          "amount": "+207.2",
+          "amount": "+147.3",
           "unit": "JPY bn",
-          "period": "7-11 Dec 2026",
+          "period": "14-18 Dec 2026",
           "isProxy": false,
-          "note": "6th consecutive week of buying, down sharply from the prior week's record +479.3bn."
+          "note": "7th consecutive week of buying, down from the prior week's +207.2bn."
         },
         {
           "investorType": "Investment trusts",
           "direction": "inflow",
-          "amount": "+103.5",
+          "amount": "+22.0",
           "unit": "JPY bn",
-          "period": "7-11 Dec 2026",
+          "period": "14-18 Dec 2026",
           "isProxy": false,
-          "note": "Continued buying but a sharp reversion from the prior week's 37-year-record +714.8bn inflow."
+          "note": "Continued buying but far smaller than the prior week's +103.5bn; single-sourced (kabugraph.com) this run, lower confidence than the other four categories."
         },
         {
           "investorType": "Business corporations",
           "direction": "inflow",
-          "amount": "+309.1",
+          "amount": "+291.7",
           "unit": "JPY bn",
-          "period": "7-11 Dec 2026",
+          "period": "14-18 Dec 2026",
           "isProxy": false,
-          "note": "6th consecutive week of buying (buybacks), up from +247.8bn the prior week."
+          "note": "7th consecutive week of buying (buybacks), roughly flat vs the prior week's +309.1bn."
         }
       ],
-      "trend": "Re-checked Wed 23 Dec 2026 ~07:00+ SGT (Japanese-language searches for '12月第3週' / 14-18 Dec investor-type data) and confirmed again that the week of 14-18 Dec has not yet published; per JPX's own 4th-business-day rule it remains due Thu 24 Dec 2026. Foreign investors extended net selling to a 7th straight week (as of the last published cut) while domestic institutions, corporates and retail all continued to absorb it, though at a reduced pace.",
-      "interpretation": "Persistent foreign selling met by decelerating-but-still-positive domestic absorption is consistent with a market digesting the Fed/ECB/BOJ hiking cycle without panic. Read-through for the book's HK-tech/SGX sleeve: North Asia foreign outflows remain a multi-week trend, a mild headwind for regional risk appetite into year-end -- though the subsequent week's chip-led melt-up and BOJ's muted market reaction are not yet captured in this data.",
+      "trend": "The week of 14-18 Dec 2026 published Thu 24 Dec 2026 exactly on JPX's 4th-business-day rule, superseding the prior week-of-7-11-Dec cut. Foreign investors extended net cash/spot selling to an 8th straight week, but additionally flipped to net selling futures too (first combined cash+futures net sell in 3 weeks) -- a modest intensification of the multi-week foreign-outflow trend. Individuals also reversed to net selling after one week of buying. Domestic institutions (trust banks, investment trusts, corporates) all continued buying, absorbing both foreign and retail selling, though at a reduced pace across the board vs the prior week's larger prints. The week of 21-25 Dec 2026 is correctly not yet due -- the collection week does not close until Fri 25 Dec, so the 4th-business-day release lands ~30-31 Dec.",
+      "interpretation": "Persistent, now slightly intensifying, foreign selling (cash+futures both net-sell for the first time in 3 weeks) met by continued but decelerating domestic absorption is consistent with a market still digesting the Fed/ECB/BOJ hiking cycle without panic, even as individuals briefly joined the selling. Read-through for the book's HK-tech/SGX sleeve: North Asia foreign outflows remain an intact multi-week trend, a mild headwind for regional risk appetite into year-end.",
       "sources": [
         "https://www.jpx.co.jp/markets/statistics-equities/investor-type/index.html",
         "https://www.jpx.co.jp/markets/statistics-equities/investor-type/tvdivq0000001sgp-att/stock_20241105.pdf",
-        "https://www.nikkei.com/article/DGXZQOFL176YATX11C26A2000000/"
+        "https://kabutan.jp/news/marketnews/?b=n202612241182",
+        "https://stock-marketdata.com/total-trading-value-of-stocks.html",
+        "https://kabugraph.com/markets/jp/investor-trading"
       ],
       "dataGaps": [
-        "Week of 14-18 Dec 2026 (capturing the mid-week regional risk-off-then-melt-up and the BOJ decision) not due until Thu 24 Dec 2026 per JPX's own publication-lag rule -- re-checked Wed 23 Dec, still carried forward from the prior run, no silent restamping.",
-        "JPX publishes a year-end/New Year publication-schedule notice that may adjust some holiday-period dates; could not confirm it changes the 14-18 Dec week's Thu 24 Dec due date specifically."
+        "Week of 21-25 Dec 2026 not due until ~30-31 Dec 2026 per JPX's own publication-lag rule -- correctly not restamped this run.",
+        "Investment trusts figure (+22.0bn) is single-sourced (kabugraph.com only) this run, lower confidence than the other four categories which corroborate across multiple outlets.",
+        "JPX publishes a year-end/New Year publication-schedule notice that may adjust some holiday-period dates; could not confirm it changes the 21-25 Dec week's due date specifically."
       ]
     },
     {
       "market": "South Korea",
       "available": true,
       "cadence": "daily, KRX investor-type net buy/sell, published same day after close",
-      "latestPeriod": "22 Dec 2026 (daily)",
-      "asOf": "2026-12-22",
+      "latestPeriod": "24 Dec 2026 (daily)",
+      "asOf": "2026-12-24",
       "flows": [
         {
           "investorType": "Foreigners",
           "direction": "outflow",
-          "amount": "-1135.8",
+          "amount": "-407.5",
           "unit": "KRW bn",
-          "period": "22 Dec 2026",
+          "period": "24 Dec 2026",
           "isProxy": false,
-          "note": "KOSPI-only; 13th consecutive session of net selling. Sources disagree on magnitude across two clusters (-1,135.8bn to -1,143.5bn vs a second cluster at -1,528.5bn to -1,530.3bn); could not independently confirm KRX's own final figure, so treat as approximate with a wide band. On KOSDAQ, foreigners net sold -150bn to -151bn."
+          "note": "KOSPI-only. Foreigners had just broken their 14-session selling streak by buying on Wed 23 Dec, then reverted to net selling on 24 Dec -- effectively starting a new 1-session streak. On KOSDAQ, foreigners were net buyers, +34.4bn."
         },
         {
           "investorType": "Individuals",
-          "direction": "inflow",
-          "amount": "+1004.4",
+          "direction": "outflow",
+          "amount": "-1179.8",
           "unit": "KRW bn",
-          "period": "22 Dec 2026",
+          "period": "24 Dec 2026",
           "isProxy": false,
-          "note": "KOSPI-only; bought the dip (second cluster of sources put this +1,364.2bn to +1,366.4bn -- same wide-band caveat as the foreigner figure). On KOSDAQ individuals were the dominant buyer, +316.8bn to +318bn."
+          "note": "KOSPI-only; net sellers as institutions stepped in as the dominant buyer. On KOSDAQ individuals were net buyers, +59.0bn."
         },
         {
           "investorType": "Institutions",
           "direction": "inflow",
-          "amount": "+4.6",
+          "amount": "+1542.4",
           "unit": "KRW bn",
-          "period": "22 Dec 2026",
+          "period": "24 Dec 2026",
           "isProxy": false,
-          "note": "KOSPI-only; roughly flat (+4.6bn to +62bn across sources). On KOSDAQ institutions were net sellers, -149.9bn."
+          "note": "KOSPI-only; the dominant net buyer, absorbing both foreign and individual selling -- a role reversal from 22 Dec when institutions were roughly flat and individuals/foreigners dominated flow. Cross-outlet magnitude spread (1.5/1.6/1.8/2.5 trillion KRW cited across different articles/snapshot times) mirrors the same kind of variance already flagged for 22 Dec; direction agrees everywhere. On KOSDAQ institutions were net sellers, -50.7bn."
         }
       ],
-      "trend": "KOSPI fell -2.21% to 5,173.41 (KOSDAQ -1.97% to 744.27) on 22 Dec, reversing the prior day's rally, as a new US semiconductor export-control bill targeting China plus an S&P downgrade of Nvidia hit chip sentiment: Samsung Electronics -3.6% to -3.8%, SK Hynix -5.2% to -5.5%. Foreign net selling extended to a 13th straight session (2026 YTD cumulative foreign net selling reported at over KRW232tn), met this time by individuals buying the dip rather than institutions, which had been the prior day's anchor buyer.",
-      "interpretation": "The chip-sector shock is a US-policy event (export controls + Nvidia downgrade), not Korea-specific, but it is directly read-across to the book's HK-tech sleeve (SMIC, Tencent, Xiaomi) given the shared semiconductor-supply-chain exposure -- a risk factor to flag into Asia's open, not yet reflected in the HK/SG price-spine bars which still lag a session.",
+      "trend": "KOSPI rose +0.44% to 5,246.43 on 24 Dec, extending the recovery from the 22 Dec chip-shock selloff (5,173.41); Korea does not observe a Christmas-Eve closure, so 24 Dec was a normal full session, while 25 Dec is a confirmed full-day market closure (Christmas). Institutions turned the dominant net buyer on 24 Dec, absorbing selling from both foreigners and individuals -- a reversal from 22 Dec's pattern (foreigners selling, individuals buying the dip, institutions flat). Foreigners had briefly broken their multi-session selling streak by buying on 23 Dec before reverting to net selling on 24 Dec.",
+      "interpretation": "The institutional bid stepping in to absorb both foreign and retail selling on 24 Dec reads as a modestly reassuring sign of domestic risk appetite into year-end, even as foreign flow remains choppy session-to-session rather than cleanly trending either way. Read-across to the book's HK-tech sleeve (SMIC, Tencent, Xiaomi) from the earlier chip-export shock has faded as North Asia tech sentiment stabilized through the week.",
       "sources": [
-        "https://www.fnnews.com/news/202612221634564611",
-        "https://view.asiae.co.kr/article/2026122215460969436",
-        "https://www.koreatimes.co.kr/economy/20261218/kospi-fails-to-ride-wall-street-rally-as-foreign-selling-persists",
-        "https://en.sedaily.com/market/2026/12/22/foreigners-sell-for-13th-straight-session-kospi-ends-down-2"
+        "https://www.mt.co.kr/en/stock/2026/12/24/2026122416154987730",
+        "https://fnnewsdigest.blogspot.com/2026/12/kospi-close-dec24-2026-institution-buying-foreign-selling.html",
+        "https://www.sentv.co.kr/article/view/sentv202612240188",
+        "https://news.nate.com/view/20261224n22920"
       ],
       "dataGaps": [
-        "22 Dec net buy/sell figures show a material cross-outlet discrepancy (two distinct clusters, differing by ~35-40%); KRX's own portal could not be fetched directly to resolve which is the official final tally -- direction agrees, magnitude does not.",
-        "Checked Wed 23 Dec ~07:00+ SGT: Wednesday's session had not yet opened (KST market opens 09:00, 1hr ahead of SGT) -- 22 Dec is the genuine latest print."
+        "24 Dec institutional-buy figure shows the same kind of cross-outlet magnitude spread (1.5tn-2.5tn KRW) already flagged for 22 Dec; direction agrees, exact magnitude does not -- KRX's own portal could not be fetched directly to resolve the official final tally.",
+        "Confirmed 25 Dec 2026 is a full-day KRX closure (Christmas); next print will be for the next trading day after the holiday."
       ]
     },
     {
       "market": "Hong Kong",
       "available": false,
       "cadence": "no official retail/institutional split; HKEX Stock Connect Southbound net buy/sell is the best proxy, daily",
-      "latestPeriod": "22 Dec 2026 (daily)",
-      "asOf": "2026-12-22",
+      "latestPeriod": "24 Dec 2026 (Christmas-Eve half-day session)",
+      "asOf": "2026-12-24",
       "flows": [
+        {
+          "investorType": "Southbound Stock Connect (mainland investors into HK)",
+          "direction": "inflow",
+          "amount": "+0.664",
+          "unit": "HKD bn",
+          "period": "24 Dec 2026",
+          "isProxy": true,
+          "note": "Half-day session (Christmas Eve, HKEX/Stock Connect morning-only), turnover only ~HK$50.075bn vs full-day norms. SH-HK leg net buy +HK$893m, SZ-HK leg net sell -HK$229m. Top net buys: Tencent (0700.HK) +HK$394-483m (source variance by leg), HSBC (0005.HK) +HK$373m, MINIMAX-W (0100.HK) +HK$77.8m (16th straight day of buying, cumulative ~HK$5.18bn), Zhipu (2513.HK) +HK$48.0m. Top net sells: SMIC (0981.HK) -HK$366m (7th consecutive day of selling, cumulative ~-HK$3.27bn), Xiaomi (1810.HK) -HK$144m, China Mobile (0941.HK) -HK$105m. HSI half-day close 22,697.41 (+0.46%); Hang Seng Tech 3,621.78 (+0.81%)."
+        },
+        {
+          "investorType": "Southbound Stock Connect (mainland investors into HK)",
+          "direction": "outflow",
+          "amount": "-1.923",
+          "unit": "HKD bn",
+          "period": "23 Dec 2026",
+          "isProxy": true,
+          "note": "Full session, turnover ~HK$93.817bn. SH-HK leg net sell -HK$2.661bn, SZ-HK leg net buy +HK$0.738bn. Top net buy: Tencent (0700.HK) +HK$680m via the SZ leg (mixed signal -- the SH leg separately net-sold Tencent), stock closed +4.64%. Top net sell: SMIC (0981.HK) roughly -HK$0.4-0.6bn (sources diverge: -HK$388m SZ leg vs -HK$597m SH leg cited elsewhere), stock closed -3.18%; CNOOC (0883.HK) -HK$713m; Yangtze Optical Fibre -HK$330m."
+        },
         {
           "investorType": "Southbound Stock Connect (mainland investors into HK)",
           "direction": "outflow",
@@ -129,47 +150,41 @@
           "unit": "HKD bn",
           "period": "22 Dec 2026",
           "isProxy": true,
-          "note": "Reversed Monday's +HK$1.351bn inflow (turnover ~HK$86.82bn). SH-HK leg net buy +HK$2.298bn, SZ-HK leg net sell -HK$3.707bn. Top net buys: MINIMAX-W (0100.HK) +HK$260m (14th straight day of buying, cumulative HK$4.567bn), HQVT/Haipu (1392.HK) +HK$195m, Zhipu (2513.HK) +HK$162m. Top net sells: SMIC (0981.HK) -HK$1.2bn (5th straight day of selling, cumulative -HK$1.913bn), Tencent (0700.HK) -HK$624m, CCB (0939.HK) -HK$196m -- a broad-based AI-hardware/chip retreat (Hang Seng Tech Index -2.66% intraday) directly hitting two of the book's three HK holdings, coinciding with the US chip-export-control bill/Nvidia-downgrade shock that also hit Korea semis the same session."
-        },
-        {
-          "investorType": "Southbound Stock Connect (mainland investors into HK)",
-          "direction": "inflow",
-          "amount": "+1.351",
-          "unit": "HKD bn",
-          "period": "21 Dec 2026",
-          "isProxy": true,
-          "note": "Prior session, retained for trend context."
+          "note": "Prior session, retained for trend context. SMIC -HK$1.2bn (5th straight day of selling at the time), Tencent -HK$624m -- part of the same multi-session AI-hardware retreat."
         }
       ],
-      "trend": "HSI still closed +0.07% to 22,230.68 on 22 Dec (up from 22,214.80) even as Southbound flipped to a net sell (-HK$1.41bn) and Hang Seng Tech dropped -2.66% intraday on the AI-hardware selloff -- gains in shipping/banks/restaurant names offset the chip-sector hit, so the headline index masks a sharp rotation out of SMIC and Tencent specifically.",
-      "interpretation": "Both SMIC and Tencent -- two of the book's three HK holdings -- were the top-two Southbound net sells on the day the US chip-export-control bill and Nvidia downgrade hit North Asia semis broadly (see South Korea entry); SMIC's 5-session selling streak is the sharper signal given it's a direct China-chip-policy play, while Tencent's sell looks more like broad AI-hardware de-risking than a Tencent-specific catalyst.",
+      "trend": "HKEX held a half-day session on Christmas Eve (24 Dec, morning only) and is fully closed 25-27 Dec (Christmas + weekend), resuming Mon 28 Dec; Stock Connect is fully suspended over that span. Southbound flow swung twice across three sessions -- 22 Dec sell (-HK$1.41bn), 23 Dec sell (-HK$1.92bn), 24 Dec half-day buy (+HK$0.66bn) -- with SMIC a net sell every single session (now a 7th consecutive day of selling, cumulative ~-HK$3.27bn) while Tencent flipped to a net buy on both 23 and 24 Dec, albeit with a mixed SH-leg sell on the 23rd. HSI closed the half-day at 22,697.41 (+0.46%), Hang Seng Tech +0.81%, both modestly higher after the 22 Dec chip-shock dip.",
+      "interpretation": "SMIC's persistent multi-session Southbound selling streak (7 sessions, ~-HK$3.27bn cumulative) is the clearer and more concerning signal for the book's HK-chip exposure than Tencent's flow, which has genuinely reversed to net buying over the same window (SZ-leg buying, with only a partial/mixed SH-leg sell on 23 Dec) rather than extending the prior selloff. No further Southbound data will print until markets reopen 28 Dec given the holiday closure.",
       "sources": [
-        "http://stock.10jqka.com.cn/20261222/c683152267.shtml",
-        "https://finance.eastmoney.com/a/202612223961602382.html",
-        "https://news.futunn.com/en/post/1008035271/southbound-capital-tracker-net-sales-of-approximately-hk-1-4",
-        "https://www.bbntimes.com/financial/hang-seng-index-edges-up-to-22-230-as-ai-hardware-stocks-plunge"
+        "https://guandian.hk/article/20261224/10106790.html",
+        "https://news.futunn.com/en/post/1008244631/southbound-capital-tracker-net-purchases-exceed-hk-600-million-increased",
+        "https://www.nbd.com.cn/articles/2026-12-24/4686289.html",
+        "https://finance.eastmoney.com/a/202612243963228915.html",
+        "http://stock.10jqka.com.cn/20261223/c683206835.shtml",
+        "https://finance.eastmoney.com/a/202612233962464917.html"
       ],
       "dataGaps": [
         "HKEX/SFC publish no official retail-vs-institutional breakdown; Southbound data only captures mainland-to-HK flow.",
         "Northbound disclosure remains restricted since 13 May 2026 to an intraday quota-sufficiency signal only.",
-        "Checked Wed 23 Dec ~07:00+ SGT: Tuesday 22 Dec's session is the genuine latest print -- Wednesday's session has not opened yet (HKEX opens 09:30 SGT)."
+        "HKEX and Stock Connect are fully closed 25-27 Dec 2026 (Christmas + weekend); next print will be for Mon 28 Dec.",
+        "Search results for this holiday period were heavily contaminated with near-identical headlines recycled from Dec 2025/2024 under the same calendar date; all figures above were cross-verified against at least two independently 2026-dated sources before inclusion."
       ]
     },
     {
       "market": "China (A-shares)",
       "available": false,
       "cadence": "northbound real-time disclosure discontinued Aug 2024, further restricted 13 May 2026; margin balance (daily, ~1-business-day lag) and new account openings (monthly) remain the available proxies",
-      "latestPeriod": "margin balance through 21 Dec 2026 (published Tue 22 Dec); new accounts November 2026 (unchanged)",
-      "asOf": "2026-12-21",
+      "latestPeriod": "margin balance through 23 Dec 2026 (published Thu 24 Dec); new accounts November 2026 (unchanged)",
+      "asOf": "2026-12-23",
       "flows": [
         {
           "investorType": "Margin financing balance (SSE+SZSE, 融资余额 only)",
-          "direction": "inflow",
-          "amount": "+5.320",
-          "unit": "CNY bn (balance now CNY 2,195.425bn: SSE 1,156.649bn + SZSE 1,038.776bn)",
-          "period": "21 Dec 2026",
+          "direction": "outflow",
+          "amount": "-8.812",
+          "unit": "CNY bn (balance now CNY 2,178.045bn: SSE 1,146.932bn + SZSE 1,031.113bn)",
+          "period": "23 Dec 2026",
           "isProxy": true,
-          "note": "Published Tue 22 Dec (1-business-day lag) via Sina/Cailianshe citing exchange-level SSE+SZSE figures directly -- reverses the prior two sessions' declines. Reconciles cleanly against this file's own 18-Dec balance (2,190.104+5.320=2,195.424bn ≈ 2,195.425bn reported, rounding only), confirming the exchange-sourced series. 22 Dec's session print was not yet published as of this check (normal T+1 lag puts it the morning of 23 Dec Beijing time)."
+          "note": "Published Thu 24 Dec (~10:44 Beijing time, 1-business-day lag) via 10jqka/Cailianshe citing exchange-level SSE+SZSE figures directly -- a 2nd straight day of net repayment/deleveraging, reversing the 21 Dec net-add. Combined margin-trading balance (两融余额, financing+lending, a broader measure than this series) was CNY2,207.031bn, down -CNY8.819bn, falling below the 7 Dec low of CNY2,210.84bn; 2-day cumulative decline -CNY17.13bn. No verified print exists yet for 22 Dec (implied only indirectly) or 24 Dec -- a circulating headline citing a 24 Dec balance of ~CNY2.52 trillion ('record high', +CNY10.055bn) was investigated and rejected: a +15.7% one-day jump from the confirmed 23 Dec balance is not plausible, and near-identical 'record high ~2.5 trillion' headlines recur under Dec-2025 dates in the same search results, indicating data contamination rather than a genuine 24 Dec print."
         },
         {
           "investorType": "New A-share account openings (retail proxy)",
@@ -181,17 +196,18 @@
           "note": "Institutional account openings hit a year-to-date monthly high in November. December's print not due until ~5-7 Jan 2027 -- unchanged, carried forward."
         }
       ],
-      "trend": "Margin balance rose +CNY5.32bn on 21 Dec, reversing two straight days of decline (18 Dec: -6.49bn); the exchange-sourced Sina/Cailianshe series continues to reconcile cleanly day-over-day, resolving the sourcing instability flagged in prior runs.",
-      "interpretation": "A mild re-acceleration in retail leverage after a brief pause -- still only an indirect sentiment read for HK-tech/SMIC exposure since it carries no Stock Connect read-through, and arrives just as 22 Dec's US chip-export-control/Nvidia-downgrade shock hit North Asia tech sentiment (see South Korea entry) -- worth watching whether the 22 Dec margin print (not yet published) shows any pullback in response.",
+      "trend": "Margin balance fell -CNY8.812bn on 23 Dec, a 2nd straight day of net repayment/deleveraging (2-day cumulative -CNY17.13bn), reversing the 21 Dec net-add. Mainland A-shares (SSE/SZSE) traded normally on both 24 and 25 Dec 2026 since China does not observe Christmas as a market holiday -- only the Stock Connect link itself (HK side) is closed over that span, so an A-share-only margin print could in principle still surface for 24/25 Dec, but none was verified as of this run.",
+      "interpretation": "A second straight day of margin deleveraging suggests a modest pullback in mainland retail leverage appetite, in a window where HK/Stock Connect flows showed more mixed signals (Tencent buying, SMIC still selling -- see Hong Kong entry); still only an indirect sentiment read for HK-tech/SMIC exposure since it carries no Stock Connect read-through.",
       "sources": [
+        "http://stock.10jqka.com.cn/20261224/c683221689.shtml",
+        "https://www.cls.cn/detail/2571162",
         "https://k.sina.cn/article_5044281310_12ca99fde02002miip.html",
-        "https://k.sina.cn/article_2868676035_aafc85c3020020o8s.html",
-        "https://k.sina.cn/article_5115326071_130e5ae77020035u20.html"
+        "https://k.sina.cn/article_2868676035_aafc85c3020020o8s.html"
       ],
       "dataGaps": [
         "No official retail-vs-institutional A-share trading split exists.",
         "December's new-account-openings print is not due until roughly 5-7 Jan 2027.",
-        "No print yet exists for Tuesday 22 Dec's trading session (would typically surface the morning of 23 Dec Beijing time) -- checked Wed 23 Dec ~07:00+ SGT, slightly too early for it to have published."
+        "No verified margin-balance print exists for 24 Dec as of this run; a circulating 'record high ~CNY2.52tn' headline attributed to 24 Dec was investigated and excluded as likely Dec-2025 data recycled under the same calendar date -- to be rechecked once a reliable confirmation surfaces."
       ]
     },
     {
@@ -256,8 +272,8 @@
           "note": "30 SGD-traded S-REITs: 14 counters saw inflows vs 16 outflows; CapitaLand Integrated Commercial Trust alone took roughly 70% of the net SGD total. Supersedes the prior 16 Dec (-S$31.92m) figure; this remains a daily/near-daily series rather than strictly the weekly SGX Research product."
         }
       ],
-      "trend": "No newer whole-market institutional/retail split or banks sub-split was found this run -- both remain genuinely stale (not due yet per SGX Research's own publication cadence), so both are honestly carried forward with their original asOf dates. The daily S-REIT proxy did refresh and flipped from outflow (-S$31.92m, 16 Dec) to a modest net inflow (+S$4.80m, 21 Dec), concentrated almost entirely in CICT.",
-      "interpretation": "With the overall institutional/retail split still anchored on week-to-15-Dec (institutions net selling, retail net buying), the newer signal available this run is the S-REIT daily proxy's swing back to a thin net inflow -- not broad-based enough to read as a sector rotation, but worth noting given the book's Singapore/REIT-adjacent exposure. Institutions turning net sellers overall even as they add to banks, while retail broadly buys, remains the dominant cautious-institutional read against a still-buying retail base, the owner's largest exposure.",
+      "trend": "Re-checked Fri 25 Dec 2026 ~07:10+ SGT: no newer whole-market institutional/retail split, banks sub-split, or S-REIT daily proxy was found this run -- all three remain genuinely stale (not due yet per SGX Research's own publication cadence, and Christmas week itself is also a closed-market day), so all are honestly carried forward with their original asOf dates unchanged. One correction from this run: a search snippet attributing a -S$50.60m S-REIT outflow (CapitaLand Ascendas REIT -S$36.41m) to 'Dec 22' was traced back to its source article and found to actually be dated 24 November 2026 -- not a genuine December data point, so it was not used.",
+      "interpretation": "With the overall institutional/retail split still anchored on week-to-15-Dec (institutions net selling, retail net buying) and the S-REIT proxy still at 21 Dec's thin net inflow, there is no newer signal to add this run. Institutions turning net sellers overall even as they add to banks, while retail broadly buys, remains the dominant cautious-institutional read against a still-buying retail base, the owner's largest exposure. The next whole-market cut (week-to-22-Dec) should land ~28-29 Dec, spanning the Christmas holiday week.",
       "sources": [
         "https://sias.org.sg/latest-updates/new-all-time-closing-and-intraday-highs-during-holiday-shortened-week/",
         "https://www.kucoin.com/news/flash/singapore-reits-rise-0-82-on-dec-21-2026-esr-reit-offers-10-88-yield",
@@ -266,15 +282,16 @@
       "dataGaps": [
         "No single comprehensive official weekly report covers every counter -- the retail/institutional classification is a broker-code/trade-size heuristic.",
         "Banks-sector institutional/retail sub-split remains stuck at two weeks ended 27 Nov 2026 despite another dedicated search this run.",
-        "Overall institutional/retail weekly split remains stuck at week-to-15-Dec; the week-to-22-Dec cut is not expected until the Mon/Tue after that week closes (i.e. ~28-29 Dec), so it was correctly not restamped this run."
+        "Overall institutional/retail weekly split remains stuck at week-to-15-Dec; the week-to-22-Dec cut is not expected until the Mon/Tue after that week closes (i.e. ~28-29 Dec), so it was correctly not restamped this run.",
+        "A search result attributing a -S$50.60m S-REIT outflow to 'Dec 22' was traced to its source and found to actually be dated 24 Nov 2026 -- flagged so it is not mistakenly used as a December print in a future run."
       ]
     },
     {
       "market": "United States",
       "available": false,
       "cadence": "no official split; ICI weekly long-term fund flows (~1-week lag), LSEG Lipper global fund-flow survey (weekly), BofA/EPFR global Flow Show (weekly), Vanda Research retail order flow, FINRA NYSE margin debt (monthly, ~2-week lag), Goldman/Morgan Stanley Prime Brokerage leverage indices (weekly) are all proxies",
-      "latestPeriod": "Lipper/BofA-EPFR: week ended 16 Dec 2026 (unchanged, next cut covers week ended 23 Dec, due ~25 Dec); FINRA margin debt: Sept-Nov 2026 (published 15 Dec, unchanged); Goldman Prime Brokerage: COB 17 Dec 2026 (new snapshot found this run)",
-      "asOf": "2026-12-18",
+      "latestPeriod": "Lipper/BofA-EPFR/ICI: week ended 16 Dec 2026 (unchanged; BofA's Hartnett published a year-end 'Quiz Show' retrospective instead of a new weekly cut, next cuts due early Jan 2027); FINRA margin debt: Sept-Nov 2026 (published 15 Dec, explicitly confirmed still unreleased for December as of 24 Dec); Goldman Prime Brokerage: COB 17 Dec 2026 (unchanged, re-confirmed by sources dated through 24 Dec); Vanda Research retail order flow: new full-year/Q4 2026 synthesis published 22 Dec",
+      "asOf": "2026-12-24",
       "flows": [
         {
           "investorType": "US equity funds (LSEG Lipper proxy)",
@@ -283,7 +300,25 @@
           "unit": "USD bn",
           "period": "week ended 16 Dec 2026",
           "isProxy": true,
-          "note": "Down ~60% from -$20.37bn the week before; tech-sector funds +$8.39bn, ending a 3-week outflow streak. Large-cap -$15.62bn, mid-cap -$4.22bn, small-cap +$2.63bn. Unchanged, carried forward -- next cut (week ended 23 Dec) not due until ~25 Dec."
+          "note": "Down ~60% from -$20.37bn the week before; tech-sector funds +$8.39bn, ending a 3-week outflow streak. Large-cap -$15.62bn, mid-cap -$4.22bn, small-cap +$2.63bn. Unchanged, carried forward -- next cut (week ended 23 Dec) not published yet; BofA's Hartnett note (~18-20 Dec) was explicitly a year-end retrospective, not a new weekly cut, so next releases are expected early Jan 2027."
+        },
+        {
+          "investorType": "US/world equity mutual funds (ICI weekly proxy)",
+          "direction": "outflow",
+          "amount": "-31.78 (domestic equity) / -20.50 (world equity)",
+          "unit": "USD bn",
+          "period": "week ended 16 Dec 2026",
+          "isProxy": true,
+          "note": "New this run: ICI's weekly long-term mutual-fund-flow release (published 23 Dec 2026, covering the same week-ended-16-Dec window already in this file). Total long-term mutual fund flows -$81.70bn; combined mutual-fund+ETF net issuance -$22.54bn overall (ETF net issuance alone was +$59.16bn, bond funds -$13.34bn). ICI's narrower mutual-fund-only universe tells a third, more negative story for the same week than either EPFR (+$50.8bn) or Lipper (-$8.1bn) -- a reminder of how methodology/universe-dependent these single-week reads are. Next ICI release (week ended 23 Dec) due ~30 Dec 2026."
+        },
+        {
+          "investorType": "Retail investors (Vanda Research order-flow proxy)",
+          "direction": "inflow",
+          "amount": "record $15.9bn/day average, +14% YoY",
+          "unit": "USD bn/day",
+          "period": "full-year 2026 (Q4 2026 detail; published 22 Dec 2026)",
+          "isProxy": true,
+          "note": "New this run: Vanda's year-end synthesis (published 22 Dec) shows record retail trading activity for 2026 but increasingly concentrated -- net buy/sell ratio $97 sold per $100 bought (vs $89:$100 5-yr avg); in Q4 2026, just 10 stocks accounted for ~70% of net retail buying (vs ~40% historical average), with Nvidia alone 36% of Q4 net buying; Nvidia+Anthropic took in a combined $4.4bn in Nov 2026 while all other stocks were net sold -$1.4-1.5bn. Vanda's own 'Retail Darlings Index' is down ~16% YTD vs the S&P's +2% YTD over the same stretch -- i.e. retail is trading more than ever but concentrated in a narrowing handful of names that have underperformed. No data found dated after 22 Dec."
         },
         {
           "investorType": "Global equity funds (LSEG Lipper proxy)",
@@ -328,7 +363,7 @@
           "unit": "% net/gross leverage",
           "period": "COB 17 Dec 2026",
           "isProxy": true,
-          "note": "New snapshot found this run via a secondary (fintwit-relayed, not a primary GS client document) citation: hedge funds were the largest net buyers of US stocks in four months over the week through 17 Dec; trend-following/CTA funds remained short ~$29bn of equities with estimated capacity to buy ~$11.7bn in a rising week. Supersedes COB 10 Dec, resolving last run's data gap. Caution: other circulating 'Goldman prime brokerage net leverage' figures this period (71.4% as of 3 Dec, ~73.0% later in Dec) are materially different in level -- these appear to be a different sample/methodology (broader multi-strategy book vs this series' fundamental long/short sample), not a contradiction of this series specifically, but a reminder that 'Goldman prime brokerage leverage' headlines conflate multiple distinct series."
+          "note": "Unchanged this run: the COB 17 Dec figure (hedge funds the largest net buyers of US stocks in four months that week; trend-following/CTA funds remained short ~$29bn of equities with estimated capacity to buy ~$11.7bn in a rising week) was independently re-cited verbatim in articles dated 22 and 24 Dec 2026, confirming no fresher prime-brokerage snapshot has been published since COB 17 Dec -- GS's weekly note is not public and the holiday week makes an update unlikely until early January. Caution: other circulating 'Goldman prime brokerage net leverage' figures this period (71.4% as of 3 Dec, ~73.0% later in Dec, ~204.5%/45.0% global-book citations ~18 Dec) are materially different in level -- these appear to be different samples/methodologies (broader multi-strategy or global book vs this series' fundamental long/short US sample), not a contradiction of this series specifically, but a reminder that 'Goldman prime brokerage leverage' headlines conflate multiple distinct series."
         },
         {
           "investorType": "Leveraged/margin investors (FINRA NYSE margin debt)",
@@ -337,20 +372,26 @@
           "unit": "USD bn",
           "period": "September-November 2026 (published 15 Dec 2026)",
           "isProxy": true,
-          "note": "Largest two-month dollar decline in FINRA's margin-debt series since 1997. Unchanged, carried forward -- next print (December data) not due until mid-Jan 2027."
+          "note": "Largest two-month dollar decline in FINRA's margin-debt series since 1997. Unchanged, carried forward -- explicitly re-confirmed this run via a source stating December data 'has not yet been released as of today (December 24, 2026)'; next print due mid-Jan 2027."
         }
       ],
-      "trend": "The week-ended-16-Dec Lipper/EPFR releases and FINRA margin debt are unchanged this run (next prints not due yet). The one genuine refresh is the Goldman Prime Brokerage proxy: a COB 17 Dec snapshot shows hedge funds as the largest net buyers of US stocks in four months, with both net and gross leverage ticking up slightly from the COB 10 Dec 1-year-low reading -- consistent with the broader risk-on tape (VIX falling, tech funds flipping to inflow) already captured in the Lipper/EPFR data.",
-      "interpretation": "No direct book exposure to US equities, but this remains the dominant global risk-appetite backdrop. Easing fund-flow outflows, a rotation back into tech and out of cash, and now hedge funds actively re-leveraging into the rally all corroborate the same fear-unwind signal from multiple independent angles rather than contradicting each other.",
+      "trend": "The week-ended-16-Dec Lipper/EPFR/ICI releases, Goldman Prime Brokerage (COB 17 Dec), and FINRA margin debt (Sep-Nov 2026) are all unchanged this run -- each was explicitly re-confirmed as still the latest available print rather than silently reused, with sources for the Goldman and FINRA figures dated as recently as 24 Dec corroborating no newer data exists. The two genuine refreshes this run are the new ICI weekly release (23 Dec, same week-ended-16-Dec window, showing a third and more negative fund-flow read than EPFR or Lipper) and Vanda Research's new full-year/Q4 retail order-flow synthesis (published 22 Dec), which shows record retail trading activity increasingly concentrated in a handful of AI-linked mega-caps (Nvidia alone 36% of Q4 net retail buying) even as Vanda's own 'Retail Darlings Index' underperforms the S&P by ~18 points YTD.",
+      "interpretation": "No direct book exposure to US equities, but this remains the dominant global risk-appetite backdrop. Easing fund-flow outflows (EPFR), a rotation back into tech and out of cash, and hedge funds actively re-leveraging into the rally (Goldman) corroborate the same fear-unwind signal from multiple independent angles; the new Vanda retail data adds a cautionary note underneath that risk-on surface -- record retail participation is increasingly a narrow, momentum-chasing bet on a few AI names rather than broad-based buying, a concentration risk worth flagging given the book's own AI/tech-adjacent exposure.",
       "sources": [
         "https://www.investing.com/news/stock-market-news/bargain-hunting-in-beaten-down-technology-funds-eases-us-equity-fund-outflows-in-week-to-december-16",
         "https://thoughtsfortheday.substack.com/p/thoughts-for-the-day-news-d13",
-        "https://www.ici.org/research/stats/flows"
+        "https://www.ici.org/research/stats/flows",
+        "https://www.ici.org/research/stats/combined_flows",
+        "https://cardanocapital.substack.com/p/retail-investors-are-trading-more",
+        "https://hedgeco.net/news/12/2026/hedge-funds-cut-gross-leverage-to-a-one-year-low-and-sell-tech-in-every-region-goldman-prime-data-shows.html",
+        "https://www.advisorperspectives.com/dshort/updates/2026/12/17/margin-debt-finra-november-2026"
       ],
       "dataGaps": [
-        "FINRA margin debt is monthly with a ~2-week lag; will not reflect December's price action until mid-Jan 2027.",
+        "FINRA margin debt is monthly with a ~2-week lag; will not reflect December's price action until mid-Jan 2027 -- explicitly confirmed still unreleased as of 24 Dec.",
         "The COB 17 Dec Goldman Prime Brokerage figure is sourced from a secondary newsletter relay of GS's (client-only) prime brokerage note, not a primary document -- treat as directionally reliable but not an exact GS-published figure.",
-        "Multiple distinct 'Goldman prime brokerage net leverage' series are circulating in the market this month at very different levels (47.6% vs 71.4%/73.0%) -- almost certainly different samples/methodologies; this file consistently tracks the fundamental long/short sample series (47.x%/19x-200x% gross) for continuity with prior runs."
+        "Multiple distinct 'Goldman prime brokerage net leverage' series are circulating in the market this month at very different levels (47.6% vs 71.4%/73.0%/45-ish global-book) -- almost certainly different samples/methodologies; this file consistently tracks the fundamental long/short US sample series (47.x%/19x-200x% gross) for continuity with prior runs.",
+        "No BofA/EPFR or Lipper weekly cut newer than week-ended-16-Dec exists; BofA's ~18-20 Dec 'Quiz Show' note was a year-end retrospective, not a new weekly release -- next cuts expected early Jan 2027.",
+        "Vanda Research's 22 Dec synthesis is the newest data found for that proxy; no daily/weekly reading dated after 22 Dec was located."
       ]
     }
   ]
