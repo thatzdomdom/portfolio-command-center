@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:02:51.686Z",
+ "generatedAt": "2026-12-25T23:02:31.957Z",
  "policyVersion": "2026-10-02",
  "meta": {
   "evaluated": [
@@ -8006,6 +8006,24 @@
   ]
  },
  "alerts": [
+  {
+   "at": "2026-12-25T23:02:31.954Z",
+   "id": "hk:1810:CS20261224E00033",
+   "date": "2026-12-24",
+   "severity": "Log",
+   "family": "insider",
+   "ticker": "1810",
+   "issuer": "Xiaomi Corporation - W",
+   "tags": [
+    "in-book",
+    "HKEX",
+    "substantial-shareholder"
+   ],
+   "headline": "1810.HK · BlackRock, Inc. (substantial shareholder) · NOT A TRADE · HKEX code 1313",
+   "detail": "2,346,000 sh · no price on the notice · now holds 1,071,570,190 sh (5.03% of that share class, L) · dealt 21 Dec, filed 24 Dec (3d) · HKEX's own wording: “you have lent the shares under a securities borrowing and lending agreement” — a code that is neither a purchase nor a sale, so no trade is claimed",
+   "url": "https://di.hkex.com.hk/di/NSForm2.aspx?fn=CS20261224E00033&sa2=an&sid=208656&sd=12%2f12%2f2026&ed=25%2f12%2f2026&cid=0&sa1=cl&scsd=12%2f12%2f2026&sced=25%2f12%2f2026&sc=1810&src=MAIN&lang=EN&",
+   "clearsWhen": "read"
+  },
   {
    "at": "2026-12-24T23:02:51.684Z",
    "id": "hk:1810:CS20261223E00148",
@@ -34307,6 +34325,54 @@
    "clearsWhen": "read"
   },
   {
+   "at": "2026-12-25T23:02:31.956Z",
+   "id": "risk:thesis:0700.HK:40",
+   "date": "2026-11-12",
+   "severity": "Notable",
+   "family": "risk",
+   "ticker": "0700",
+   "issuer": "Tencent Holdings",
+   "reason": "thesis",
+   "scope": null,
+   "band": 40,
+   "bandWas": 25,
+   "navBp": 67.88,
+   "tags": [
+    "in-book",
+    "risk",
+    "thesis",
+    "band-40"
+   ],
+   "headline": "0700 · -41.14% below its 2-year peak · band 40% · 67.88bp of NAV",
+   "detail": "drawdown.json's own sentence, quoted: “0700 closed -41.14% below its 2-year peak (677.5 on 2025-10-06), crossing the 40% band. It is 67.88bp of NAV. The ask is a written reason for still holding it — regime.notRules records that selling into a drawdown tested harmful in this book, so this is not a request to trim.” · peak on 2025-10-06 · 67.88bp of NAV · materiality gate: policy.drawdown.thesis.minNavBp is 25bp, and a fall on a position smaller than that is not a risk fact however deep it is · band 25% → 40% — it WORSENED, which is the only thing that emits a row · the ask is a NOTE reply naming the reason this is still held — it is NOT a request to trim, and trimming on drawdown tested harmful in this book · COMPLETED BAR ONLY — close 2026-11-12; a session still trading has no close and no opinion here · first seen 2026-11-13 · policy.drawdown.purpose, quoted: “INFORMATION, NEVER DE-GROSSING. regime.notRules records two things this book tested and rejected: P&L-triggered de-grossing (return/drawdown 0.67 vs 0.80) and a volatility ceiling. Selling into a drawdown is the one response the owner's own backtest measured as destructive, so no row produced from this block may ask for a position to be cut because it fell, and nothing here sizes or caps by volatility.”",
+   "url": null,
+   "clearsWhen": "you reply NOTE with the reason this is still held"
+  },
+  {
+   "at": "2026-12-25T23:02:31.956Z",
+   "id": "risk:thesis:SILJ:40",
+   "date": "2026-11-12",
+   "severity": "Notable",
+   "family": "risk",
+   "ticker": "SILJ",
+   "issuer": "ETFMG Jr Silver Miners",
+   "reason": "thesis",
+   "scope": null,
+   "band": 40,
+   "bandWas": 25,
+   "navBp": 70.56,
+   "tags": [
+    "in-book",
+    "risk",
+    "thesis",
+    "band-40"
+   ],
+   "headline": "SILJ · -42.31% below its 2-year peak · band 40% · 70.56bp of NAV",
+   "detail": "drawdown.json's own sentence, quoted: “SILJ closed -42.31% below its 2-year peak (40.3 on 2026-02-27), crossing the 40% band. It is 70.56bp of NAV. The ask is a written reason for still holding it — regime.notRules records that selling into a drawdown tested harmful in this book, so this is not a request to trim.” · peak on 2026-02-27 · 70.56bp of NAV · materiality gate: policy.drawdown.thesis.minNavBp is 25bp, and a fall on a position smaller than that is not a risk fact however deep it is · band 25% → 40% — it WORSENED, which is the only thing that emits a row · the ask is a NOTE reply naming the reason this is still held — it is NOT a request to trim, and trimming on drawdown tested harmful in this book · COMPLETED BAR ONLY — close 2026-11-12; a session still trading has no close and no opinion here · first seen 2026-11-13 · policy.drawdown.purpose, quoted: “INFORMATION, NEVER DE-GROSSING. regime.notRules records two things this book tested and rejected: P&L-triggered de-grossing (return/drawdown 0.67 vs 0.80) and a volatility ceiling. Selling into a drawdown is the one response the owner's own backtest measured as destructive, so no row produced from this block may ask for a position to be cut because it fell, and nothing here sizes or caps by volatility.”",
+   "url": null,
+   "clearsWhen": "you reply NOTE with the reason this is still held"
+  },
+  {
    "at": "2026-12-23T23:02:44.719Z",
    "id": "risk:thesis:H13.SI:25",
    "date": "2026-11-12",
@@ -45777,67 +45843,6 @@
    "headline": "RAPP · Young Wendy B. (Director) bought $99,992",
    "detail": "3,789 sh at ~$26.39 · now holds 13,289 · raises own stake 40%",
    "url": "https://www.sec.gov/Archives/edgar/data/2012593/0001193125-26-429074.txt",
-   "clearsWhen": "read"
-  },
-  {
-   "at": "2026-10-23T16:18:43.201Z",
-   "id": "f4:0001193125-26-429152:P",
-   "event": "NONE|MSD CAPITAL, L.P.|2026-09-17|390857",
-   "usd": 9568179,
-   "date": "2026-10-22",
-   "severity": "Notable",
-   "family": "insider",
-   "ticker": "NONE",
-   "issuer": "5C Lending Partners Corp.",
-   "tags": [
-    "market-wide",
-    "open-market"
-   ],
-   "headline": "NONE · MSD CAPITAL, L.P. (10% owner) bought $9,568,179",
-   "detail": "390,857 sh at ~$24.48 · now holds 4,249,305 · 10% owner buy ≥ $1,000,000",
-   "url": "https://www.sec.gov/Archives/edgar/data/1998387/0001193125-26-429152.txt",
-   "clearsWhen": "read"
-  },
-  {
-   "at": "2026-10-23T16:18:43.201Z",
-   "id": "f4:0001445826-26-000015:P",
-   "event": "AGMB|Epstein David R|2026-10-21|10000",
-   "usd": 88800,
-   "date": "2026-10-22",
-   "severity": "Notable",
-   "family": "insider",
-   "ticker": "AGMB",
-   "issuer": "AgomAb Therapeutics NV",
-   "tags": [
-    "market-wide",
-    "open-market"
-   ],
-   "headline": "AGMB · Epstein David R (Director) bought $88,800",
-   "detail": "10,000 sh at ~$8.86 · now holds 25,000 · raises own stake 67%",
-   "url": "https://www.sec.gov/Archives/edgar/data/2020932/0001445826-26-000015.txt",
-   "clearsWhen": "read"
-  },
-  {
-   "at": "2026-10-22T23:02:25.733Z",
-   "id": "risk:anomaly:0981.HK:2026-10-22",
-   "date": "2026-10-22",
-   "severity": "Log",
-   "family": "risk",
-   "ticker": "0981",
-   "issuer": "SMIC",
-   "reason": "anomaly",
-   "scope": null,
-   "band": null,
-   "bandWas": null,
-   "navBp": -4.96,
-   "tags": [
-    "in-book",
-    "risk",
-    "anomaly"
-   ],
-   "headline": "0981 · -6.24% on 2026-10-22 · -2.07 sigma · -4.96bp of NAV",
-   "detail": "drawdown.json's own sentence, quoted: “0981 fell 6.24% on its 2026-10-22 close — 2.07 sigma against its own vol60 of 48% (1 sigma = 3.02%/day) and 4.96bp of NAV (S$5,243). Both gates bind: a move this far outside the series' own distribution usually means news exists, so the line is here to ask whether news.json carried it.” · vol60 48% annualised, so one session is 3.02% · -4.96bp of NAV (S$5,243) · tier log — sigma AND materiality both had to bind (policy.drawdown.anomaly.bothMustBind) · the purpose of this line, quoted: “to ask whether news.json carried the story, never to trade the move” — it is not a reason to trade the move · COMPLETED BAR ONLY — close 2026-10-22; a session still trading has no close and no opinion here · first seen 2026-10-23 · policy.drawdown.purpose, quoted: “INFORMATION, NEVER DE-GROSSING. regime.notRules records two things this book tested and rejected: P&L-triggered de-grossing (return/drawdown 0.67 vs 0.80) and a volatility ceiling. Selling into a drawdown is the one response the owner's own backtest measured as destructive, so no row produced from this block may ask for a position to be cut because it fell, and nothing here sizes or caps by volatility.”",
-   "url": null,
    "clearsWhen": "read"
   }
  ]
