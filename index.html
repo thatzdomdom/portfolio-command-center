@@ -636,13 +636,16 @@ async function yfFetch(u){
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 
 async function loadAll(){
-  setStatus('amber','Loading…');el('last-updated').textContent='Loading…';
+  const closeOf=pricesAsOf?'Closing prices of '+PCC.dateShort(pricesAsOf):null;
+  setStatus('amber',closeOf?closeOf+' · checking for live quotes…':'Loading…');el('last-updated').textContent=closeOf||'Loading…';
   const priced=H.filter(h=>h.yf);
   try{
     // FX first (chart endpoint — quote endpoint is rate-limited/needs crumb)
-    setStatus('amber','Fetching FX rates…');
-    await Promise.allSettled([['USD','USDSGD=X'],['HKD','HKDSGD=X'],['CNY','CNYSGD=X'],['MYR','MYRSGD=X']].map(([k,s])=>fetchFx(k,s)));
+    if(!closeOf) setStatus('amber','Fetching FX rates…');
+    const fxOk=await Promise.all([['USD','USDSGD=X'],['HKD','HKDSGD=X'],['CNY','CNYSGD=X'],['MYR','MYRSGD=X']].map(([k,s])=>fetchFx(k,s)));
     renderAll();
+    // No rate came through: the relays are down, so asking them for 39 prices would only take minutes to fail.
+    if(!fxOk.some(Boolean)&&closeOf){ setStatus('amber',closeOf+' (no live quotes)'); return; }
     // Prices + history in one call each.
     // Fetch foreign (US/HK) tickers FIRST — they're most prone to proxy rate-limiting if left for last.
     setStatus('amber','Fetching prices & charts…');
@@ -662,12 +665,30 @@ async function loadAll(){
       setStatus('amber',`Retrying ${missed.length} slow ticker(s) — round ${round+1}…`);
       for(let i=0;i<missed.length;i+=2){await Promise.allSettled(missed.slice(i,i+2).map(h=>fetchOne(h)));renderAll();await sleep(550);}
     }
-    const still=priced.filter(h=>pd[h.t]?.price==null).length;
+    const still=priced.filter(h=>!pd[h.t]?.live).length;
     const now=new Date();el('last-updated').textContent='Updated '+now.toLocaleTimeString('en-SG');
-    setStatus(still?'amber':'green',still?`Live — ${still} ticker(s) using last-known value`:'Live — '+now.toLocaleString('en-SG'));
+    setStatus(still?'amber':'green',still?`Live — ${still} ticker(s) at the last close`:'Live — '+now.toLocaleString('en-SG'));
   }catch(e){setStatus('red','Error: '+e.message);renderAll();}
 }
 
+// Start from the closes and exchange rates this site publishes every morning. Live quotes come through free
+// relay sites that can stop working (all of them had by 26 Dec 2026), and without this the page then shows the
+// prices and the 1.34 dollar typed into it months ago: S$320k too much.
+let pricesAsOf=null;
+async function primeFromSite(){
+  const get=async f=>{const r=await fetch('data/'+f+'?t='+Date.now(),{signal:AbortSignal.timeout(8000)});if(!r.ok)throw new Error(f);return r.json();};
+  const [fx,cl]=await Promise.allSettled([get('fx.json'),get('closes.json')]);
+  if(fx.status==='fulfilled') Object.entries(fx.value.rates||{}).forEach(([k,v])=>{if(k in FX&&v>0)FX[k]=v;});
+  if(cl.status!=='fulfilled') return;
+  H.filter(h=>h.yf).forEach(h=>{
+    const hist=PCC.closesFor(cl.value,h.yf).filter(b=>b.c>0).map(b=>({time:b.d,open:b.c,high:b.c,low:b.c,close:b.c,volume:0}));
+    if(!hist.length) return;
+    const last=hist[hist.length-1], yr=hist.slice(-252).map(b=>b.close);
+    const rec=pd[h.t]={...pd[h.t],price:last.close,currency:h.cur,name:h.n,asOf:last.time,high52:Math.max(...yr),low52:Math.min(...yr)};
+    applyHistory(rec,hist);
+    if(!pricesAsOf||last.time<pricesAsOf) pricesAsOf=last.time;
+  });
+}
 async function fetchFx(key,sym){
   try{
     const data=await yfFetch(`https://query1.finance.yahoo.com/v8/finance/chart/${sym}?interval=1d&range=5d`);
@@ -676,7 +697,8 @@ async function fetchFx(key,sym){
     const closes=(res?.indicators?.quote?.[0]?.close||[]).filter(x=>x!=null);
     if(closes.length>=2) FXPREV[key]=closes[closes.length-2];
     else if(m&&m.chartPreviousClose) FXPREV[key]=m.chartPreviousClose;
-  }catch(_){}
+    return !!(m&&m.regularMarketPrice);
+  }catch(_){return false;}
 }
 // daily move of the DISPLAYED rate (USD shown SGD/USD; others foreign-per-SGD) → green ▲ / red ▼
 function fxArrow(key){
@@ -715,21 +737,25 @@ async function fetchOne(h){
     if(ts&&q0?.close){
       const hist=[];
       for(let i=0;i<ts.length;i++){if(q0.close[i]==null)continue;hist.push({time:new Date(ts[i]*1000).toISOString().slice(0,10),open:q0.open?.[i]??q0.close[i],high:q0.high?.[i]??q0.close[i],low:q0.low?.[i]??q0.close[i],close:q0.close[i],volume:q0.volume?.[i]??0});}
-      rec.history=hist;
       const n=hist.length;
       // If the live quote price is missing, fall back to the last traded (most recent close)
-      if(!(rec.price>0) && n>0){ rec.price=hist[n-1].close; rec.priceStale=true; rec.asOf=hist[n-1].time; }
+      if(!(m.regularMarketPrice>0) && n>0){ rec.price=hist[n-1].close; rec.priceStale=true; rec.asOf=hist[n-1].time; }
       else { rec.priceStale=false; }
-      if(n>=2){
-        const cur=rec.price??hist[n-1].close;
-        const pct=i=>i>=0&&i<n?(cur/hist[i].close)-1:null;
-        rec.r1d=pct(n-2); // daily change from last two daily closes (meta.chartPreviousClose spans the whole range, so don't use it)
-        rec.prevClose=hist[n-2]?.close;
-        rec.r1w=pct(Math.max(0,n-6));rec.r1m=pct(Math.max(0,n-23));rec.r3m=pct(Math.max(0,n-67));rec.r1y=pct(Math.max(0,n-253));
-        const yr=new Date().getFullYear();const yb=hist.find(x=>x.time.startsWith(yr+'-'));rec.rYTD=yb?(cur/yb.close)-1:null;
-      }
+      applyHistory(rec,hist);
     }
+    rec.live=m.regularMarketPrice>0;
   }catch(_){}
+}
+
+function applyHistory(rec,hist){
+  rec.history=hist;
+  const n=hist.length; if(n<2) return;
+  const cur=rec.price??hist[n-1].close;
+  const pct=i=>i>=0&&i<n?(cur/hist[i].close)-1:null;
+  rec.r1d=pct(n-2); // daily change from last two daily closes (meta.chartPreviousClose spans the whole range, so don't use it)
+  rec.prevClose=hist[n-2]?.close;
+  rec.r1w=pct(Math.max(0,n-6));rec.r1m=pct(Math.max(0,n-23));rec.r3m=pct(Math.max(0,n-67));rec.r1y=pct(Math.max(0,n-253));
+  const yr=new Date().getFullYear();const yb=hist.find(x=>x.time.startsWith(yr+'-'));rec.rYTD=yb?(cur/yb.close)-1:null;
 }
 
 function chunk(a,n){const o=[];for(let i=0;i<a.length;i+=n)o.push(a.slice(i,i+n));return o;}
@@ -2569,7 +2595,7 @@ async function loadPrivateMarks(){
 }
 function setStatus(c,m){el('status-text').innerHTML=`<span class="dot ${c}"></span>${m}`;}
 let _rzT; window.addEventListener('resize',()=>{clearTimeout(_rzT);_rzT=setTimeout(renderAll,200);});
-if(!GATE_ON||sessionStorage.getItem(SESSION_KEY)==='1'){renderAll();loadPrivateMarks();setTimeout(loadAll,300);setTimeout(loadMarket,500);setTimeout(loadIntel,600);setTimeout(loadNews,700);setTimeout(loadInvestors,900);}
+if(!GATE_ON||sessionStorage.getItem(SESSION_KEY)==='1'){primeFromSite().catch(()=>{}).then(()=>{renderAll();loadPrivateMarks();loadAll();});setTimeout(loadMarket,500);setTimeout(loadIntel,600);setTimeout(loadNews,700);setTimeout(loadInvestors,900);}
 </script>
 </body>
 </html>
