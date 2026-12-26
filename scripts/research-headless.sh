@@ -29,6 +29,11 @@ git pull --rebase --autostash -q origin main 2>/dev/null || echo "$(date '+%F %T
 # Non-fatal: journal.js alarms itself (ntfy, once per day) and exits 2 when Mail is unreadable.
 /opt/homebrew/bin/node scripts/journal.js || echo "$(date '+%F %T') journal: failed — replies not read this run (see journal.js log line above)"
 
+# The broker and fund statements arrive by email once a month (26 Dec 2026). Read them before anything
+# below values the book. Nothing is looked for until a month has ended since the mark, so most days this
+# returns at once. Non-fatal: a statement that does not reconcile changes nothing and says why.
+/opt/homebrew/bin/node scripts/statements.js || echo "$(date '+%F %T') statements: one could not be read — its mark keeps its old date (see the line above)"
+
 # ── DETERMINISTIC DATA LAYERS — run BEFORE any agent work ─────────────────
 # Added 18 Aug 2026 after a daily run cost ~2.4M tokens, most of it spent on
 # verification agents re-opening quote pages to check arithmetic. Prices and
@@ -128,6 +133,8 @@ fi
 # probabilities, stale stamps served as current, and — critically — any rewrite
 # of past track.json snapshots, which would silently flatter the model's own
 # hit rate. Report lands in data/.validation.json for the brief and dashboard.
+# brief.json is public: take out any figure that would give the loan away, before the checks judge it.
+/opt/homebrew/bin/node scripts/private-figures.js --fix
 /opt/homebrew/bin/node scripts/validate-all.js
 VC=$?
 if [ "$VC" = "1" ]; then

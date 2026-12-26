@@ -269,7 +269,7 @@ function main() {
       callPriceUSD: S.callPriceUSD, callPriceUSDStressed: S.callPriceUSDStressed,
       distanceToCallPct: S.distanceToCallPct, distanceToCallPctStressed: S.distanceToCallPctStressed,
       survivability: S.survivability || null, maintenanceRateSource: S.maintenanceRateSource || null,
-      note: loanPaused ? 'measured at working-assumption rates' : 'the ONLY scope where a price fall forces a response, and the response is REPAY (Rule 1), never sell. Both rates are working assumptions, so every figure here inherits that.' };
+      note: loanPaused ? 'figures only' : 'the ONLY scope where a price fall forces a response, and the response is REPAY (Rule 1), never sell. Both rates are working assumptions, so every figure here inherits that.' };
     const M = P.margin || { stressedDistanceNotablePct: 30, stressedDistanceLogPct: 40 };
     const d = S.distanceToCallPctStressed;
     const mb = (d != null && d <= M.stressedDistanceNotablePct) ? M.stressedDistanceNotablePct

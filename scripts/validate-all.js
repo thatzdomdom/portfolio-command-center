@@ -364,6 +364,7 @@ else {
         const x = fromHtml[h.id];
         if (!x) { diffs.push(`id ${h.id} (${h.t}) in book.json but not in index.html`); continue; }
         for (const k of ['t', 'yf', 'qty', 'book', 'manualNative']) {
+          if (k === 'manualNative' && h.mark && h.mark.private) continue;   // newer than the page on purpose; checked below
           const a = h[k] ?? null, b = x[k] ?? null;
           if (JSON.stringify(a) !== JSON.stringify(b)) diffs.push(`id ${h.id} ${h.t}: ${k} book.json=${a} html=${b}`);
         }
@@ -371,7 +372,11 @@ else {
       const htmlIds = Object.keys(fromHtml).map(Number), bookIds = new Set(book.holdings.map(h => h.id));
       htmlIds.filter(i => !bookIds.has(i)).forEach(i => diffs.push(`id ${i} (${fromHtml[i].t}) in index.html but not in book.json`));
       if (diffs.length) { diffs.slice(0, 6).forEach(d => fail('book.json', `DRIFT vs index.html — ${d}`)); if (diffs.length > 6) fail('book.json', `…and ${diffs.length - 6} more`); }
-      else ok(`book: ${book.holdings.length} holdings match index.html exactly`);
+      else ok(`book: ${book.holdings.length} holdings match index.html exactly${book.holdings.some(h => h.mark && h.mark.private) ? ', apart from the marks kept private' : ''}`);
+      // A figure read from his mail may be in the encrypted files only (private-figures.js says why and how).
+      const priv = require('./private-figures.js').leaks(book, require('./publish.js').ALLOW.filter(f => !/\.enc$/.test(f)), f => { try { return fs.readFileSync(path.join(__dirname, '..', f), 'utf8'); } catch (_) { return ''; } });
+      if (priv.hits.length) fail('private marks', priv.hits.slice(0, 4).join('; '));
+      else if (priv.count) ok(`private: ${priv.count} statement figure(s) are in no public file`);
     } catch (e) { warn('book.json', `parity check could not run: ${e.message}`); }
   }
   const { spawnSync } = require('child_process');
@@ -380,7 +385,7 @@ else {
     'data/journal.json', 'data/journal.ndjson', 'data/oneaction.json', 'data/drawdown.json', 'data/.oneaction-history.ndjson',
     'data/.state-history.ndjson', 'data/.publish-history.ndjson', 'data/.tickers.json', 'data/.cutover.json',
     'data/.last-brief-at', 'data/.last-brief-date',
-  'data/.audit.json', 'data/.audit-history.ndjson', 'data/.audit-proposals.ndjson', 'data/.audit-prices.json', 'data/.audit-lastrun.json'];
+  'data/.audit.json', 'data/.audit-history.ndjson', 'data/.audit-proposals.ndjson', 'data/.audit-prices.json', 'data/.audit-lastrun.json', 'data/.statements.json'];
   let tracked = null;
   try {
     const g = spawnSync('git', ['ls-files', '--', ...PLAINTEXT], { cwd: path.join(__dirname, '..'), encoding: 'utf8' });
@@ -744,7 +749,7 @@ else {
       if (!under.length && !noSigma.length && !unstamped.length && age != null && age <= 3) {
         ok(`drawdown: checked ${when} (${age === 0 ? 'today' : age + 'd ago'}) · net worth ${n2(NW && NW.drawdownPct)}% off peak (${n2(NW && NW.usedOfTolerancePct)}% of ${n2(NW && NW.tolerancePct)}% tolerance, ${NW ? NW.historySessions : '?'} session(s) only)`
           + ` · risk sleeve ${n2(RS && RS.drawdownPct)}% off peak (${n2(RS && RS.usedOfTolerancePct)}% of ${n2(RS && RS.tolerancePct)}%)`
-          + ` · levered silver ${n2(LV && LV.fromPeakPct)}% off peak, leverage ${LV ? LV.leverage : '?'}x vs ${LV ? LV.ceiling : '?'}x, stressed call ${n2(LV && LV.distanceToCallPctStressed)}% away, survivability ${LV && LV.survivability && LV.survivability.pass === false ? 'FAIL' : 'pass'}`
+          + ` · levered silver ${n2(LV && LV.fromPeakPct)}% off peak, borrowing ${LV && LV.overCeilingBy > 0 ? 'above' : 'within'} its ${LV ? LV.ceiling : '?'}x ceiling, survivability ${LV && LV.survivability && LV.survivability.pass === false ? 'FAIL' : 'pass'}`
           + ` · ${(DD.positions || []).length} position(s), ${evs.length} retained state(s), all ${GATE}bp-gated and bar-stamped`);
       }
     }

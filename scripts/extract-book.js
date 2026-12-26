@@ -60,6 +60,8 @@ const holdings = rows.map(({ obj: h, line }) => {
   const base = { id: h.id, n: h.n, t: h.t, yf: h.yf ?? null, ac: h.ac, region: h.region, cur: h.cur };
   if (h.yf) return { ...base, qty: h.qty, book: h.book ?? null, valued: 'live' };
   const pm = prevMark(h.id);
+  // A private mark was never written to index.html, so the older literal there must not overwrite it.
+  if (pm && pm.private) return { ...base, manualNative: pm.value, valued: 'manual', mark: { ...pm } };
   if (pm && pm.value === h.manualNative && /^(edit-book|email reply)/.test(String(pm.source || ''))) {
     return { ...base, manualNative: h.manualNative, valued: 'manual', mark: { value: pm.value, asOf: pm.asOf, source: pm.source } };
   }

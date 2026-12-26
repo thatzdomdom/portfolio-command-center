@@ -17,7 +17,7 @@
 const fs = require('fs'), path = require('path'), os = require('os'), { spawn, spawnSync } = require('child_process');
 const ROOT = path.join(__dirname, '..'), PROPS = path.join(ROOT, 'data', '.audit-proposals.ndjson');
 const MAX_FILES = 6, MAX_LINES = 250;
-const PROTECTED = /^scripts\/(self-audit|publish|encrypt-publish|credentials|edit-book|extract-book|journal|send-smtp)[\w-]*\.js$/;
+const PROTECTED = /^scripts\/(self-audit|publish|encrypt-publish|credentials|edit-book|extract-book|journal|send-smtp|statements)[\w-]*\.js$/;
 const ALLOWED = [/^scripts\/[\w-]+\.js$/, /^scripts\/lib\/[\w-]+\.js$/, /^fixtures\/\d\d-[\w-]+\.js$/, /^fixtures\/README\.md$/, /^(today|book|inbox)\.html$/, /^(common|funds)\.js$/, /^pcc\.css$/];
 const DANGER = [[/child_process|execSync|spawnSync|\beval\(|new Function\(/, 'runs a shell or evaluates code'], [/process\.env/, 'reads an environment variable'],
   [/https?:\/\/(?!efts\.sec\.gov|www\.sec\.gov|di\.hkex\.com\.hk|query1\.finance\.yahoo\.com)[a-z0-9]/i, 'adds a web address'], [/gh[opsu]_[A-Za-z0-9]{20}|sk-ant-|BEGIN [A-Z ]*PRIVATE KEY/, 'contains something shaped like a secret']];

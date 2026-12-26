@@ -512,7 +512,9 @@ const out = []; const push = a => { if (existing.has(a.id)) return; if (a.event 
     // The two portfolio-level sentences every risk row is read against. Both carry their own
     // as-of, and the net-worth one carries its window: 21 sessions is not a max drawdown.
     const sleeveLine = RS ? `risk sleeve ${r2(RS.drawdownPct)}% below its peak (${RS.peak && RS.peak.on}) — ${r2(RS.usedOfTolerancePct)}% of the ${r2(RS.tolerancePct)}% tolerance, on ${RS.historySessions} session(s) from ${RS.historyFrom}` : null;
-    const marginLine = LV ? `levered silver ${r2(LV.fromPeakPct)}% below its peak (${LV.peakOn}), leverage ${LV.leverage}x against a signed ceiling of ${LV.ceiling}x, stressed call ${r2(LV.distanceToCallPctStressed)}% away, survivability ${LV.survivability && LV.survivability.pass === false ? 'FAIL' : 'pass'} · price ${LV.priceAsOf}${LV.priceTrust === 'low' ? ' (low-trust)' : ''}` : null;
+    // alerts.json is PUBLIC and so is the ounce count, so leverage or a call distance here would give the loan
+    // away to within a few dollars (26 Dec 2026). The figures are in the email and behind the passphrase.
+    const marginLine = LV ? `levered silver ${r2(LV.fromPeakPct)}% below its peak (${LV.peakOn}), borrowing ${LV.overCeilingBy > 0 ? 'above' : 'within'} the signed ${LV.ceiling}x ceiling, survivability ${LV.survivability && LV.survivability.pass === false ? 'FAIL' : 'pass'} · price ${LV.priceAsOf}${LV.priceTrust === 'low' ? ' (low-trust)' : ''}` : null;
     const nwLine = NW ? `net worth ${r2(NW.drawdownPct)}% below its peak (${NW.peak && NW.peak.on}) — ${r2(NW.usedOfTolerancePct)}% of the ${r2(NW.tolerancePct)}% tolerance, over ${NW.historySessions} session(s) from ${NW.historyFrom}, which is NOT a 1-year or max drawdown` : null;
     const events = (DD.events || []).filter(e => e && e.id && e.reason);
     const boot = events.filter(e => e.bootstrap === true);
@@ -585,7 +587,7 @@ const out = []; const push = a => { if (existing.has(a.id)) return; if (a.event 
         numbers = [sleeveLine, nwLine].filter(Boolean);
         ask = `this tests the ASSUMPTION the regime block states, not the holdings in it — calibration, the same logic as regime.killSwitch. Nothing here asks for a trade`;
       } else if (e.reason === 'margin') {
-        headline = `silver · leverage ${e.leverage}x vs a ${e.ceiling}x signed ceiling · stressed call ${r2(e.distanceToCallPctStressed)}% away · survivability ${e.survivabilityPass === false ? 'FAIL' : 'pass'}`;
+        headline = `silver · borrowing ${e.leverage > e.ceiling ? 'above' : 'within'} the signed ${e.ceiling}x ceiling · survivability ${e.survivabilityPass === false ? 'FAIL' : 'pass'}`;
         numbers = [marginLine, LV && LV.maintenanceRateSource ? `maintenance rate: ${LV.maintenanceRateSource}` : null].filter(Boolean);
         ask = `the response under the signed Rule 1 is REPAY, never sell, and one-action.js — not this row — sizes it. Reply DONE or DEFER there`;
       } else {
@@ -600,7 +602,7 @@ const out = []; const push = a => { if (existing.has(a.id)) return; if (a.event 
         tags: [tag, 'risk', e.reason, ...(band == null ? [] : ['band-' + band])],
         headline,
         detail: [
-          e.why ? `drawdown.json's own sentence, quoted: “${e.why}”` : null,
+          e.why && e.reason !== 'margin' ? `drawdown.json's own sentence, quoted: “${e.why}”` : null,
           ...numbers, bandMove, ask,
           `COMPLETED BAR ONLY — ${stamp}; a session still trading has no close and no opinion here · first seen ${e.firstSeen || asOf}`,
           PURPOSE,

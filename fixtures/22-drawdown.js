@@ -219,7 +219,11 @@ module.exports = {
     ctx.check('BOOTSTRAP: the one row names the counts, both headline scopes and the as-of, and SAYS these are first readings rather than today’s moves',
       /first reading/i.test(A1.rows[0].headline) && /FIRST READINGS OF STATES THAT ALREADY EXISTED/.test(A1.rows[0].detail)
       && /1 thesis, 1 regime, 1 margin/.test(A1.rows[0].detail) && /risk sleeve -18\.18%/.test(A1.rows[0].detail)
-      && /leverage 1\.676x/.test(A1.rows[0].detail) && A1.rows[0].detail.indexOf(T) > -1,
+      && /borrowing above the signed 1\.4x ceiling/.test(A1.rows[0].detail) && A1.rows[0].detail.indexOf(T) > -1,
+      // alerts.json is public and so are the ounces: leverage or a call distance would give the loan away
+      A1.rows[0].detail.slice(0, 200));
+    ctx.check('PUBLIC FILE: no leverage figure and no distance to the margin call reaches alerts.json, from any row',
+      !/1\.676|26\.7%/.test(JSON.stringify(A1.rows)),
       A1.rows[0].detail.slice(0, 200));
     ctx.check('BOOTSTRAP: stdout says so out loud, so a reader of the 07:02 log can see the 3 were collapsed rather than lost',
       /risk: \+1 row\(s\).*3 bootstrap reading\(s\) collapsed into ONE Log summary/.test(A1.r.stdout), (A1.r.stdout.match(/ {2}risk:.*/) || [''])[0]);
@@ -247,7 +251,9 @@ module.exports = {
       && byId('risk:regime:riskSleeve:50').severity === 'Log',
       A3.rows.map(x => x.severity + ' ' + x.id).join(' | '));
     ctx.check('every row carries the numbers from its event AND an as-of, and quotes drawdown.json’s own sentence rather than composing a new one',
-      A3.rows.every(x => /drawdown\.json's own sentence, quoted/.test(x.detail))
+      // …except the margin row: this file is public, and that sentence holds the leverage (26 Dec 2026)
+      A3.rows.every(x => /drawdown\.json's own sentence, quoted/.test(x.detail) === (x.reason !== 'margin'))
+      && !/leverage \d|stressed call -?\d/.test(JSON.stringify(A3.rows.filter(x => x.reason === 'margin')))
       && /-58\.04%/.test(byId('risk:thesis:FX22BIG.SI:40').detail) && /106\.34bp/.test(byId('risk:thesis:FX22BIG.SI:40').detail)
       && byId('risk:thesis:FX22BIG.SI:40').date === T && /close /.test(byId('risk:thesis:FX22BIG.SI:40').detail),
       byId('risk:thesis:FX22BIG.SI:40').detail.slice(0, 160));

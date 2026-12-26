@@ -57,7 +57,11 @@ module.exports = {
       typeof j.action.push === 'boolean' && (j.action.kind !== 'none' || j.action.push === false),
       `kind ${j.action.kind} · push ${j.action.push}`);
     // Asserted on a silver lead this file sets up itself: on live data silver may not lead at all (asks paused).
-    { base(); silver({ pass: false, dist: 30 }); const js = act('(a) a silver lead'), w = js.action.why || [];
+    // The rates are set here too: the real ones came off a statement on 26 Dec 2026 and are no longer assumptions.
+    const rates = src => ctx.edit('book.json', b => { b.ibkr.maintenanceRate.source = b.ibkr.loanRate.source = src; });
+    { base(); silver({ pass: false, dist: 30 }); rates('STATEMENT — FIXTURE-12'); const w = act('(a) sourced rates').action.why || [];
+      ctx.check('(a) rates that came from a statement are not called assumptions', w.length > 0 && !w.some(x => /working assumption/.test(x)), w.join(' ‖ ')); ctx.resetData(); }
+    { base(); silver({ pass: false, dist: 30 }); rates('ASSUMED — FIXTURE-12'); const js = act('(a) a silver lead'), w = js.action.why || [];
       ctx.check('(a) every silver why-line names its series/as-of; assumed rates are labelled and never turned into a request', js.action.key === 'silver.rule1' && w.some(x => /\(SI=F, \d{4}-\d{2}-\d{2}(, low-trust)?\)/.test(x)) && w.some(x => /are working assumptions$/.test(x)) && !w.some(x => /confirm/i.test(x)), w.join(' ‖ '));
       ctx.resetData(); act('(a) real data again'); }
     ctx.check('(a) nav drawdown is null with the row-count note until 20 rows exist', st.navDrawdownPct === null ? /nav-history has \d+ rows \(needs 20\)/.test(st.navNote || '') : typeof st.navDrawdownPct === 'number', `${st.navDrawdownPct} · ${st.navNote}`);

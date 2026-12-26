@@ -39,7 +39,7 @@ const PRIVATE = ['data/book.json', 'data/valuation.json', 'data/drawdown.json', 
   'data/journal.json', 'data/journal.ndjson', 'data/oneaction.json', 'data/.oneaction-history.ndjson',
   'data/.state-history.ndjson', 'data/.publish-history.ndjson', 'data/.tickers.json', 'data/.cutover.json',
   'data/.last-brief-at', 'data/.last-brief-date',
-  'data/.audit.json', 'data/.audit-history.ndjson', 'data/.audit-proposals.ndjson', 'data/.audit-prices.json', 'data/.audit-lastrun.json'];
+  'data/.audit.json', 'data/.audit-history.ndjson', 'data/.audit-proposals.ndjson', 'data/.audit-prices.json', 'data/.audit-lastrun.json', 'data/.statements.json'];
 const LEAK_RE = /data\/(book|valuation|journal|oneaction)\.json$|data\/journal\.ndjson$|data\/\.(oneaction-history|state-history|publish-history)\.ndjson$|data\/\.(tickers|cutover|credentials)\.json$|data\/\.last-brief-(at|date)$|\.prices-2y/;
 
 // Files that may be committed. index.html is guarded (see indexGuard); everything else is data.

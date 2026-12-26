@@ -114,6 +114,14 @@ function valuationLines() {
   }
   const old = (v.stale || []).filter(x => x.t !== 'LOAN' && !/maintenance/i.test(String(x.t || x.id || x.why || '')));
   if (old.length) L.push(`${old.length} hand-typed figure(s) are more than 90 days old: ${[...new Set(old.map(x => x.n || x.t || x.id))].slice(0, 6).join(', ')}${old.length > 6 ? '…' : ''}`);
+  // Each outcome is said once, in the first brief after it happened.
+  const st = readJson('.statements.json');
+  if (st) for (const [k, name] of [['broker', 'Interactive Brokers'], ['fund', 'Astral']]) {
+    const x = st[k] || {}, isNew = t => !!t && t > lastBriefAt;
+    if (isNew(x.appliedAt)) L.push(`${name} figure ${x.moved === false ? 'confirmed by' : 'updated from'} your ${dmy(x.asOf)} ${x.revision ? 'corrected ' : ''}statement`);
+    if (isNew(x.noticeAt)) L.push(x.status === 'refused' ? `${name} statement was not used: ${x.why}` : x.status === 'overdue' ? `the ${name} statement for ${dmy(x.period)} has not reached your mail, so that figure keeps its older date` : null);
+  }
+  for (let i = L.length - 1; i >= 0; i--) if (L[i] == null) L.splice(i, 1);
   if (creds && creds.warnings && creds.warnings.length) creds.warnings.forEach(w => L.push('CREDENTIAL: ' + w));
   return L;
 }

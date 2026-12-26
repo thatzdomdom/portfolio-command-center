@@ -237,6 +237,7 @@ tr.grp td{background:var(--surf2);color:var(--accent);font-weight:800;font-size:
         <div id="nav-val" class="kpi-val" style="font-size:27px;">—</div>
         <div id="nav-day" style="font-size:12.5px;font-weight:700;margin-top:2px;">—</div>
         <div id="nav-split" class="small" style="color:var(--muted);margin-top:2px;">—</div>
+        <div id="priv-note" class="small" style="color:var(--muted);margin-top:2px;"></div>
       </div>
     </div>
     <div class="perf-period-grid" style="margin-top:14px;">
@@ -501,6 +502,7 @@ tr.grp td{background:var(--surf2);color:var(--accent);font-weight:800;font-size:
 </div>
 </div>
 
+<script src="common.js"></script>
 <script>
 // ═══ PASSWORD GATE (catherine11) ═══
 const PW_HASH='14ace37a8a6723e0fa54f82c20d3b1cebe0b40b4f5656cf046e00b1acfa30810';
@@ -2555,9 +2557,19 @@ function openAllocDetail(k){
 }
 function closeAlloc(e){if(e&&e.target!==el('alloc-overlay'))return;el('alloc-overlay').classList.remove('open');}
 function el(id){return document.getElementById(id);}
+// Figures read from his own statements are never written into this public file. They ship inside the
+// encrypted book.enc, and replace the older number here once this device holds the passphrase.
+async function loadPrivateMarks(){
+  const note=el('priv-note'); if(!note||!window.PCC) return;
+  if(PCC.locked()){ note.innerHTML='<a href="#" style="color:inherit">Unlock</a> for the latest loan and Astral figures';
+    note.firstChild.onclick=async e=>{e.preventDefault(); if(await PCC.unlock()) loadPrivateMarks();}; return; }
+  const b=await PCC.priv('book'); if(!b||!b.holdings){ note.textContent='Loan and Astral show older figures: the private file did not open'; return; }
+  let n=0; b.holdings.forEach(p=>{ if(!(p.mark&&p.mark.private)||typeof p.manualNative!=='number') return; const h=H.find(x=>x.id===p.id); if(h){h.manualNative=p.manualNative;n++;} });
+  note.textContent=''; if(n) renderAll();
+}
 function setStatus(c,m){el('status-text').innerHTML=`<span class="dot ${c}"></span>${m}`;}
 let _rzT; window.addEventListener('resize',()=>{clearTimeout(_rzT);_rzT=setTimeout(renderAll,200);});
-if(!GATE_ON||sessionStorage.getItem(SESSION_KEY)==='1'){renderAll();setTimeout(loadAll,300);setTimeout(loadMarket,500);setTimeout(loadIntel,600);setTimeout(loadNews,700);setTimeout(loadInvestors,900);}
+if(!GATE_ON||sessionStorage.getItem(SESSION_KEY)==='1'){renderAll();loadPrivateMarks();setTimeout(loadAll,300);setTimeout(loadMarket,500);setTimeout(loadIntel,600);setTimeout(loadNews,700);setTimeout(loadInvestors,900);}
 </script>
 </body>
 </html>
