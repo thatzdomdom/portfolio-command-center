@@ -109,10 +109,11 @@ function valuationLines() {
   const s = v.silver;
   if (s) {
     L.push(`SILVER ${s.oz} oz @ $${s.priceUSD.toFixed(2)} · equity S$${s.equitySGD.toLocaleString()} · leverage ${s.leverage}x · margin call at $${s.callPriceUSD} (${s.distanceToCallPct}% away; $${s.callPriceUSDStressed} / ${s.distanceToCallPctStressed}% away if maintenance rises to ${(s.maintenanceRateStressed * 100).toFixed(0)}%)`);
-    L.push(`Rule 1 survivability (2-day −20% and 2-week −35% at the stressed rate): ${s.survivability.pass ? 'PASS' : 'FAIL — position outside policy; reduce the loan or add collateral'} · carry: loan ${s.carry.loanRatePct}% vs silver 12m ${s.carry.silver12mPct == null ? 'n/a' : s.carry.silver12mPct + '%'} — ${s.carry.note}`);
-    if (String(s.maintenanceRateSource).startsWith('ASSUMED')) L.push(`Maintenance rate ${(s.maintenanceRate * 100).toFixed(0)}% is ASSUMED (as of ${s.maintenanceRateAsOf}) — confirm on the IBKR account page and update data/book.json`);
+    L.push(`Rule 1 survivability (2-day −20% and 2-week −35% at the stressed rate): ${s.survivability.pass ? 'PASS' : 'FAIL — outside policy'} · carry: loan ${s.carry.loanRatePct}% vs silver 12m ${s.carry.silver12mPct == null ? 'n/a' : s.carry.silver12mPct + '%'} — ${s.carry.note}`);
+    if (String(s.maintenanceRateSource).startsWith('ASSUMED')) L.push(`Maintenance rate ${(s.maintenanceRate * 100).toFixed(0)}% is a working assumption`);
   }
-  if (v.stale && v.stale.length) L.push(`${v.stale.length} stale mark(s): ${v.stale.slice(0, 5).map(x => x.t || x.id).join(', ')}${v.stale.length > 5 ? '…' : ''} — manual marks over 90 days (maintenance rate: 30) need updating in data/book.json`);
+  const old = (v.stale || []).filter(x => x.t !== 'LOAN' && !/maintenance/i.test(String(x.t || x.id || x.why || '')));
+  if (old.length) L.push(`${old.length} hand-typed figure(s) are more than 90 days old: ${[...new Set(old.map(x => x.n || x.t || x.id))].slice(0, 6).join(', ')}${old.length > 6 ? '…' : ''}`);
   if (creds && creds.warnings && creds.warnings.length) creds.warnings.forEach(w => L.push('CREDENTIAL: ' + w));
   return L;
 }
@@ -126,8 +127,7 @@ function riskLines() {
   const slv = T && T.instruments && (T.instruments.SLV || T.instruments['SI=F']);
   if (slv && s) {
     const g = slv.gate.on === true ? 'ON' : slv.gate.on === false ? 'OFF' : String(slv.gate.on);
-    L.push(`silver    gate ${g} · ${slv.distPct200 >= 0 ? '+' : ''}${slv.distPct200}% vs 200d (SLV proxy) · 12-1 mom ${slv.mom12_1Pct}% · ${s.distanceToCallPct}% to margin call (${s.distanceToCallPctStressed}% at 1.5x rate) · survivability ${s.survivability.pass ? 'PASS' : 'FAIL'} · leverage ${s.leverage}x`
-      + (slv.gate.on === false && s.leverage > 1.05 ? ' — RULE 2 (unsigned): gate OFF with leverage above 1.0x → reduce the loan to 1.0x' : ''));
+    L.push(`silver    gate ${g} · ${slv.distPct200 >= 0 ? '+' : ''}${slv.distPct200}% vs 200d (SLV proxy) · 12-1 mom ${slv.mom12_1Pct}% · ${s.distanceToCallPct}% to margin call (${s.distanceToCallPctStressed}% at 1.5x rate) · survivability ${s.survivability.pass ? 'PASS' : 'FAIL'} · leverage ${s.leverage}x`);
     L.push(`carry     loan ${s.carry.loanRatePct}% vs silver 12m ${s.carry.silver12mPct == null ? 'n/a' : s.carry.silver12mPct + '%'}`);
   }
   if (TG && TG.clusters && TG.clusters[0]) { const c = TG.clusters[0]; L.push(`cluster   ${c.name} ${(c.actualRiskShare * 100).toFixed(0)}% of quoted-sleeve risk · cap 20%${c.overCapActual ? ' · OVER' : ''} · portfolio vol ${TG.portfolioVolActualPct}% (target ${TG.portfolioVolTargetPct}%) · targets in SHADOW`); }
@@ -492,11 +492,13 @@ function selfAuditLines() {
   const ready = [...latest.values()].filter(p => p.status === 'ready');
   if (ready.length) L.push(`${ready.length} tested fix${ready.length > 1 ? 'es' : ''} waiting for your OK: ${ready.map(p => p.title).join(' · ')}\n   → tell Claude "ship the audit fixes", or say which to drop`);
   else if (R) L.push(`last night: ${R.outcome}`);
-  if (A.closedToday && A.closedToday.length) L.push(`fixed since yesterday: ${A.closedToday.slice(0, 3).join(' · ')}`);
+  if (A.closedToday && A.closedToday.length) L.push(`cleared since yesterday: ${A.closedToday.slice(0, 3).join(' · ')}`);
   const mine = A.backlog.filter(b => !b.closedOn && b.owner === 'dom').sort((a, b) => b.sev - a.sev || b.ageDays - a.ageDays);
-  if (mine.length) L.push(`only you can do these (${mine.length}): ${mine.slice(0, 3).map(b => `${b.title} (${b.ageDays}d)`).join(' · ')}`);
+  // Once when it is new, then Mondays only. The same request every morning is a nag, not information.
+  const say = mine.filter(b => b.firstSeen >= A.date || new Date(todaySGT + 'T00:00:00Z').getUTCDay() === 1);
+  if (say.length) L.push(`when you have time: ${say.slice(0, 3).map(b => b.title).join(' · ')}`);
   const c = A.scorecard.accuracy.modelCalls, g = A.scorecard.accuracy.trendGate, r = A.scorecard.reliability.last14;
-  L.push(`how past suggestions scored: model calls — names it liked ${c.n ? `${c.spreadPct >= 0 ? 'beat' : 'trailed'} names it disliked by ${Math.abs(c.spreadPct)} points a month over ${c.months} months` : 'not scoreable yet'}; trend gate — ON beat OFF in ${g.windowsOnBeatOff} of ${g.windows} months`);
+  L.push(`how past suggestions scored: model calls — ${/^(beat|trailed)$/.test(c.verdict) ? `names it liked ${c.verdict} names it disliked by ${Math.abs(c.spreadMedian)} points a month over ${c.months} months` : `${c.verdict || 'not scoreable yet'}${c.n ? ` after ${c.months} months` : ''}`}; trend gate — ON beat OFF in ${g.windowsOnBeatOff} of ${g.windows} months`);
   L.push(`site published first try on ${r.firstTryGreenPct}% of the last ${r.days} mornings · ${A.open.claude} code items open`);
   return L;
 }

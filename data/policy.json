@@ -1,5 +1,5 @@
 {
- "version": "2026-10-02",
+ "version": "2026-12-26",
  "note": "Severity is a function of EVIDENCE CLASS first and size second. Sells and congress never rise above Log. Push carries a prescribed action or it is not push; insider signals never push — a cluster buy's edge plays out over 6-12 months. Thresholds in USD unless stated. Edit here, not in code.",
  "insider": {
   "excludeCodes": [
@@ -307,7 +307,12 @@
   },
   "maxLeverage": 1.4,
   "targetLeverageNote": "1.6 was the proposal's target; backtested 12 Sep 2026 and rejected (fails Rule 1 by arithmetic). Kept here so silver-backtest.js keeps producing the evidence; one-action.js sizes to maxLeverage.",
-  "rule2InForce": false
+  "rule2InForce": false,
+  "asksPaused": {
+   "since": "2026-12-26",
+   "resumeWhenCallWithinPct": 10,
+   "why": "the owner has said the loan stays as it is for now: show the figures, stop asking. The ask returns by itself if the price comes within this distance of the margin call at the working rate."
+  }
  },
  "decisions": {
   "1": {
@@ -316,5 +321,12 @@
    "via": "session",
    "summary": "Rule 1 alone; Rule 2 struck; leverage ceiling 1.4x"
   }
+ },
+ "audit": {
+  "muted": [
+   "mark:loan",
+   "ask:silver"
+  ],
+  "why": "items the owner has asked not to be raised"
  }
 }

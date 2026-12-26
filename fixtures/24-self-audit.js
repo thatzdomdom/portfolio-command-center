@@ -49,6 +49,11 @@ module.exports = {
     eq('overlapping snapshots are not counted as separate evidence', s.months, 1);
     ctx.check('a model whose favourites lose scores negative', s.spreadPct < 0 && s.monthsLikedBeatDisliked === 0, JSON.stringify(s));
     eq('nothing old enough to score says so rather than printing a rate', A.scoreCalls([snap('2026-02-20')], price, '2026-03-01').n, 0);
+    // (26 Dec 2026) a score that changes sign with the starting day must not be reported as a finding
+    const many = Array.from({ length: 120 }, (_, i) => snap(day('2026-01-01', i)));
+    eq('the same losing model from every starting day earns the verdict "trailed"', A.scoreCallsRobust(many, price, '2026-06-01').verdict, 'trailed');
+    const flip = (t, d) => 100 * (1 + px[t] / 100 * Math.sin((Date.parse(d) - Date.parse('2026-01-01')) / 864e5 / 95 * 2 * Math.PI));
+    eq('a model that wins or loses depending on the starting day gets no verdict', A.scoreCallsRobust(many, flip, '2026-06-01').verdict, 'no clear edge');
     const up = Array.from({ length: 330 }, (_, i) => 100 + i), down = Array.from({ length: 330 }, (_, i) => 500 - i);
     const g = A.scoreGate([up, up, down]);
     ctx.check('the gate score counts windows, not correlated names: identical series add names but no windows', g.on.n === 2 * g.off.n && g.windows === g.off.n && g.windowsOnBeatOff === g.windows, JSON.stringify(g));

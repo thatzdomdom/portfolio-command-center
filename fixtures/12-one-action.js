@@ -24,7 +24,7 @@ module.exports = {
       ctx.edit('alerts.json', a => { a.alerts = (a.alerts || []).filter(x => x.family !== 'ownership'); });
       ctx.edit('technicals.json', T => { for (const [k, i] of Object.entries(T.instruments)) if (k !== 'SLV' && i.gate && i.gate.on === false && i.gate.belowStreak >= HYST && i.gate.belowStreak <= HYST + 2) i.gate.belowStreak = 30; });
       // the live policy was SIGNED on 12 Sep (decision 1); sub-cases start UNSIGNED and sign explicitly
-      ctx.edit('policy.json', p => { delete p.decisions; p.silverLeverage.status = 'UNSIGNED — fixture'; delete p.silverLeverage.maxLeverage; delete p.silverLeverage.rule2InForce; });
+      ctx.edit('policy.json', p => { delete p.decisions; delete p.silverLeverage.asksPaused; p.silverLeverage.status = 'UNSIGNED — fixture'; delete p.silverLeverage.maxLeverage; delete p.silverLeverage.rule2InForce; });
       for (const f of ['journal.ndjson', '.oneaction-history.ndjson', '.state-history.ndjson']) ctx.rm(f);
     };
     const silver = ({ pass, dist, lev }) => ctx.edit('valuation.json', v => { v.silver.survivability.pass = pass; if (dist != null) v.silver.distanceToCallPctStressed = dist; if (lev != null) v.silver.leverage = lev; });
@@ -56,11 +56,31 @@ module.exports = {
     ctx.check('(a) nothing to do never pushes: kind "none" ⇒ push false, and push is always a boolean',
       typeof j.action.push === 'boolean' && (j.action.kind !== 'none' || j.action.push === false),
       `kind ${j.action.kind} · push ${j.action.push}`);
-    ctx.check('(a) every silver why-line names its series/as-of; assumed rates get their line', (j.action.why || []).some(w => /\(SI=F, \d{4}-\d{2}-\d{2}(, low-trust)?\)/.test(w)) && (j.action.why || []).some(w => /are assumed — confirm on IBKR/.test(w)), (j.action.why || []).join(' ‖ '));
+    // Asserted on a silver lead this file sets up itself: on live data silver may not lead at all (asks paused).
+    { base(); silver({ pass: false, dist: 30 }); const js = act('(a) a silver lead'), w = js.action.why || [];
+      ctx.check('(a) every silver why-line names its series/as-of; assumed rates are labelled and never turned into a request', js.action.key === 'silver.rule1' && w.some(x => /\(SI=F, \d{4}-\d{2}-\d{2}(, low-trust)?\)/.test(x)) && w.some(x => /are working assumptions$/.test(x)) && !w.some(x => /confirm/i.test(x)), w.join(' ‖ '));
+      ctx.resetData(); act('(a) real data again'); }
     ctx.check('(a) nav drawdown is null with the row-count note until 20 rows exist', st.navDrawdownPct === null ? /nav-history has \d+ rows \(needs 20\)/.test(st.navNote || '') : typeof st.navDrawdownPct === 'number', `${st.navDrawdownPct} · ${st.navNote}`);
     // --dry-run writes nothing
     const oaBefore = ctx.text('oneaction.json'), shBefore = ctx.text('.state-history.ndjson'), ahBefore = ctx.text('.oneaction-history.ndjson');
     ctx.check('(a) --dry-run wrote nothing (oneaction.json and both history files unchanged)', ctx.text('oneaction.json') === oaBefore && ctx.text('.state-history.ndjson') === shBefore && ctx.text('.oneaction-history.ndjson') === ahBefore);
+
+    // (l) the owner paused the loan asks (26 Dec 2026): figures stay, requests stop, an actual call still gets through
+    const paused = pct => ctx.edit('policy.json', p => { p.silverLeverage.asksPaused = { since: ctx.daysAgo(1), resumeWhenCallWithinPct: 10 }; }) || ctx.edit('valuation.json', v => { v.silver.distanceToCallPct = pct; });
+    base(); silver({ pass: false, dist: -4.4, lev: 2.35 }); paused(18);
+    j = act('(l1) paused, 18% from the call');
+    ctx.check('(l1) no silver ask leads or waits among the candidates, and the state still carries leverage and distance', !/^silver\./.test(j.action.key) && !keys(j).some(k => /^silver\./.test(k)) && j.state.leverage === 2.35 && j.state.distStressedPct === -4.4, `${j.action.key} · ${keys(j)}`);
+    base(); silver({ pass: false, dist: -20, lev: 3 }); paused(8);
+    j = act('(l2) paused, but 8% from the call');
+    ctx.check('(l2) inside 10% of the margin call the ask returns by itself and pushes', j.action.key === 'silver.margin-distance' && j.action.push === true, `${j.action.key} push ${j.action.push}`);
+
+    // (m) the sizing model asks for nothing because a date passed; only the owner's ratification turns it on
+    const shadowOver = r => ctx.edit('policy.json', p => { p.sizing.shadowStart = ctx.daysAgo(200); if (r) p.sizing.ratifiedOn = ctx.daysAgo(1); else delete p.sizing.ratifiedOn; });
+    const overCap = () => ctx.edit('targets.json', t => { t.clusters[0].overCapActual = true; });
+    base(); silver({ pass: true, dist: 40, lev: 1 }); overCap(); shadowOver(false); j = act('(m1) shadow over, not ratified');
+    ctx.check('(m1) not ratified → no cluster.trim ask anywhere', !/^cluster/.test(j.action.key) && !keys(j).some(k => /^cluster/.test(k)), `${j.action.key} · ${keys(j)}`);
+    shadowOver(true); j = act('(m2) shadow over and ratified');
+    ctx.check('(m2) ratified → the cluster.trim ask appears', /^cluster/.test(j.action.key) || keys(j).some(k => /^cluster/.test(k)), `${j.action.key} · ${keys(j)}`);
 
     // (b) everything clear
     base(); silver({ pass: true, dist: 40 }); gate('SLV', true, { belowStreak: 0, aboveStreak: 3 });

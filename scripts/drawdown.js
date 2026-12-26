@@ -257,6 +257,7 @@ function main() {
   // ── scope 3: the levered sleeve — the one place a fall genuinely compels an action ─────────────
   let levered = null;
   const S = val.silver || null;
+  const loanPaused = !!(pol.silverLeverage && pol.silverLeverage.asksPaused);
   if (S) {
     const si = inst['SI=F'], sPk = si ? peakDrawdown(exch[si.ex] || [], si.c || []) : { fromPeakPct: null, peak: null, peakOn: null };
     levered = { instrument: 'SI=F', oz: S.oz, priceUSD: S.priceUSD, priceAsOf: S.priceAsOf, priceTrust: S.priceTrust,
@@ -268,7 +269,7 @@ function main() {
       callPriceUSD: S.callPriceUSD, callPriceUSDStressed: S.callPriceUSDStressed,
       distanceToCallPct: S.distanceToCallPct, distanceToCallPctStressed: S.distanceToCallPctStressed,
       survivability: S.survivability || null, maintenanceRateSource: S.maintenanceRateSource || null,
-      note: 'the ONLY scope where a price fall forces a response, and the response is REPAY (Rule 1), never sell. Both rates are ASSUMED until confirmed on the IBKR account, so every figure here inherits that.' };
+      note: loanPaused ? 'measured at working-assumption rates' : 'the ONLY scope where a price fall forces a response, and the response is REPAY (Rule 1), never sell. Both rates are working assumptions, so every figure here inherits that.' };
     const M = P.margin || { stressedDistanceNotablePct: 30, stressedDistanceLogPct: 40 };
     const d = S.distanceToCallPctStressed;
     const mb = (d != null && d <= M.stressedDistanceNotablePct) ? M.stressedDistanceNotablePct
@@ -280,14 +281,16 @@ function main() {
     // bandState and positive in the event, so a consumer could print "band -40 -> 30" about a tightening.
     if (mb != null) bandState.push({ kind: 'margin', key: 'silver', band: mb, on: today });
     const worse = was == null ? mb != null : (mb != null && mb < was);
+    // Recorded on EVERY run that fails. It used to be written only when the event fired, so the next run
+    // forgot it and the run after announced the same standing failure as CROSSED TODAY (seen 26 Dec 2026).
+    if (S.survivability && S.survivability.pass === false) bandState.push({ kind: 'margin', key: 'survivability', band: 1, on: today });
     if (worse || (S.survivability && S.survivability.pass === false && prevBand('margin', 'survivability') == null)) {
-      if (S.survivability && S.survivability.pass === false) bandState.push({ kind: 'margin', key: 'survivability', band: 1, on: today });
       events.push({ reason: 'margin', scope: 'silver', band: mb, bandWas: was,
         bandMeans: 'percent of the stressed distance-to-call still remaining when this band tripped; SMALLER is worse',
         leverage: S.leverage, ceiling: levered.ceiling, fromPeakPct: r2(sPk.fromPeakPct),
         distanceToCallPctStressed: d, survivabilityPass: S.survivability ? S.survivability.pass : null,
-        ask: 'DONE | DEFER',
-        why: `silver is ${r2(sPk.fromPeakPct)}% below its 2-year peak, leverage is ${S.leverage}x against a signed ceiling of ${levered.ceiling}x, and the stressed call sits ${d}% away. ${S.survivability && S.survivability.pass === false ? `The survivability test FAILS: ${Object.entries(S.survivability).filter(([k, v]) => v && typeof v === 'object' && v.stressed === false).map(([k]) => k).join(', ')} would be called at 1.5x the maintenance rate. ` : ''}This is the one drawdown in the book that compels an action, and one-action.js already sizes it — repay, do not sell.` });
+        ask: loanPaused ? null : 'DONE | DEFER',
+        why: `silver is ${r2(sPk.fromPeakPct)}% below its 2-year peak, leverage is ${S.leverage}x against a signed ceiling of ${levered.ceiling}x, and the stressed call sits ${d}% away. ${S.survivability && S.survivability.pass === false ? `The survivability test FAILS: ${Object.entries(S.survivability).filter(([k, v]) => v && typeof v === 'object' && v.stressed === false).map(([k]) => k).join(', ')} would be called at 1.5x the maintenance rate. ` : ''}${loanPaused ? '' : 'This is the one drawdown in the book that compels an action, and one-action.js already sizes it — repay, do not sell.'}`.trim() });
     }
   }
 

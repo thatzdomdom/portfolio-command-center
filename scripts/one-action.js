@@ -99,7 +99,7 @@ function main() {
       ? `trend gate OFF since ${lastCross.date || '?'} (${gate.belowStreak ?? '?'} sessions below the 200-day, SLV as of ${gateAsOf}) — a position signal; Rule 2 was struck by decision 1, so it does not size the loan`
       : `Rule 2 (${signed ? 'signed' : 'unsigned'}) would go further, to 1.0x: gate OFF since ${lastCross.date || '?'} (${gate.belowStreak ?? '?'} sessions below the 200-day, SLV as of ${gateAsOf})`) : null;
   const assumed = ['maintenanceRate', 'loanRate'].some(k => ibkr[k] && /^ASSUMED/.test(String(ibkr[k].source || '')));
-  const whyRates = assumed ? `maintenance ${pct(s.maintenanceRate)}% and loan ${s.carry ? s.carry.loanRatePct : '?'}% are assumed — confirm on IBKR` : null;
+  const whyRates = assumed ? `maintenance ${pct(s.maintenanceRate)}% and loan ${s.carry ? s.carry.loanRatePct : '?'}% are working assumptions` : null;
   let navDD = null, navNote = null;
   if (navHist.length >= 20) { const pk = Math.max(...navHist.map(r => r.nav)); navDD = +(((v.navSGD / pk) - 1) * 100).toFixed(1); } else navNote = `nav-history has ${navHist.length} rows (needs 20)`;
   const whyDD = navDD != null && navDD <= -10 ? `NAV drawdown ${navDD}% from its high (${navHist.length}d of history, prices ${v.asOf}) — over 10%, never an action by itself` : null;
@@ -162,7 +162,9 @@ function main() {
       ask: ASK, short: `Re-underwrite ${h.t} by ${dl} (below its 200-day) · reply DONE/DEFER`, decision: null, policy: null, clearsWhen: `DONE ${key}, gate ON, or ${dl}` });
   });
   const shadowEnd = POL.sizing && POL.sizing.shadowStart ? addDays(POL.sizing.shadowStart, POL.sizing.shadowDays || 90) : null;
-  const afterShadow = !!shadowEnd && today >= shadowEnd, cap = pct((POL.sizing && POL.sizing.maxCluster) || 0.2);
+  // The calendar alone used to promote this model to live asks on 11 Dec 2026, though policy and targets.js
+  // both say ratification is the owner's. It now needs policy.sizing.ratifiedOn as well as the date.
+  const afterShadow = !!shadowEnd && today >= shadowEnd && !!(POL.sizing && POL.sizing.ratifiedOn), cap = pct((POL.sizing && POL.sizing.maxCluster) || 0.2);
   const c0 = TG.clusters && TG.clusters[0] || null;
   if (afterShadow && c0 && c0.overCapActual) {
     const mem = (c0.members || []).map(m => (v.lines || []).find(l => l.t === m)).filter(Boolean).sort((a, b) => b.valueSGD - a.valueSGD)[0];
@@ -196,6 +198,12 @@ function main() {
   };
 
   // ── selection ────────────────────────────────────────────────────────────
+  // asksPaused (26 Dec 2026): the owner said the loan stays as it is. The figures keep printing in the
+  // valuation and risk blocks; the asks stop, here and among the candidates. One exception, so a pause can
+  // never hide an actual margin call: inside resumeWhenCallWithinPct at the working rate, they return.
+  const pause = (POL.silverLeverage || {}).asksPaused, callPct = s.distanceToCallPct;
+  const paused = !!(pause && pause.since && callPct != null && callPct > (pause.resumeWhenCallWithinPct ?? 10));
+  if (paused) for (let i = asks.length - 1; i >= 0; i--) if (/^silver\./.test(asks[i].key)) asks.splice(i, 1);
   let lead = asks.find(a => !a.candidateOnly) || none;
   const reund = asks.find(a => /^(ownership|trend)\.reunderwrite\./.test(a.key));
   if (/^silver\./.test(lead.key) && !lead.push && reund) { const st = journalFor(lead.key).status; if (st === 'deferred' || st === 'reported-done') lead = reund; }

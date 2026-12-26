@@ -90,6 +90,18 @@ function scoreCalls(snapshots, priceOn, today) {
     monthsLikedBeatDisliked: spreads.filter(x => x > 0).length };
 }
 
+// The same score from every possible starting day. On 26 Dec 2026 it read -3.3pp a month from one start
+// and +0.5pp once 27 older days were restored, and the first figure had already been given to the owner
+// as a finding. A verdict is given only when at least 80% of the starting days agree on the sign.
+function scoreCallsRobust(snapshots, priceOn, today) {
+  const snaps = [...snapshots].filter(s => s && s.date).sort((a, b) => a.date < b.date ? -1 : 1), base = scoreCalls(snaps, priceOn, today);
+  if (!base.n) return { ...base, verdict: 'not scoreable yet' };
+  const runs = []; for (let k = 0; k < snaps.length && daysBetween(snaps[0].date, snaps[k].date) < 30; k++) { const r = scoreCalls(snaps.slice(k), priceOn, today); if (r.months >= 3) runs.push(r); }
+  const sp = runs.map(r => r.spreadPct).sort((a, b) => a - b), neg = sp.filter(x => x < 0).length / (sp.length || 1);
+  return { ...base, starts: sp.length, spreadMedian: sp.length ? sp[Math.floor(sp.length / 2)] : null, spreadLow: sp[0] ?? null, spreadHigh: sp[sp.length - 1] ?? null,
+    verdict: sp.length < 10 ? 'too early to say' : neg >= 0.8 ? 'trailed' : neg <= 0.2 ? 'beat' : 'no clear edge' };
+}
+
 // Open, age and close findings. A finding closes only because its check stopped firing.
 function mergeBacklog(prev, found, today) {
   const old = new Map((prev || []).map(x => [x.id, x])), seen = new Set(), out = [];
@@ -216,9 +228,9 @@ async function main() {
     const I = closes.instruments, k = [t, t + '.SI', t + '.HK'].find(x => I[x]); if (!k) return null; const X = closes.exchanges[I[k].ex] || []; let i = X.length - 1; while (i >= 0 && (X[i] > d || I[k].c[i] == null)) i--; return i >= 0 && daysBetween(X[i], d) <= 6 ? I[k].c[i] : null; };
   const live = book.holdings.filter(h => h.yf && closes.instruments[h.yf]).map(h => closes.instruments[h.yf].c);
   const gate = scoreGate(live, 21, (pol.trend && pol.trend.offAfterConsecutiveClosesBelow) || 5);
-  const calls = scoreCalls(snaps, priceOn, today);
-  if (calls.months >= 3 && calls.spreadPct != null && calls.spreadPct <= 0) add('accuracy:model-calls', 2, 'claude',
-    `The daily model calls do not rank: names it liked most trailed names it liked least by ${Math.abs(calls.spreadPct)}pp a month`,
+  const calls = scoreCallsRobust(snaps, priceOn, today);
+  if (calls.verdict === 'trailed') add('accuracy:model-calls', 2, 'claude',
+    `The daily model calls do not rank: names it liked most trailed names it liked least by ${Math.abs(calls.spreadMedian)}pp a month`,
     `${calls.months} non-overlapping months, ${calls.n} calls; direction right ${calls.hitPct}% vs ${calls.alwaysUpPct}% for always saying "up"`,
     'The brief still prints these as MODEL SIGNALS / POSSIBLE TRADES (scripts/daily-brief.js). The July post-mortem reached the same verdict.');
   const hist = readND(D('.oneaction-history.ndjson')); let ask = null;
@@ -244,7 +256,7 @@ async function main() {
   });
   const staleShare = nav ? r1(staleSGD / nav * 100) : null;
   if (staleShare > 25) add('mark:stale-share', 2, 'dom', `${staleShare}% of net worth rests on ${staleN} hand-typed figures older than 90 days`, 'property, CNY and USD cash, private equity, Astral', 'Statements or screenshots, whichever is easier.');
-  const sh = pol.sizing || {}; if (sh.shadowStart && addDays(sh.shadowStart, sh.shadowDays || 90) <= today && !(pol.decisions && pol.decisions.sizing))
+  const sh = pol.sizing || {}; if (sh.shadowStart && addDays(sh.shadowStart, sh.shadowDays || 90) <= today && !sh.ratifiedOn && ((hist[hist.length - 1] || {}).candidates || []).some(c => /^cluster\.trim/.test(c)))
     add('policy:shadow-promoted', 2, 'claude', 'The untested sizing model started asking for trades by calendar date, not by ratification', `shadow ended ${addDays(sh.shadowStart, sh.shadowDays || 90)}; candidates today: ${((hist[hist.length - 1] || {}).candidates || []).join(', ')}`,
       'scripts/one-action.js afterShadow. targets.js and policy.json both say ratification is the owner\'s. Require an explicit policy decision instead of a date.', addDays(sh.shadowStart, sh.shadowDays || 90));
   try { const n = (fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/manualNative:/g) || []).length;
@@ -266,7 +278,8 @@ async function main() {
   // A reviewer's finding has no check to stop firing, so it closes when the fix for it ships.
   const shippedItems = new Set(proposals.filter(x => x.status === 'shipped').map(x => x.item));
   const extra = (prev.backlog || []).filter(x => x.source === 'reviewer' && !x.closedOn && !shippedItems.has(x.id));
-  const backlog = mergeBacklog(prev.backlog, [...found, ...extra.map(({ firstSeen, ...x }) => ({ ...x, since: firstSeen }))], today);
+  const muted = new Set((pol.audit && pol.audit.muted) || []), keep = x => !muted.has(x.id);
+  const backlog = mergeBacklog((prev.backlog || []).filter(keep), [...found.filter(keep), ...extra.map(({ firstSeen, ...x }) => ({ ...x, since: firstSeen }))], today);
   // A shipped fix whose finding is still open did not work, and counts as an attempt like a failed one.
   backlog.forEach(b => { const p = proposals.filter(x => x.item === b.id && x.status === 'ready').pop(); b.proposal = p ? p.branch : null;
     b.attempts = proposals.filter(x => x.item === b.id && ['failed', 'shipped'].includes(x.status)).length;
@@ -277,23 +290,24 @@ async function main() {
       accuracy: { trendGate: gate, modelCalls: calls, ask }, efficiency: { tokens },
       responsiveness: { medianMinutesToPublish: m14.length ? m14[Math.floor(m14.length / 2)] : null, page, oldestOpenDays: open.length ? Math.max(...open.map(o => o.ageDays)) : 0 }, staleSharePct: staleShare },
     open: { dom: open.filter(o => o.owner === 'dom').length, claude: open.filter(o => o.owner === 'claude').length },
-    closedToday: backlog.filter(x => x.closedOn === today).map(x => x.title), backlog, notes };
+    closedToday: backlog.filter(x => x.closedOn === today && !x.proposal).map(x => x.title)   // a fix still waiting for him has not cleared anything
+   , backlog, notes };
   const top = pickTop(open);
   if (process.argv.includes('--top')) { console.log(JSON.stringify(top)); return; }
   if (!process.argv.includes('--dry-run')) {
     fs.writeFileSync(D('.audit.json'), JSON.stringify(out, null, 1) + '\n');
     const H = D('.audit-history.ndjson'), rows = readND(H).filter(r => r.date !== today);
-    rows.push({ date: today, green30: out.scorecard.reliability.last30.firstTryGreenPct, suite: FX ? `${FX.passed}/${FX.total}` : null, tokens7: tokens.avg7, callSpread: calls.spreadPct, gateEdge: gate.edgePct, staleShare, openDom: out.open.dom, openClaude: out.open.claude, closed: out.closedToday.length });
+    rows.push({ date: today, green30: out.scorecard.reliability.last30.firstTryGreenPct, suite: FX ? `${FX.passed}/${FX.total}` : null, tokens7: tokens.avg7, callSpread: calls.spreadMedian ?? null, callVerdict: calls.verdict, gateEdge: gate.edgePct, staleShare, openDom: out.open.dom, openClaude: out.open.claude, closed: out.closedToday.length });
     fs.writeFileSync(H, rows.map(r => JSON.stringify(r)).join('\n') + '\n');
   }
   const S = out.scorecard; const M = x => x == null ? '?' : (x / 1e6).toFixed(1) + 'M';
   console.log(`self-audit ${today}: ${out.open.dom} open for Dom · ${out.open.claude} open for Claude · ${out.closedToday.length} closed today`);
   console.log(`  reliability  first-try publish ${S.reliability.last14.firstTryGreenPct}% (14d) / ${S.reliability.last30.firstTryGreenPct}% (30d) · suite ${FX ? FX.passed + '/' + FX.total : '?'}${redSince ? ` red since ${redSince}` : ''}`);
-  console.log(`  accuracy     trend gate ON ${gate.on.avgPct}% (n=${gate.on.n}) vs OFF ${gate.off.avgPct}% (n=${gate.off.n}) per 21 sessions, ON ahead in ${gate.windowsOnBeatOff} of ${gate.windows} windows · model calls: ${calls.n ? `liked minus disliked ${calls.spreadPct}pp/month over ${calls.months} months, direction ${calls.hitPct}% vs ${calls.alwaysUpPct}% always-up` : calls.note}`);
+  console.log(`  accuracy     trend gate ON ${gate.on.avgPct}% (n=${gate.on.n}) vs OFF ${gate.off.avgPct}% (n=${gate.off.n}) per 21 sessions, ON ahead in ${gate.windowsOnBeatOff} of ${gate.windows} windows · model calls: ${calls.n ? `${calls.verdict}: liked minus disliked ${calls.spreadMedian}pp/month (${calls.spreadLow} to ${calls.spreadHigh} across ${calls.starts} start days, ${calls.months} months), direction ${calls.hitPct}% vs ${calls.alwaysUpPct}% always-up` : calls.note}`);
   console.log(`  efficiency   ${M(tokens.avg7)} tokens/run (7d) vs ${M(tokens.avgPrior7)} prior · ${tokens.runs} runs seen`);
   console.log(`  speed        ${S.responsiveness.medianMinutesToPublish} min to publish (median 14d) · today.html ${page ? page.totalKB : '?'}KB gz`);
   open.forEach(o => console.log(`  [${o.owner === 'dom' ? 'DOM   ' : 'CLAUDE'} s${o.sev} ${String(o.ageDays).padStart(3)}d] ${o.title}`));
   if (top) console.log(`  next for the fixer: ${top.id}`);
 }
 if (require.main === module) main().catch(e => { console.error('self-audit failed: ' + e.message); process.exit(1); });
-module.exports = { normaliseCause, gateAt, scoreGate, scoreCalls, mergeBacklog, priority, pickTop, readRuns, latestProposals };
+module.exports = { normaliseCause, gateAt, scoreGate, scoreCalls, scoreCallsRobust, mergeBacklog, priority, pickTop, readRuns, latestProposals };

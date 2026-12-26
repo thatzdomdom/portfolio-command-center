@@ -414,8 +414,7 @@
           + (s.carry.silver12mPct == null ? 'n/a' : s.carry.silver12mPct + '%') + ' — ' + s.carry.note));
         if (String(s.maintenanceRateSource || '').indexOf('ASSUMED') === 0) {
           kids.push(para('Maintenance rate ' + Math.round(s.maintenanceRate * 100)
-            + '% is ASSUMED (as of ' + s.maintenanceRateAsOf
-            + ') — confirm on the IBKR account page and update data/book.json.', 'sub muted'));
+            + '% is a working assumption.', 'sub muted'));
         }
       } else {
         kids.push(lineEls('silver', [

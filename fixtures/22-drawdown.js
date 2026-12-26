@@ -59,6 +59,12 @@ module.exports = {
     const PD = POL.drawdown || {};
     const LIVE = ctx.read('drawdown.json');
 
+    // (26 Dec 2026) a standing margin failure was announced as CROSSED TODAY on every second run
+    ctx.resetData(); ctx.edit('valuation.json', v => { v.silver.survivability.pass = false; }); ctx.rm('drawdown.json');
+    const fresh = [0, 1, 2, 3].map(() => { ctx.run('drawdown.js'); return (ctx.read('drawdown.json') || {}).eventsFresh; });
+    ctx.check('the same failure over four runs is announced once, not every other run', fresh[0] > 0 && fresh.slice(1).every(n => n === 0), JSON.stringify(fresh));
+    ctx.resetData();
+
     // ── (1) the pure helpers, which is where the arithmetic has to be right ──────────────────
     const sig = DJ.dailySigma(EMAIL.vol60);
     ctx.check('dailySigma: an annualised vol becomes one session by ÷√252 — vol60 46.8 ⇒ 2.95% a day',

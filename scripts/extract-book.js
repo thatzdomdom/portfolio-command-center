@@ -86,8 +86,8 @@ const book = {
   // conditions where it matters.
   ibkr: {
     silverId: (prevIbkr && prevIbkr.silverId) || 57, loanId: (prevIbkr && prevIbkr.loanId) || 58,
-    maintenanceRate: rate('maintenanceRate', { value: 0.30, asOf: today, source: 'ASSUMED — typical IBKR metals maintenance; confirm on the IBKR account page and update' }),
-    loanRate: rate('loanRate', { value: 0.060, asOf: today, source: 'ASSUMED — IBKR SGD margin rate tier; confirm and update' }),
+    maintenanceRate: rate('maintenanceRate', { value: 0.30, asOf: today, source: 'ASSUMED — typical IBKR metals maintenance' }),
+    loanRate: rate('loanRate', { value: 0.060, asOf: today, source: 'ASSUMED — IBKR SGD margin rate tier' }),
   },
 };
 fs.writeFileSync(OUT, JSON.stringify(book, null, 2) + '\n');
