@@ -482,6 +482,26 @@ try {
   integrityLines.push(`cutover clock: ${clock} · publish ${last ? `${last.status} at ${last.step || '?'} (${last.date || '?'})` : 'no ledger row yet'}`);
 } catch (_) {}
 integrityLines.push(f13IntegrityLine());   // phase 6: every day — a dead quarterly feed reads like a quiet quarter
+// The nightly self-audit (26 Dec 2026): what it fixed, what it needs from him, how past suggestions scored.
+// Six lines at most, because a report nobody reads is how the suite stayed red for 33 days.
+function selfAuditLines() {
+  const A = readJson('.audit.json'), R = readJson('.audit-lastrun.json'); if (!A) return [];
+  const age = Math.round((Date.parse(todaySGT) - Date.parse(A.date)) / 864e5), L = [];
+  if (age > 1) L.push(`the self-audit has NOT run since ${dmy(A.date)} (${age} days) — everything below is that old`);
+  const latest = new Map(); ndjson('.audit-proposals.ndjson').forEach(p => latest.set(p.branch || p.date + p.item, p));
+  const ready = [...latest.values()].filter(p => p.status === 'ready');
+  if (ready.length) L.push(`${ready.length} tested fix${ready.length > 1 ? 'es' : ''} waiting for your OK: ${ready.map(p => p.title).join(' · ')}\n   → tell Claude "ship the audit fixes", or say which to drop`);
+  else if (R) L.push(`last night: ${R.outcome}`);
+  if (A.closedToday && A.closedToday.length) L.push(`fixed since yesterday: ${A.closedToday.slice(0, 3).join(' · ')}`);
+  const mine = A.backlog.filter(b => !b.closedOn && b.owner === 'dom').sort((a, b) => b.sev - a.sev || b.ageDays - a.ageDays);
+  if (mine.length) L.push(`only you can do these (${mine.length}): ${mine.slice(0, 3).map(b => `${b.title} (${b.ageDays}d)`).join(' · ')}`);
+  const c = A.scorecard.accuracy.modelCalls, g = A.scorecard.accuracy.trendGate, r = A.scorecard.reliability.last14;
+  L.push(`how past suggestions scored: model calls — names it liked ${c.n ? `${c.spreadPct >= 0 ? 'beat' : 'trailed'} names it disliked by ${Math.abs(c.spreadPct)} points a month over ${c.months} months` : 'not scoreable yet'}; trend gate — ON beat OFF in ${g.windowsOnBeatOff} of ${g.windows} months`);
+  L.push(`site published first try on ${r.firstTryGreenPct}% of the last ${r.days} mornings · ${A.open.claude} code items open`);
+  return L;
+}
+try { const L = selfAuditLines(); if (L.length) sections.push(['DAILY SELF-AUDIT', L]); }
+catch (e) { sections.push(['DAILY SELF-AUDIT', [`could not be composed (${String(e.message).slice(0, 80)})`]]); }
 if (integrityLines.length) sections.push(['DATA-INTEGRITY CHECKS', integrityLines]);
 
 const stamp = (brief && brief.date) || (model && model.updated) || 'unknown';

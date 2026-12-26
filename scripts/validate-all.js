@@ -379,7 +379,8 @@ else {
   const PLAINTEXT = ['data/book.json', 'data/valuation.json', 'data/.prices-2y.json', 'data/.credentials.json',
     'data/journal.json', 'data/journal.ndjson', 'data/oneaction.json', 'data/drawdown.json', 'data/.oneaction-history.ndjson',
     'data/.state-history.ndjson', 'data/.publish-history.ndjson', 'data/.tickers.json', 'data/.cutover.json',
-    'data/.last-brief-at', 'data/.last-brief-date'];
+    'data/.last-brief-at', 'data/.last-brief-date',
+  'data/.audit.json', 'data/.audit-history.ndjson', 'data/.audit-proposals.ndjson', 'data/.audit-prices.json', 'data/.audit-lastrun.json'];
   let tracked = null;
   try {
     const g = spawnSync('git', ['ls-files', '--', ...PLAINTEXT], { cwd: path.join(__dirname, '..'), encoding: 'utf8' });

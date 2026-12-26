@@ -149,3 +149,13 @@ Its most important assertion is the last: **every one of those states is a WARNI
 `validate-all`'s `problems[]` turn the publish red and send the 08:15 brief as `[DEGRADED]`. By the time the
 suite runs, publish has already happened — and a stale assertion about a fixture is not a reason to take the
 owner's morning email down. If someone later "tightens" these to `fail()`, this fixture is what says no.
+
+## `24-self-audit` — the nightly routine and its gate (26 Dec 2026)
+
+`scripts/self-audit.sh` runs at 22:30 SGT: `self-audit.js` measures and keeps the backlog (no tokens), a model
+with no shell and no network prepares one fix in a throwaway worktree, and `self-audit-gate.js` decides whether
+it may be offered. This fixture tests the backlog's memory, the scores' honesty, and the gate as an adversary
+would: deleting an assertion to go green, touching a protected file, adding an outbound call.
+
+The suite now takes `--ledger <file>`, so parts can run side by side without overwriting `data/.fixtures.json`.
+

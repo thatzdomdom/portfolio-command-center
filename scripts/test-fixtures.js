@@ -45,7 +45,10 @@ const fs = require('fs'), path = require('path'), os = require('os'), { spawnSyn
 const REPO = path.join(__dirname, '..'), FIXTURES = path.join(REPO, 'fixtures');
 const argv = process.argv.slice(2), KEEP = argv.includes('--keep'), VERBOSE = argv.includes('--verbose');
 const OVERLAY = argv.includes('--overlay') ? path.resolve(argv[argv.indexOf('--overlay') + 1] || '') : null;
-const filter = argv.filter((a, i) => !a.startsWith('--') && argv[i - 1] !== '--overlay');
+// --ledger <file> writes the result there instead of data/.fixtures.json. Parts of the suite can then run
+// side by side, and a run against an unmerged change cannot pass itself off as the state of the repo.
+const LEDGER = argv.includes('--ledger') ? path.resolve(argv[argv.indexOf('--ledger') + 1] || '') : null;
+const filter = argv.filter((a, i) => !a.startsWith('--') && !['--overlay', '--ledger'].includes(argv[i - 1]));
 const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Singapore' });
 const addDays = (d, n) => new Date(Date.parse(d + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10);
 const die = m => { console.error(`test-fixtures: ${m}`); process.exit(1); };
@@ -260,7 +263,8 @@ async function main() {
       durationMs: Date.now() - STARTED,
       note: 'written by scripts/test-fixtures.js; read by scripts/validate-all.js so a red suite surfaces in the morning integrity section. Gitignored: it is harness state, not portfolio data.',
     };
-    fs.writeFileSync(path.join(__dirname, '..', 'data', '.fixtures.json'), JSON.stringify(ledger, null, 1) + '\n');
+    ledger.checks = Object.fromEntries(results.map(r => [r.name, { status: r.status, ok: r.checks.filter(c => c.ok).length, total: r.checks.length }]));
+    fs.writeFileSync(LEDGER || path.join(__dirname, '..', 'data', '.fixtures.json'), JSON.stringify(ledger, null, 1) + '\n');
   } catch (e) { console.log(`  (ledger not written: ${e.message} — the suite result above still stands)`); }
   process.exit(failed.length || badNtfy.length ? 1 : 0);
 }

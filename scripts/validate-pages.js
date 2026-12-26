@@ -70,6 +70,7 @@ const EMAIL_TO_BLOCK = [
   [/^WATCHING/, 'blk-changed'],
   [/^LATEST INSIDER FILINGS ON YOUR NAMES/, 'blk-changed'],
   [/^NEWS THAT MATTERS TO YOUR BOOK/, 'blk-news'],
+  [/^DAILY SELF-AUDIT/, 'blk-pipeline'],
   [/^DATA-INTEGRITY CHECKS/, 'blk-pipeline'],
   [/^RESEARCH MISSING TODAY/, 'blk-pipeline'],
 ];
