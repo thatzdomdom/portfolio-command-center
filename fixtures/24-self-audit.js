@@ -58,6 +58,7 @@ module.exports = {
     const J = o => G.judge({ files: ['scripts/one-action.js'], changedLines: 20, added: ['const a = 1;'], before: { x: ok, y: red }, after: { x: ok, y: ok }, ...o });
     eq('an ordinary fix that turns a red fixture green is offered', J({}), []);
     ctx.check('going green by DELETING the failing assertion is refused', /8 assertions|10 assertions to 8/.test(J({ after: { x: ok, y: { status: 'PASS', ok: 8, total: 8 } } }).join()), J({ after: { x: ok, y: { status: 'PASS', ok: 8, total: 8 } } }).join());
+    ctx.check('a new check that FAILS inside an already-red fixture is refused (missed on the first night, 26 Dec 2026)', J({ after: { x: ok, y: { status: 'FAIL', ok: 9, total: 12 } } }).length === 1 && J({ after: { x: ok, y: { status: 'FAIL', ok: 10, total: 12 } } }).length === 0);
     ctx.check('breaking another fixture is refused', J({ after: { x: red, y: ok } }).length > 0);
     ctx.check('removing a fixture file is refused', J({ after: { x: ok } }).length > 0);
     ctx.check('changing nothing is refused', J({ files: [] }).length === 1);

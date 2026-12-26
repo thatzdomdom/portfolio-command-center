@@ -37,7 +37,8 @@ function judge({ files, changedLines, added, before, after }) {
     if (!a) { no.push(`fixture ${n} no longer runs`); continue; }
     if (good(b.status) && !good(a.status)) no.push(`fixture ${n} was green and is now ${a.status}`);
     if (a.total < b.total && a.status !== 'SKIPPED') no.push(`fixture ${n} went from ${b.total} assertions to ${a.total}`);
-    if (!good(b.status) && a.ok < b.ok && a.total <= b.total) no.push(`fixture ${n} passes fewer assertions than before (${b.ok} → ${a.ok})`);
+    // Counted as failures, not passes: a check ADDED to an already-red fixture could otherwise fail unseen.
+    if (!good(b.status) && a.total - a.ok > b.total - b.ok) no.push(`fixture ${n} fails more assertions than before (${b.total - b.ok} → ${a.total - a.ok})`);
   }
   return no;
 }
