@@ -1,0 +1,238 @@
+{
+  "updated": "2026-12-27",
+  "note": "Sun 27 Dec 2026 run, 07:03 SGT (US and Asia markets fully closed since Thu 24 Dec's Christmas-Eve half-day close through the Boxing Day holiday and this weekend; no new completed session has printed). Anchored on the latest completed US session, Thu 24 Dec 2026: S&P 500 7,430.93 (+0.71%), VIX 14.82 (-5.48%) -- pre-confirmed price-spine facts, not re-researched. CNN Fear&Greed re-verified fresh this run via two independent live trackers (worldmonitor.app 'CNN 54 (Neutral)' and feargreedmeter.com '54, Neutral today') -- the index is genuinely unchanged from Dec 24/25/26, consistent with no new session having printed; this is a re-verification of a stable reading, not stale carry-forward. prevClose/prev1w/prev1m/prev1y (49/37/11/41) are unchanged and still line up with the prior runs' own chains. A Benzinga headline surfaced in search ('Dow Settles Above 50,000... Fear & Greed in Neutral Zone') could not be confirmed to this date via direct fetch (403) and was not used. Crypto's alternative.me index was re-fetched directly this run: current value 15/Extreme Fear, explicitly flagged 'yesterday: 15' on the page itself -- confirms the index has plateaued at 15 for several days running (up from 10 the prior Wednesday) even as Bitcoin holds ~$49-50K, the same sentiment/price decoupling noted in prior runs. The 7 components remain the reconstructed/estimated breakdown from the Dec 24 session (CNN still does not publish a scrapable per-component feed; direct cnn.com fetch still blocked) -- carried forward unchanged since nothing about the underlying session has changed. Breadth: re-verified rather than re-researched, since no new session exists to move it. The 60%-above-200-DMA figure was independently re-confirmed this run via a direct historyofmarket.com fetch, which explicitly timestamps '60.0% as of 2026-12-24' -- corroborating the prior run's figure rather than just repeating it. One new nuance surfaced and is worth flagging: realinvestmentadvice.com ('The Santa Rally Reclaims the 200-Day') frames the Dec 24 close above the 200-DMA as the *second* reclaim this month (an earlier Dec 1 reclaim lasted only 3 sessions before reversing), a more granular framing than the prior run's 'first time since Oct 29' -- the two aren't necessarily contradictory (Oct 29 may refer to the compound both-50-and-200-DMA condition, which the brief Dec 1 blip likely didn't clear), but it tempers how clean a 'breakout' narrative this is. A single search-snippet claim of '50.09% of S&P 500 stocks above 200-DMA' could not be corroborated by any direct source fetch and is treated as noise against the two-source 60% figure. McClellan Oscillator/Summation re-checked: mcoscillator.com still shows no cut newer than the Dec 23 composite (Oscillator +123.47/Summation -218.19) already on file. Sector-above-200-DMA breadth unchanged, no newer cut found. Flows: re-verified again on this Dec 27 recheck that no newer weekly cut exists from BofA/EPFR's Flow Show, LSEG Lipper, or ICI. A promising-looking 'week of Dec 23' LSEG Lipper figure (-$4.34B US high-grade bond funds, '10th consecutive week of redemptions') was traced directly to source (coinlive.com) and found to be published 25 Dec *2024*, not 2026 -- a full two years stale and mis-indexed by search, the same class of error caught in the prior run with a different article. A search-summarizer claim of '$98.3B global equity inflow, largest since June 2026' for a Dec-23 week could not be corroborated against any actual source text and is discarded as a likely hallucination. The week-ended-16-Dec-2026 figures are therefore carried forward unchanged for a fourth consecutive run, honestly re-stamped rather than silently reused or replaced with stale lookalike data.",
+  "fearGreed": {
+    "value": 54,
+    "rating": "Neutral",
+    "asOf": "2026-12-24",
+    "prevClose": 49,
+    "prev1w": 37,
+    "prev1m": 11,
+    "prev1y": 41,
+    "cryptoValue": 15,
+    "cryptoRating": "Extreme Fear",
+    "components": [
+      {
+        "name": "Market Momentum",
+        "reading": 45,
+        "signal": "neutral"
+      },
+      {
+        "name": "Stock Price Strength",
+        "reading": 50,
+        "signal": "neutral"
+      },
+      {
+        "name": "Stock Price Breadth",
+        "reading": 35,
+        "signal": "fear"
+      },
+      {
+        "name": "Put/Call Options",
+        "reading": 65,
+        "signal": "greed"
+      },
+      {
+        "name": "Market Volatility",
+        "reading": 62,
+        "signal": "greed"
+      },
+      {
+        "name": "Safe-Haven Demand",
+        "reading": 85,
+        "signal": "greed"
+      },
+      {
+        "name": "Junk Bond Demand",
+        "reading": 35,
+        "signal": "fear"
+      }
+    ],
+    "sources": [
+      "https://www.cnn.com/markets/fear-and-greed",
+      "https://www.worldmonitor.app/tools/fear-and-greed-index/",
+      "https://feargreedmeter.com/fear-and-greed-index",
+      "https://whendomarketsopen.com/fear-and-greed-index",
+      "https://aktiencheck.de/en/artikel/angst-und-gier-index-heute-24-12-2026",
+      "https://alternative.me/crypto/fear-and-greed-index/",
+      "https://en.macromicro.me/charts/80897/CNN-Fear-and-Greed-Index",
+      "https://www.benzinga.com/markets/market-summary/26/12/64425944/dow-settles-above-50000-following-inflation-data-fear-greed-index-in-neutral-zone"
+    ]
+  },
+  "breadth": {
+    "asOf": "2026-12-24",
+    "metrics": [
+      {
+        "label": "S&P 500 stocks above 200-day MA",
+        "value": "60% (Dec 24 close) -- up from 58% Dec 22/23; the S&P 500 index itself also closed above its own 200-DMA (7,391) for the first time since Oct 29, corroborated across pro.thestreet.com, dailyforex.com and historyofmarket.com",
+        "signal": "bullish",
+        "pct": 60
+      },
+      {
+        "label": "S&P 500 stocks above 50-day MA",
+        "value": "55% (Dec 24 close, thetradingtools.substack/regimemacrocompass) -- sharp recovery from 40% on Dec 22 and just 28-34% in the Dec 15-21 window ('seven in ten below 50-day' as recently as Dec 21); the S&P 500 index closed above its own 50-DMA (7,406) simultaneously, the first time both MAs have been cleared together since Oct 29",
+        "signal": "bullish",
+        "pct": 55
+      },
+      {
+        "label": "S&P 500 advance-decline (Dec 24 close)",
+        "value": "438 advanced vs 60 declined -- the most gainers in a single S&P 500 session this year, confirmed across multiple independent sources. NYSE-wide, advancers led decliners by a 3.97-to-1 ratio",
+        "signal": "bullish",
+        "pct": null
+      },
+      {
+        "label": "52-week new highs minus new lows",
+        "value": "Dec 24: S&P 500 ~14 new highs vs 0 new lows; Nasdaq Composite ~47 highs vs 110 lows; NYSE ~74 highs vs 77 lows -- now matched identically across two independent search passes (upgraded confidence vs prior run). If accurate, the S&P 500 reading marks the first break in the mid-December streak of 70+ consecutive sessions with more 52-week lows than highs (a 10-year breadth warning per Benzinga, last confirmed intact through Dec 21), though the broader Nasdaq/NYSE universes still show more lows than highs",
+        "signal": "neutral",
+        "pct": null
+      },
+      {
+        "label": "McClellan Oscillator / Summation Index",
+        "value": "Two sources disagree on methodology/universe but agree directionally: thetrading.tools' by-index breakdown (carried from Dec 24, no newer per-universe cut found) shows NYSE-all Oscillator +51.5 (Summation -1,904), S&P 500 +89.5 (Summation -1,136), Nasdaq-100 +74.7 (Summation -636); McClellan Financial's own site (mcoscillator.com) shows a single composite Dec 23 reading of Oscillator +123.5 / Summation -218.2. Short-term momentum is strongly positive across every cut, but every Summation (intermediate-term) reading remains negative",
+        "signal": "neutral",
+        "pct": null
+      },
+      {
+        "label": "Advance-Decline line trend",
+        "value": "Confirmed broadening: Dec 24 was the most gainers in a single S&P 500 session this year (438 vs 60) and the index closed above both its 50-DMA and 200-DMA simultaneously for the first time since Oct 29 -- a genuine technical and breadth milestone together, though the McClellan Summation Index has not yet turned positive to confirm it at the intermediate-term horizon",
+        "signal": "bullish",
+        "pct": null
+      },
+      {
+        "label": "VIX / volatility backdrop",
+        "value": "14.82 on Dec 24 half-day close (-5.48%, confirmed price-spine figure) -- down sharply from 17.35 on Dec 22's chip-shock session and well below the Dec 15 correction spike of 25.40; volatility has round-tripped back to calm/complacent levels",
+        "signal": "bullish",
+        "pct": null
+      },
+      {
+        "label": "Sectors with majority of members above 200-DMA",
+        "value": "5-6 of 11 sectors (macromicro-sourced, date approximate mid-to-late Dec, direct fetch still blocked 403 -- unchanged vs the prior two runs, no newer sector cut found): Health Care 76.3%, Consumer Staples 63.6%, Information Technology 55.3%, Industrials 51.8%, Consumer Discretionary 51.1%, Communication Services ~50.0% (borderline) hold a majority; Real Estate 46.7%, Financials 40.8%, Energy 33.3%, Materials 29.2%, Utilities 16.7% remain below",
+        "signal": "neutral",
+        "pct": 47
+      }
+    ],
+    "note": "Re-verified Sun 27 Dec (no new session since Thu 24 Dec, so this is a re-check of the same picture, not a new reading): breadth confirmed the price action at the headline level on Dec 24 -- the S&P 500 closed above both its 50-DMA and 200-DMA simultaneously, on the year's broadest single session by advance-decline count (438 vs 60) and with VIX back to a calm 14.82. A direct re-fetch of historyofmarket.com this run re-confirms 60.0% of members above the 200-DMA 'as of 2026-12-24'. One added nuance: realinvestmentadvice.com frames Dec 24 as the *second* 200-DMA reclaim this month (an earlier Dec 1 attempt lasted only 3 sessions) -- a more fragile breakout history than 'clean first reclaim since Oct 29' alone suggests. This is still not an extreme/overheated reading -- %-above-200-DMA (60%) is only modestly above its long-run average, only 5-6 of 11 sectors show majority 200-DMA participation, and the slower-moving McClellan Summation Index remains negative on every cut (both sources, no newer cut found) -- the intermediate-term breadth deterioration from earlier in December has not yet been fully repaired even as the immediate technical picture turned strongly positive.",
+    "sources": [
+      "https://www.thetrading.tools/stocks-above-moving-average",
+      "https://www.thetrading.tools/mcclellan-oscillator",
+      "https://thetradingtools.substack.com/p/seven-in-ten-s-and-p-500-stocks-are",
+      "https://pro.thestreet.com/stock-market-today/2026-12-24",
+      "https://pro.thestreet.com/market-commentary/sp-500-clears-its-200-day-average-as-two-breadth-records-are-set",
+      "https://www.dailyforex.com/forex-news/2026/12/forex-today-24-december-2026/253134",
+      "https://historyofmarket.com/sp500/sp500-breadth/",
+      "https://regimemacrocompass.substack.com/p/oversoldoverbought-after-thursday",
+      "https://en.macromicro.me/charts/98990/sp500-sectors-200ma-breadth",
+      "https://www.benzinga.com/markets/market-summary/26/12/64193513/wall-streets-rally-is-hiding-an-ugly-reality-us-stocks-just-hit-a-10-year-market-breadth-warning",
+      "https://www.mcoscillator.com/market_breadth_data/",
+      "https://realinvestmentadvice.com/resources/blog/the-santa-rally-reclaims-the-200-day/"
+    ]
+  },
+  "flows": {
+    "asOf": "2026-12-27",
+    "period": "week ending Wed Dec 16, 2026 -- re-verified again on this Sun 27 Dec recheck as still the latest published BofA/EPFR Flow Show, LSEG Lipper and ICI release. All three sources independently confirm no newer weekly cut exists; a search result suggesting a fresh 'week of Dec 23 2026' US high-grade bond fund figure (-$4.34B, '10th straight week of redemptions') was traced to source (coinlive.com) and found to be published Dec 25, 2024 -- two years stale, not 2026 -- and was excluded, the same class of mis-dating error caught in prior runs with a different article. Next weekly releases expected early January 2027 given the holiday-shortened reporting cycle",
+    "narrative": "The week-ended-16-Dec flow data remains the latest available cut eleven days later, and the two main trackers still tell different headline stories: BofA/EPFR's Hartnett Flow Show shows a risk-on week (global equity funds +$72.5B, US equities +$50.8B, the 11th straight inflow week) and flagged a 'contrarian buy signal' after BofA's Global Breadth Rule found 91% of country equity indices oversold; BofA's private clients ($4.5T AUM) made their largest single-week stock purchase since September 2022 (+$27B). LSEG Lipper's parallel cut remains far more muted -- global equity funds only +$12.5B, with US-domiciled funds actually net -$8.1B -- while Europe stood out as the single strongest draw in either dataset (Lipper +$13.6B, the largest weekly European buy since Nov 18; EPFR a smaller but consistent 3rd-straight-week +$1.7B). Tech funds took in +$12.8B (EPFR, most in 8 weeks) and EM funds drew +$14.5B (EPFR, 'almost all of it to Asia'), though the EM figure still diverges sharply from Lipper's +$1.87B read. Both providers agree closely on one hard number: money-market/cash funds swung to their first outflow in roughly three weeks (-$97.4B EPFR, -$98.8B Lipper), consistent with cash being redeployed into the rally. ICI's own weekly long-term fund-flow release (23 Dec, same week-ended-16-Dec window) corroborates the broad outflow-from-funds picture -- domestic equity mutual funds -$31.78B and world equity funds -$20.50B, total long-term funds -$81.7B -- a reminder that ICI's narrower mutual-fund-only universe tells yet a third, more negative story than either EPFR or Lipper for the same week. With no newer cut found on this Dec 27 recheck either, holiday-week flow data remains genuinely thin/stale -- readers should not treat this as a current read on post-Christmas positioning.",
+    "regions": [
+      {
+        "region": "US Equities",
+        "direction": "mixed",
+        "amount": "+$50.8B (BofA/EPFR, 11th straight inflow week, largest in 5 weeks) vs -$8.1B (LSEG Lipper, domestic funds)",
+        "amountUSD": 50.8,
+        "note": "The two trackers disagree sharply on direction this week; EPFR's broader fund universe (incl. ETFs) shows strong buying while Lipper's narrower domestic-fund cut shows a modest outflow -- a reminder that single-week flow reads right after a violent swing are noisy and provider-dependent"
+      },
+      {
+        "region": "Europe/Intl DM",
+        "direction": "inflow",
+        "amount": "+$1.7B (BofA/EPFR, 3rd consecutive week) vs +$13.6B (LSEG Lipper, largest weekly European buy since Nov 18)",
+        "amountUSD": 13.6,
+        "note": "Europe was the standout destination in both datasets this week, even as US headlines focused on the S&P/Nasdaq rally and, more recently, the chip-export-driven selloff and its unwind"
+      },
+      {
+        "region": "EM",
+        "direction": "inflow",
+        "amount": "+$1.87B (LSEG Lipper, 10th inflow in 11 weeks) vs +$14.5B (BofA/EPFR, 'almost all of it to Asia')",
+        "amountUSD": 14.5,
+        "note": "The two providers' magnitudes remain unreconciled (EPFR's broader fund/ETF universe vs Lipper's narrower cut); both agree direction is positive"
+      },
+      {
+        "region": "China",
+        "direction": "unclear",
+        "amount": "not independently confirmed this week -- a Dec 26 recheck surfaced what looked like a fresh 'week ending Dec 24' figure (+$7B, 2nd week running) but tracing the source showed it was a mis-indexed article from Dec 26, 2025, not 2026, and was discarded",
+        "amountUSD": null,
+        "note": "No reliable single-week China figure could be confirmed for the week ended Dec 16; flagged unverified rather than guessed, unchanged from the prior two runs"
+      },
+      {
+        "region": "Japan",
+        "direction": "inflow",
+        "amount": "+$700M (BofA/EPFR; described as inflows 'resuming')",
+        "amountUSD": 0.7,
+        "note": "Small but notable reversal after recent Japan outflows flagged in an earlier week's data"
+      },
+      {
+        "region": "Money-market/Cash",
+        "direction": "outflow",
+        "amount": "-$97.4B (BofA/EPFR) / -$98.8B (LSEG Lipper)",
+        "amountUSD": -97.4,
+        "note": "First weekly outflow in about three weeks per Lipper; the two providers' figures are unusually close, making this the most reliable single data point in this release -- consistent with cash being deployed into the rally"
+      },
+      {
+        "region": "Bonds/Credit",
+        "direction": "mixed",
+        "amount": "+$0.9B aggregate (BofA/EPFR: IG -$3.7B 5th straight outflow week, HY -$1.6B, EM debt -$2B, Treasuries +$7.2B 2nd straight inflow week) vs -$2.22B (LSEG Lipper global bond funds, 6th consecutive outflow week)",
+        "amountUSD": -2.22,
+        "note": "Within fixed income, money rotated toward Treasuries/duration and away from investment-grade and high-yield credit -- a safety-seeking pattern inside bonds even as equities rallied"
+      },
+      {
+        "region": "Gold",
+        "direction": "outflow",
+        "amount": "-$0.6B (BofA/EPFR) / -$0.85B (LSEG Lipper)",
+        "amountUSD": -0.6,
+        "note": "The two trackers agree closely this week; a modest gold outflow consistent with the broader de-risking-from-havens move"
+      }
+    ],
+    "movements": [
+      {
+        "from": "Money-market/cash",
+        "to": "Risk assets broadly",
+        "amount": "-$97-99B cash outflow vs BofA/EPFR's +$72.5B global equity inflow",
+        "note": "The week's single biggest and most corroborated rotation -- cash funds lost their first week of inflows in ~3 weeks just as the market staged its VIX-collapse rally"
+      },
+      {
+        "from": "Investment-grade & high-yield credit",
+        "to": "US Treasuries",
+        "amount": "-$3.7B IG, -$1.6B HY vs +$7.2B Treasuries (BofA/EPFR)",
+        "note": "A safety-within-bonds rotation toward duration even as risk assets rallied elsewhere"
+      },
+      {
+        "from": "n/a -- provider divergence, not a real rotation",
+        "to": "n/a",
+        "amount": "EPFR +$50.8B vs Lipper -$8.1B for the same US equity-fund universe/week",
+        "note": "The two trackers' headline US figures point in opposite directions; this is a data-quality/methodology divergence rather than a genuine flow signal and should be read with caution"
+      },
+      {
+        "from": "US-focused narrative",
+        "to": "Europe",
+        "amount": "Europe's +$13.6B (Lipper) was the single largest regional draw in either dataset",
+        "note": "Europe kept extending its multi-week inflow streak even as market attention stayed fixed on the US rally and, that week, the chip-export selloff"
+      },
+      {
+        "from": "Broad market",
+        "to": "Tech / EM Asia",
+        "amount": "Tech funds +$12.8B (8-week high) and EM funds +$14.5B ('almost all to Asia') per EPFR",
+        "note": "Both figures are corroborated across the EPFR-sourced commentary, though the EM figure still conflicts with Lipper's smaller +$1.87B read"
+      }
+    ],
+    "sources": [
+      "https://longbridge.com/en/news/309157989",
+      "https://in.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5765116",
+      "https://www.aol.com/articles/european-funds-lead-weekly-inflows-100623000.html",
+      "https://www.newsquawk.com/headlines/bofa-weekly-flow-data-shows-usd-562bln-into-stocks-usd-154bln-into-bonds-usd-34bln-into-cash-usd-05bln-out-of-crypto-usd-17bln-out-of-gold",
+      "https://www.roic.ai/news/bofas-global-breadth-rule-triggers-contrarian-buy-signal-as-91-of-equity-indexes-oversold-12-18-2026",
+      "https://piqmarkets.com/story/global-equity-funds-draw-17-14b-weekly-inflow-led-by-europe",
+      "https://www.benzinga.com/etfs/emerging-market-etfs/26/12/64359227/global-equity-fund-flows-reveal-a-shift-investors-are-looking-beyond-us-stocks",
+      "https://uk.finance.yahoo.com/news/european-funds-lead-weekly-inflows-100623395.html",
+      "https://www.ici.org/research/stats/flows",
+      "https://isimarkets.com/publications/a-christmas-with-chinese-characteristics/",
+      "https://www.coinlive.com/news-flash/1185688"
+    ]
+  }
+}
