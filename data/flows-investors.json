@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "note": "Sat 26 Dec 2026 ~morning SGT refresh (Boxing Day -- SGX, HKEX, KRX fully closed, and 26 Dec is also a Saturday so all Asian markets would be shut regardless; Japan TSE traded a normal session on Fri 25 Dec since Christmas is not a JP holiday, but its weekly print is not due yet). Only China got a genuine data refresh this run: the 24 Dec margin-balance print that the prior (25 Dec) run flagged as unverified has now been confirmed by two independently-dated 26 Dec sources, and a circulating ~CNY2.52-2.55 trillion figure attributed to '25/26 Dec' was investigated and rejected as 2025-dated data recycled under the same calendar date (same contamination pattern as the prior run's rejected 'record high' headline). Every other market is carried forward unchanged and re-confirmed as genuinely stale rather than silently reused: Japan (JPX weekly, week-of-21-25-Dec not due until ~30-31 Dec), Korea (KRX closed 25 Dec for Christmas, closed 26-27 Dec weekend, next session Mon 28 Dec), Hong Kong (HKEX/Stock Connect closed 25-27 Dec -- Boxing Day 26 Dec falls on a Saturday so closed twice over, reopens Mon 28 Dec), Singapore (SGX Research weekly split still week-to-15-Dec, next cut ~28-29 Dec; S-REIT daily proxy still 21 Dec, no newer daily print found despite SG trading 22-24 Dec), and the US (ICI/Lipper/EPFR weekly cuts still week-ended-16-Dec, next due ~30 Dec/early Jan; Goldman Prime Brokerage still COB 17 Dec -- new conflicting 'late December' leverage figures surfaced in a different, higher-percentage series the file does not track, flagged not adopted; FINRA margin debt still Sep-Nov 2026).",
+  "updated": "2026-12-27",
+  "note": "Sun 27 Dec 2026 ~07:00 SGT refresh. No market produced a genuinely new print this run: every Asian market in scope (JP/KR/HK/CN/SG) remains shut over the weekend with the next reopen Mon 28 Dec, and the US is likewise weekend-closed with its weekly fund-flow surveys not due until ~30 Dec/early Jan. All six markets are carried forward unchanged from the 26 Dec run, each re-verified rather than silently reused: Japan (JPX weekly, week-of-21-25-Dec cut not due until ~30-31 Dec), Korea (KRX closed since 24 Dec -- Christmas 25 Dec, weekend 26-27 Dec -- next session Mon 28 Dec), Hong Kong (HKEX/Stock Connect closed since the 24 Dec half-day -- Christmas, Boxing Day-on-Saturday, Sunday -- reopens Mon 28 Dec), China A-shares (re-checked via a live margin-balance tracker, baifenwei.com, which still shows 24 Dec 2026 as its latest trading day with figures matching this file's existing 24-Dec entry -- confirming no verified 25/26-Dec print exists anywhere yet despite SSE/SZSE having traded a normal full session on 25 Dec; a circulating '25,205.48yi/25,433.30yi' figure attributed to '25/26 Dec 2026' was investigated and rejected as 2025-dated data (nbd.com.cn, dated 2025-12-26) recycled under the same calendar date -- the same contamination pattern rejected in the two prior runs), Singapore (SGX Research weekly institutional/retail split still week-to-15-Dec, next cut ~28-29 Dec; S-REIT daily proxy still 21 Dec -- thefinance.sg's '23 Dec' S-REIT page was checked and contains only valuation/NAV data, no fund-flow figures, so it does not supersede the 21-Dec flow print; separately, a circulating '+S$53.8m institutional / -S$66.5m retail' figure that AI search synthesis attributed to 'week ended 22 Dec 2026' was traced to its original source and found to actually be SGX flow data for the week of 5 Jan 2026 -- a different, much older period mislabelled by date-recycling; rejected), and the US (ICI/Lipper/EPFR weekly cuts still week-ended-16-Dec, next due ~30 Dec/early Jan; Goldman Prime Brokerage still COB 17 Dec; FINRA margin debt still Sep-Nov 2026).",
   "markets": [
     {
       "market": "Japan (TSE)",
@@ -65,7 +65,7 @@
         "https://kabugraph.com/markets/jp/investor-trading"
       ],
       "dataGaps": [
-        "Week of 21-25 Dec 2026 not due until ~30-31 Dec 2026 per JPX's own publication-lag rule -- re-checked Sat 26 Dec, correctly still not restamped.",
+        "Week of 21-25 Dec 2026 not due until ~30-31 Dec 2026 per JPX's own publication-lag rule -- re-checked Sun 27 Dec, correctly still not restamped.",
         "Investment trusts figure (+22.0bn) is single-sourced (kabugraph.com only), lower confidence than the other four categories which corroborate across multiple outlets.",
         "JPX publishes a year-end/New Year publication-schedule notice that may adjust some holiday-period dates; could not confirm it changes the 21-25 Dec week's due date specifically."
       ]
@@ -115,7 +115,7 @@
       ],
       "dataGaps": [
         "24 Dec institutional-buy figure shows the same kind of cross-outlet magnitude spread (1.5tn-2.5tn KRW) already flagged for 22 Dec; direction agrees, exact magnitude does not -- KRX's own portal could not be fetched directly to resolve the official final tally.",
-        "Confirmed KRX closed 25 Dec (Christmas) through 27 Dec (weekend); no session has occurred since 24 Dec as of this run (Sat 26 Dec) -- next print will be for Mon 28 Dec."
+        "Confirmed KRX closed 25 Dec (Christmas) through 27 Dec (weekend); no session has occurred since 24 Dec as of this run (re-checked Sun 27 Dec) -- next print will be for Mon 28 Dec."
       ]
     },
     {
@@ -167,7 +167,7 @@
         "HKEX/SFC publish no official retail-vs-institutional breakdown; Southbound data only captures mainland-to-HK flow.",
         "Northbound disclosure remains restricted since 13 May 2026 to an intraday quota-sufficiency signal only.",
         "HKEX and Stock Connect confirmed fully closed 25-27 Dec 2026 (Christmas, Boxing Day-on-Saturday, and Sunday); next print will be for Mon 28 Dec.",
-        "Re-checked Sat 26 Dec: no new session has occurred since 24 Dec, as expected -- carried forward honestly rather than restamped."
+        "Re-checked Sat 26 Dec and again Sun 27 Dec: no new session has occurred since 24 Dec, as expected -- carried forward honestly rather than restamped."
       ]
     },
     {
@@ -202,12 +202,14 @@
         "http://stock.10jqka.com.cn/20261225/c683259311.shtml",
         "https://finance.eastmoney.com/a/202612253964193732.html",
         "https://k.sina.cn/article_5044281310_12ca99fde02002miip.html",
-        "https://k.sina.cn/article_2868676035_aafc85c3020020o8s.html"
+        "https://k.sina.cn/article_2868676035_aafc85c3020020o8s.html",
+        "https://baifenwei.com/indicator/margin-financing/"
       ],
       "dataGaps": [
         "No official retail-vs-institutional A-share trading split exists.",
         "December's new-account-openings print is not due until roughly 5-7 Jan 2027.",
-        "No verified margin-balance print exists for 25 or 26 Dec as of this run; circulating 'CNY2.52-2.55 trillion' headlines attributed to those dates were traced to a 2025-12-26-dated source (nbd.com.cn) and excluded as recycled prior-year data under the same calendar date -- to be rechecked once markets reopen and a reliable 2026-dated confirmation surfaces."
+        "No verified margin-balance print exists for 25 or 26 Dec as of this run; circulating 'CNY2.52-2.55 trillion' headlines attributed to those dates were traced to a 2025-12-26-dated source (nbd.com.cn) and excluded as recycled prior-year data under the same calendar date -- to be rechecked once markets reopen and a reliable 2026-dated confirmation surfaces.",
+        "Re-checked Sun 27 Dec via baifenwei.com's live margin-balance percentile tracker, which still shows 2026-12-24 as its latest trading day (two-way balance CNY2,213.744bn, financing-only CNY2,184.553bn -- consistent with this file's existing 24-Dec figures), independently confirming no 25/26-Dec print has been incorporated anywhere reliable yet despite SSE/SZSE having traded normally on 25 Dec."
       ]
     },
     {
@@ -283,7 +285,8 @@
         "No single comprehensive official weekly report covers every counter -- the retail/institutional classification is a broker-code/trade-size heuristic.",
         "Banks-sector institutional/retail sub-split remains stuck at two weeks ended 27 Nov 2026 despite another dedicated search this run.",
         "Overall institutional/retail weekly split remains stuck at week-to-15-Dec; the week-to-22-Dec cut is not expected until the Mon/Tue after that week closes (i.e. ~28-29 Dec), so it was correctly not restamped this run.",
-        "S-REIT daily proxy remains stuck at 21 Dec despite SG trading normally on 22-24 Dec; no newer daily cut was located this run -- to be rechecked next run."
+        "S-REIT daily proxy remains stuck at 21 Dec despite SG trading normally on 22-24 Dec; no newer daily cut was located this run -- to be rechecked next run.",
+        "Re-checked Sun 27 Dec: thefinance.sg's '23 Dec 2026' S-REIT page was fetched directly and confirmed to contain only unit prices/NAV/yield/leverage data, no net fund-flow figures, so it cannot supersede the 21-Dec flow print. Separately, a circulating '+S$53.8m institutional / -S$66.5m retail' figure that appeared in search results attributed to 'week ended 22 Dec 2026' was traced to its original source and found to actually describe the week of 5 Jan 2026 (a different, much older period) -- rejected as date-mislabelled recycled data, same contamination pattern as the China margin-balance headline."
       ]
     },
     {
@@ -391,7 +394,8 @@
         "The COB 17 Dec Goldman Prime Brokerage figure is sourced from a secondary newsletter relay of GS's (client-only) prime brokerage note, not a primary document -- treat as directionally reliable but not an exact GS-published figure.",
         "Multiple distinct 'Goldman prime brokerage net leverage' series are circulating in the market this month at very different levels (47.6% vs 71.1-71.4%/49.7%/45.0%) -- almost certainly different samples/methodologies; this file consistently tracks the fundamental long/short US sample series (47.x%/19x-200x% gross) for continuity with prior runs, and did not adopt any of the newer-but-different-series figures found this run.",
         "No BofA/EPFR, Lipper, or ICI weekly cut newer than week-ended-16-Dec exists; next cuts expected ~30 Dec/early Jan 2027.",
-        "Vanda Research's 22 Dec synthesis remains the newest data found for that proxy; no daily/weekly reading dated after 22 Dec was located this run either."
+        "Vanda Research's 22 Dec synthesis remains the newest data found for that proxy; no daily/weekly reading dated after 22 Dec was located this run either.",
+        "Re-checked Sun 27 Dec: US markets remain weekend-closed and no weekly fund-flow survey (Lipper/EPFR/ICI) has cut since week-ended-16-Dec; carried forward honestly rather than restamped."
       ]
     }
   ]
