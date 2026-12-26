@@ -190,8 +190,16 @@ function makeCtx(fx, sb) {
 // ── runner ─────────────────────────────────────────────────────────────────
 async function main() {
   if (!fs.existsSync(FIXTURES)) die('fixtures/ directory missing');
-  const fixtures = fs.readdirSync(FIXTURES).filter(f => /^\d\d-.*\.js$/.test(f)).sort().map(f => {
-    const m = require(path.join(FIXTURES, f));
+  // An overlay's fixtures/ replaces or adds to the repo's. Until 26 Dec 2026 only its scripts were used, so
+  // a proposed change was judged by the OLD tests: its new checks never ran and a deleted one went unseen.
+  // Compiled under the repo path so __dirname, and the stored pages beside it, still resolve.
+  const ovDir = OVERLAY && fs.existsSync(path.join(OVERLAY, 'fixtures')) ? path.join(OVERLAY, 'fixtures') : null;
+  const ovHas = f => ovDir && fs.existsSync(path.join(ovDir, f));
+  const load = f => { const p = path.join(FIXTURES, f); if (!ovHas(f)) return require(p);
+    const M = require('module'), m = new M(p, module); m.filename = p; m.paths = M._nodeModulePaths(FIXTURES); m._compile(fs.readFileSync(path.join(ovDir, f), 'utf8'), p); return m.exports; };
+  const names = [...new Set([...fs.readdirSync(FIXTURES), ...(ovDir ? fs.readdirSync(ovDir) : [])])];
+  const fixtures = names.filter(f => /^\d\d-.*\.js$/.test(f)).sort().map(f => {
+    const m = load(f);
     if (!m.name || typeof m.run !== 'function') die(`fixtures/${f}: module needs { name, run(ctx) }`);
     if (m.name !== f.replace(/\.js$/, '')) die(`fixtures/${f}: name "${m.name}" must equal the file name`);
     return m;
