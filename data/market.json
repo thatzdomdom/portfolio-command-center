@@ -1,229 +1,121 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "fearGreed": {
-    "value": 52,
+    "value": 45,
     "rating": "Neutral",
-    "asOf": "2026-12-28",
-    "prevClose": 54,
+    "asOf": "2026-12-30",
+    "prevClose": 52,
     "prev1w": 49,
     "prev1m": 13,
     "prev1y": 58,
-    "cryptoValue": 13,
+    "cryptoValue": 10,
     "cryptoRating": "Extreme Fear",
     "components": [
-      {
-        "name": "Market Momentum",
-        "reading": 18,
-        "signal": "fear"
-      },
-      {
-        "name": "Stock Price Strength",
-        "reading": 52,
-        "signal": "neutral"
-      },
-      {
-        "name": "Stock Price Breadth",
-        "reading": 63,
-        "signal": "greed"
-      },
-      {
-        "name": "Put/Call Options",
-        "reading": 98,
-        "signal": "greed"
-      },
-      {
-        "name": "Market Volatility",
-        "reading": 50,
-        "signal": "neutral"
-      },
-      {
-        "name": "Safe-Haven Demand",
-        "reading": 83,
-        "signal": "greed"
-      },
-      {
-        "name": "Junk Bond Demand",
-        "reading": 15,
-        "signal": "fear"
-      }
+      { "name": "Market Momentum", "reading": 18, "signal": "fear" },
+      { "name": "Stock Price Strength", "reading": 52, "signal": "neutral" },
+      { "name": "Stock Price Breadth", "reading": 63, "signal": "greed" },
+      { "name": "Put/Call Options", "reading": 98, "signal": "greed" },
+      { "name": "Market Volatility", "reading": 50, "signal": "neutral" },
+      { "name": "Safe-Haven Demand", "reading": 83, "signal": "greed" },
+      { "name": "Junk Bond Demand", "reading": 15, "signal": "fear" }
     ],
     "sources": [
       "https://www.cnn.com/markets/fear-and-greed",
       "https://www.worldmonitor.app/tools/fear-and-greed-index/",
       "https://feargreedmeter.com/fear-and-greed-index",
-      "https://whendomarketsopen.com/fear-and-greed-index",
-      "https://www.stockstobuynow.ai/fear-and-greed-index/",
-      "https://aktiencheck.de/en/artikel/angst-und-gier-index-heute-25-12-2026",
       "https://alternative.me/crypto/fear-and-greed-index/",
-      "https://www.benzinga.com/markets/market-summary/26/12/64443793/dow-jumps-over-400-points-investor-sentiment-improves-fear-greed-index-remains-in-neutral-zone"
+      "https://financefeeds.com/crypto-fear-and-greed-index-lingers/"
     ]
   },
   "breadth": {
-    "asOf": "2026-12-28",
+    "asOf": "2026-12-30",
     "metrics": [
       {
         "label": "S&P 500 stocks above 200-day MA",
-        "value": "~58-60% (Dec 24 close cut: historyofmarket.com 60.0%, thetrading.tools 58.3% -- both still the latest per-constituent cut found; no newer figure surfaced for the modestly negative Dec 28 session, index itself held 0.5% above its own 200-DMA at 7,395)",
-        "signal": "bullish",
-        "pct": 59
+        "value": "~57-60% (conflicting Dec 29 cuts across trackers: 59.6% vs 56.85%; no single clean Dec 30 per-constituent figure confirmed -- approximate). The index's own 50-DMA crossed below its 200-DMA on Dec 29-30 (a confirmed 'death cross', first since April 2025), a near-term bearish technical signal even though a majority of constituents still sit above their 200-DMA",
+        "signal": "neutral",
+        "pct": 58
       },
       {
         "label": "S&P 500 stocks above 50-day MA",
-        "value": "~52-55% (Dec 24 close cut: thetrading.tools 52.3%; no newer per-constituent figure found for Dec 28, index itself held 0.3% above its own 50-DMA at 7,399)",
-        "signal": "bullish",
-        "pct": 53
+        "value": "No fresh per-constituent cut found for Dec 29/30; estimated lower (~40-45%) given three straight down sessions, VIX's +8% jump on Dec 30, and the confirmed death cross -- approximation, not a sourced figure",
+        "signal": "bearish",
+        "pct": 42
       },
       {
-        "label": "NYSE / S&P 500 advance-decline",
-        "value": "Dec 28 close: 245 advanced vs 252 declined on the S&P 500 -- a near-even, mildly negative day that snapped a 7-session streak of 300+ single-day gainers (the longest such streak in data back to 1996), as mega-cap tech weakness (new China AI-chip export curbs) outweighed broad stability (equal-weight S&P 500 roughly flat on the day)",
-        "signal": "neutral",
+        "label": "NYSE advance-decline",
+        "value": "Dec 30 close: NYSE decliners outnumbered advancers roughly 3.4-to-1 (~14.2% of stocks up vs ~84.2% down), a third straight down session into year-end as fresh China AI-chip curb and trade-friction headlines weighed on risk appetite",
+        "signal": "bearish",
         "pct": null
       },
       {
         "label": "52-week new highs minus new lows",
-        "value": "Carried from the last confirmed cut, Dec 24: S&P 500 ~14 new highs vs 0 new lows; Nasdaq Composite ~47 highs vs 110 lows; NYSE ~74 highs vs 77 lows. No independently-dated Dec 28 cut could be confirmed -- search results recycled the identical Dec 24 figures, so this is flagged stale rather than treated as a fresh Dec 28 reading",
+        "value": "Dec 30: S&P 500 ~12 new highs vs 1 new low; Nasdaq Composite ~51 new highs vs 218 new lows -- a notable skew toward new lows on the Nasdaq even as the S&P itself stays narrowly positive on this metric",
         "signal": "neutral",
         "pct": null
       },
       {
         "label": "McClellan Oscillator / Summation Index",
-        "value": "No newer cut than Dec 24 found (mcoscillator.com still blocks direct fetch with no newer composite than its own Dec 23 reading of Oscillator +123.5 / Summation -218.2). Per-universe breakdown as of Dec 24 (thetrading.tools): All US Stocks Oscillator +51.5 / Summation -1,904; S&P 500 +89.5 / -1,136; Nasdaq-100 +74.7 / -636. Short-term breadth momentum positive across every cut, but every Summation (intermediate-term) reading still negative",
+        "value": "Dec 29: Oscillator +27.57 / Summation -1,838 -- short-term breadth momentum cooled sharply from the Dec 24 cut (+123.5 / -218.2); the large jump in the Summation reading may partly reflect a methodology/recalculation difference on the source site rather than a clean one-week trend break, flagged for cross-check",
         "signal": "neutral",
         "pct": null
       },
       {
         "label": "Advance-Decline line trend",
-        "value": "Cooled slightly from Dec 24's record-breadth session (438 vs 60 advancers, broadest single S&P 500 session of the year) into a near-even, mildly negative Dec 28 (245 vs 252) that ended the 7-day 300+-advancer streak -- the broadening move has paused rather than reversed, with the index still holding above both its 50- and 200-DMA",
-        "signal": "neutral",
+        "value": "Breadth deteriorated over three straight down sessions (Dec 26-30), culminating in a confirmed S&P 500 and Dow 'death cross' (50-DMA below 200-DMA) on Dec 29-30 -- first since April 2025 -- after Dec 24's record-breadth session; roughly 43% of individual S&P 500 members had already flagged their own death crosses by year-end per the same coverage",
+        "signal": "bearish",
         "pct": null
       },
       {
         "label": "VIX / volatility backdrop",
-        "value": "15.43-15.44 on Dec 28 close (+4.1% vs Dec 24's 14.82 half-day close; intraday spike to ~17.1-17.3 pre-market/early session on fresh China AI-chip export-curb headlines before fading back to a calm close)",
-        "signal": "bullish",
+        "value": "16.82 on Dec 30 close, +8.17% on the day (vs 15.55 at Dec 29 close) -- the clearest, best-sourced fresh signal of rising risk aversion into year-end, on China AI-chip export-curb and trade-friction headlines",
+        "signal": "bearish",
         "pct": null
       },
       {
         "label": "Sectors with majority of members above 200-DMA",
-        "value": "7 of 11 S&P 500 sectors now trade with a majority of members above their 200-DMA per a Dec 28-dated Lance Roberts/RIA breadth update (up from the 5-6/11 read carried in prior runs; macromicro's per-sector breakdown -- Health Care 76.3%, Consumer Staples 63.6%, Information Technology 55.3%, Industrials 51.8%, Consumer Discretionary 51.1%, Communication Services ~50.0% -- remains the most granular per-sector cut available, direct macromicro fetch still 403-blocked)",
+        "value": "Carried forward from Dec 28: 7 of 11 S&P 500 sectors traded with a majority of members above their 200-DMA (Health Care, Consumer Staples, Information Technology, Industrials, Consumer Discretionary, Communication Services). No fresher per-sector cut found this run -- stale, not re-verified for Dec 29/30",
         "signal": "bullish",
         "pct": 64
       }
     ],
-    "note": "Breadth cooled modestly from Dec 24's record-breadth session into a near-even, mildly negative Dec 28 (245 vs 252 advancers, ending a 7-day 300+-gainer streak) on fresh China AI-chip export-curb headlines, but the underlying picture remains broad rather than narrow: a majority of S&P 500 members sit above both key moving averages, 7 of 11 sectors confirm participation, and VIX stayed calm (~15.4) even after an intraday spike -- though the McClellan Summation Index's continued negative reading on every cut shows intermediate-term breadth has not fully caught up to the immediate technical strength.",
+    "note": "Breadth turned clearly more cautious into year-end: three straight down sessions (Dec 26-30) produced a confirmed S&P 500/Dow death cross (first since April 2025) and an 8%+ VIX jump to 16.82 on Dec 30, while short-term McClellan momentum cooled from its Dec 24 reading. A majority of constituents still sit above long-term averages and sector participation (carried from Dec 28) remains wide, but the technical deterioration (death cross, rising new-lows on Nasdaq, rising VIX) is the dominant fresh signal this run.",
     "sources": [
-      "https://www.thetrading.tools/stocks-above-moving-average",
+      "https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/",
+      "https://www.tradingkey.com/analysis/stocks/us-stocks/262365148-sp-500-death-cross-lands-under-7430-hours-before-fed-minutes-spx-50-day-200-day-first-since-april-2025-7368-support-december-30-2026-tradingkey",
+      "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-wednesday-8-17-prozent-higher-at-16-82-as-stocks-weaken/70712943",
       "https://www.thetrading.tools/mcclellan-oscillator",
-      "https://pro.thestreet.com/stock-market-today/2026-12-28",
-      "https://lanceroberts.substack.com/p/daily-market-trading-update-december-598",
-      "https://realinvestmentadvice.com/resources/blog/the-santa-rally-reclaims-the-200-day/",
-      "https://historyofmarket.com/sp500/sp500-breadth/",
-      "https://krmg.com/2026/12/28/how-major-us-stock-indexes-fared-monday-12-28-2026/",
-      "https://en.macromicro.me/charts/98990/sp500-sectors-200ma-breadth",
-      "https://www.mcoscillator.com/market_breadth_data/",
-      "https://www.benzinga.com/markets/market-summary/26/12/64193513/wall-streets-rally-is-hiding-an-ugly-reality-us-stocks-just-hit-a-10-year-market-breadth-warning"
+      "https://www.thetrading.tools/stocks-above-moving-average",
+      "https://www.marketinout.com/market-breadth/above-sma-200",
+      "https://en.macromicro.me/charts/98990/sp500-sectors-200ma-breadth"
     ]
   },
   "flows": {
-    "asOf": "2026-12-28",
-    "period": "week ending Wed 23 Dec 2026 (LSEG Lipper -- the freshest cut available, reported by Reuters on 28 Dec); BofA/EPFR's Hartnett Flow Show has NOT updated beyond the week ended 16 Dec 2026 -- confirmed via thedarksideoftheboom.substack.com that Hartnett's 'Quiz Show' edition (published 20 Dec) was explicitly his final Flow Show of 2026, so EPFR/BofA figures below are a week stale relative to Lipper's. Next EPFR/BofA cut expected early January 2027",
-    "narrative": "LSEG Lipper's week-ended-23-Dec cut shows the biggest weekly equity-fund haul in five weeks: global equity funds +$54.39B, led by the US (+$34.45B, largest since Nov 18) and Europe (+$8.55B), even as money-market funds logged a second straight weekly outflow (-$46.53B) and bond funds extended a seventh consecutive weekly outflow (-$7.34B) with money rotating toward government bonds (+$2.52B) and away from investment-grade/high-yield/short-duration credit. EM equities (-$1.86B) and EM debt (-$1.79B, 9th straight outflow week) both turned negative this week, a reversal from the strong EM-inflow narrative in EPFR's prior (week-ended-16-Dec) data, while gold rebounded (+$1.7B) and sector/thematic funds saw their largest outflow in four weeks (-$9.36B, led by tech, healthcare and financials) even as broad regional funds drew strongly. BofA/EPFR's own figures remain frozen at the week-ended-16-Dec cut (global equities +$72.5B, US +$50.8B, cash -$97.4B, Hartnett's 11th straight equity inflow week) since Hartnett's final 2026 Flow Show did not extend into the most recent week -- the two trackers are now a full week apart in coverage, a reminder to read any cross-provider comparison below with that gap in mind.",
+    "asOf": "2026-12-30",
+    "period": "week ending Wed 23 Dec 2026 (LSEG Lipper, published 28 Dec) -- still the freshest global equity fund-flow cut as of this run; re-checked 31 Dec, no newer Lipper release found. BofA/EPFR's Hartnett Flow Show remains frozen at the week ended 16 Dec 2026 (its explicitly final 2026 edition, scheduled pause, resuming ~7 Jan 2027). ICI's weekly long-term mutual-fund flow series is also still at week ended 16 Dec 2026",
+    "narrative": "No newer Lipper, EPFR or ICI long-term fund-flow cut has been published since the week-ended-23-Dec data already on file: global equity funds +$54.39B (US +$34.45B, Europe +$8.55B), money-market -$46.53B, bonds -$7.34B, gold +$1.7B, EM equity -$1.86B. One adjacent, newer data point surfaced: ICI's weekly US money-market-FUND-ASSET series (balances, not net flow) showed total MMF assets rising +$59.91B to $7.73T in the week ended 30 Dec 2026, with December's monthly MMF inflow ($156.81B) running well above November's ($93.16B) -- cash continues to build in MMFs in absolute asset terms even where the narrower weekly outflow figure suggested redeployment into equities.",
     "regions": [
-      {
-        "region": "US Equities",
-        "direction": "inflow",
-        "amount": "+$34.45B (LSEG Lipper, wk end 23 Dec, largest since Nov 18) vs +$50.8B (BofA/EPFR, wk end 16 Dec, now a week stale)",
-        "amountUSD": 34.45,
-        "note": "Lipper's freshest cut confirms the rally kept drawing buyers into year-end even after the China chip-curb headlines on Dec 28 itself; EPFR has not yet published a figure for the more recent week"
-      },
-      {
-        "region": "Europe/Intl DM",
-        "direction": "inflow",
-        "amount": "+$8.55B (LSEG Lipper, wk end 23 Dec) vs +$1.7B (BofA/EPFR, wk end 16 Dec, 3rd consecutive week)",
-        "amountUSD": 8.55,
-        "note": "Europe remained a consistent draw across both the newer Lipper cut and the older EPFR one, extending the multi-week European inflow trend flagged in prior runs"
-      },
-      {
-        "region": "EM",
-        "direction": "outflow",
-        "amount": "-$1.86B equity / -$1.79B debt (LSEG Lipper, wk end 23 Dec, 9th straight EM-debt outflow week) vs +$14.5B equity (BofA/EPFR, wk end 16 Dec, 'almost all to Asia')",
-        "amountUSD": -1.86,
-        "note": "A reversal from the prior week's strong EPFR-reported EM equity inflow -- the freshest data shows EM funds losing favor as DM (US/Europe) absorbed the week's new buying"
-      },
-      {
-        "region": "China",
-        "direction": "unclear",
-        "amount": "not independently confirmed for the week ended 23 Dec; Hong Kong Stock Connect southbound flows showed a modest net outflow in the preceding Dec 16-21 window (~-HK$100M overall, -HK$3.2B via Connect specifically)",
-        "amountUSD": null,
-        "note": "No standalone single-week China equity-fund figure could be confirmed from either Lipper or EPFR for this period; flagged unverified rather than guessed, consistent with prior runs"
-      },
-      {
-        "region": "Japan",
-        "direction": "unclear",
-        "amount": "no standalone Lipper figure for wk end 23 Dec (folded into the broader 'Asian equity funds +$1.07B' line); BofA/EPFR's last standalone Japan read (wk end 16 Dec) was a small +$700M, described as inflows 'resuming'",
-        "amountUSD": null,
-        "note": "Japan-specific breakdown not separately reported in the freshest (Lipper) release; carried context only, not a current-week figure"
-      },
-      {
-        "region": "Money-market/Cash",
-        "direction": "outflow",
-        "amount": "-$46.53B (LSEG Lipper, wk end 23 Dec, 2nd consecutive outflow week) vs -$97.4B (BofA/EPFR, wk end 16 Dec)",
-        "amountUSD": -46.53,
-        "note": "Cash continued leaving money-market funds for a second straight week per the freshest data, consistent with ongoing redeployment into the equity rally, albeit at a smaller scale than the prior week's EPFR-reported outflow"
-      },
-      {
-        "region": "Bonds/Credit",
-        "direction": "outflow",
-        "amount": "-$7.34B aggregate (LSEG Lipper, wk end 23 Dec, 7th straight outflow week: -$3.62B medium-term USD, -$1.96B short-term USD, -$1.07B high-yield, +$2.52B government) vs +$0.9B (BofA/EPFR, wk end 16 Dec)",
-        "amountUSD": -7.34,
-        "note": "Within fixed income, the freshest data shows a continued safety-within-bonds rotation toward government/duration and away from corporate credit, extending the pattern flagged in the prior EPFR-based week"
-      },
-      {
-        "region": "Gold",
-        "direction": "inflow",
-        "amount": "+$1.7B (LSEG Lipper, wk end 23 Dec, reversing the prior week's -$854M outflow) vs -$0.6B (BofA/EPFR, wk end 16 Dec)",
-        "amountUSD": 1.7,
-        "note": "Gold flows turned positive again in the freshest cut even as risk assets rallied, a mild hedging signal alongside the broader equity buying"
-      }
+      { "region": "US Equities", "direction": "inflow", "amount": "+$34.45B (LSEG Lipper, wk end 23 Dec, largest since Nov 18); no newer weekly cut published as of 31 Dec", "amountUSD": 34.45, "note": "Unchanged since last run" },
+      { "region": "Europe/Intl DM", "direction": "inflow", "amount": "+$8.55B (LSEG Lipper, wk end 23 Dec); no newer cut published", "amountUSD": 8.55, "note": "Unchanged since last run" },
+      { "region": "EM", "direction": "outflow", "amount": "-$1.86B equity / -$1.79B debt (LSEG Lipper, wk end 23 Dec); no newer cut published", "amountUSD": -1.86, "note": "Unchanged since last run" },
+      { "region": "China", "direction": "unclear", "amount": "no standalone weekly China equity-fund figure confirmed for any week newer than 23 Dec", "amountUSD": null, "note": "See data/flows-investors.json for Southbound/margin-balance proxies, which did refresh this run" },
+      { "region": "Japan", "direction": "unclear", "amount": "no standalone Lipper figure newer than the 'Asian equity funds +$1.07B' wk-end-23-Dec line; BofA/EPFR's last standalone Japan read (wk end 16 Dec) was +$700M", "amountUSD": null, "note": "Unchanged since last run" },
+      { "region": "Money-market/Cash", "direction": "outflow", "amount": "-$46.53B (LSEG Lipper, wk end 23 Dec); separately, ICI's weekly MMF-asset series (different metric) showed total assets +$59.91B to $7.73T in the week ended 30 Dec", "amountUSD": -46.53, "note": "The Lipper cash-fund-flow figure itself has not refreshed; the newer ICI figure is balances, not net cross-fund flow" },
+      { "region": "Bonds/Credit", "direction": "outflow", "amount": "-$7.34B aggregate (LSEG Lipper, wk end 23 Dec); no newer cut published", "amountUSD": -7.34, "note": "Unchanged since last run" },
+      { "region": "Gold", "direction": "inflow", "amount": "+$1.7B (LSEG Lipper, wk end 23 Dec); no newer cut published", "amountUSD": 1.7, "note": "Unchanged since last run" }
     ],
     "movements": [
-      {
-        "from": "Money-market/cash",
-        "to": "Equity funds broadly",
-        "amount": "-$46.53B cash outflow vs +$54.39B global equity inflow (LSEG Lipper, wk end 23 Dec)",
-        "note": "The week's single biggest and most corroborated rotation -- cash funds lost ground for a second straight week just as equity funds posted their best week in five"
-      },
-      {
-        "from": "Investment-grade, high-yield and short-duration credit",
-        "to": "Government bonds",
-        "amount": "-$3.62B medium-term USD, -$1.96B short-term USD, -$1.07B high-yield vs +$2.52B government bonds (LSEG Lipper)",
-        "note": "A safety-within-bonds rotation toward duration/government paper even as overall bond funds extended a 7th straight weekly outflow"
-      },
-      {
-        "from": "Sector/thematic funds (tech, healthcare, financials)",
-        "to": "Broad regional equity funds",
-        "amount": "-$9.36B sectoral outflow (largest in 4 weeks) vs +$54.39B broad-based global equity inflow (LSEG Lipper)",
-        "note": "Money moved out of narrower thematic bets and into broad regional funds (US, Europe) during the week's rally"
-      },
-      {
-        "from": "Emerging markets (equity and debt)",
-        "to": "Developed markets (US, Europe)",
-        "amount": "EM equities -$1.86B / EM debt -$1.79B vs US +$34.45B / Europe +$8.55B (LSEG Lipper)",
-        "note": "A reversal of the EM-favoring pattern seen in the prior (EPFR-based) week-ended-16-Dec data, now tilting back toward DM"
-      }
+      { "from": "Money-market/cash", "to": "Equity funds broadly", "amount": "-$46.53B cash outflow vs +$54.39B global equity inflow (LSEG Lipper, wk end 23 Dec, unchanged)", "note": "Still the latest confirmed rotation; no newer weekly cut to update it with" },
+      { "from": "Investment-grade, high-yield and short-duration credit", "to": "Government bonds", "amount": "-$3.62B medium-term USD, -$1.96B short-term USD, -$1.07B high-yield vs +$2.52B government bonds (LSEG Lipper, unchanged)", "note": "Unchanged since last run" },
+      { "from": "Sector/thematic funds (tech, healthcare, financials)", "to": "Broad regional equity funds", "amount": "-$9.36B sectoral outflow vs +$54.39B broad-based global equity inflow (LSEG Lipper, unchanged)", "note": "Unchanged since last run" },
+      { "from": "Emerging markets (equity and debt)", "to": "Developed markets (US, Europe)", "amount": "EM equities -$1.86B / EM debt -$1.79B vs US +$34.45B / Europe +$8.55B (LSEG Lipper, unchanged)", "note": "Unchanged since last run" }
     ],
     "sources": [
       "https://www.investing.com/news/economy-news/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-5104286",
-      "https://www.khaleejtimes.com/business/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks",
-      "https://kfgo.com/2026/12/28/global-equity-funds-draw-largest-weekly-inflow-in-five-weeks-2/",
-      "https://www.businesstoday.com.my/2026/12/28/global-equity-funds-see-biggest-weekly-inflow-in-five-weeks/",
       "https://finance.yahoo.com/markets/stocks/articles/global-equity-funds-draw-largest-080553676.html",
-      "https://thedarksideoftheboom.substack.com/p/bofas-global-breadth-buy-signal-fires",
-      "https://in.investing.com/news/stock-market-news/stocks-flash-contrarian-buy-signal-with-91-of-markets-oversold-bofas-hartnett-5765116",
-      "https://investomine.substack.com/p/weekly-market-report25-december-2026",
       "https://www.ici.org/research/stats/flows",
       "https://www.ici.org/research/stats/mmf",
-      "https://longbridge.com/en/news/309035894"
+      "https://cranedata.com/archives/all-articles/11629/"
     ]
   }
 }
