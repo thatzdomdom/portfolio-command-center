@@ -1,0 +1,2302 @@
+{
+ "asOf": "2026-12-31",
+ "generatedAt": "2027-01-01T23:02:29.378Z",
+ "source": ".prices-2y.json (Yahoo chart, ETF-proxied for metals/energy)",
+ "gate": {
+  "rule": "ON = close > SMA200 AND 12-1 month momentum > 0; OFF after 5 consecutive closes below SMA200",
+  "hysteresis": 5
+ },
+ "instruments": {
+  "^GSPC": {
+   "name": "S&P 500",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 7265.60986328125,
+   "asOf": "2026-12-31",
+   "sma200": 7404.7768,
+   "sma50": 7377.7436,
+   "distPct200": -1.88,
+   "sma200SlopePct20d": 0.57,
+   "mom12_1Pct": 7.37,
+   "vol20": 20.6,
+   "vol60": 22.6,
+   "volMedian1y": 12,
+   "volRegime": "high",
+   "atr14": 101.5079,
+   "high52w": 7844.52,
+   "low52w": 6316.9102,
+   "dd52wPct": -7.38,
+   "ddAllPct": -7.38,
+   "gate": {
+    "on": "pending-off",
+    "belowStreak": 3,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-29",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": [
+    "crossed-below-200d-5s",
+    "vol-spike"
+   ]
+  },
+  "^IXIC": {
+   "name": "Nasdaq Composite",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 24493.169921875,
+   "asOf": "2026-12-31",
+   "sma200": 25369.6778,
+   "sma50": 24728.225,
+   "distPct200": -3.45,
+   "sma200SlopePct20d": 0.66,
+   "mom12_1Pct": 5.9,
+   "vol20": 25.5,
+   "vol60": 30.7,
+   "volMedian1y": 17.6,
+   "volRegime": "normal",
+   "atr14": 451.9138,
+   "high52w": 27722.75,
+   "low52w": 20690.25,
+   "dd52wPct": -11.65,
+   "ddAllPct": -11.65,
+   "gate": {
+    "on": false,
+    "belowStreak": 33,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-13",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "^DJI": {
+   "name": "Dow Jones",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 49520.78125,
+   "asOf": "2026-12-31",
+   "sma200": 50944.197,
+   "sma50": 50792.6719,
+   "distPct200": -2.79,
+   "sma200SlopePct20d": 0.29,
+   "mom12_1Pct": 5.31,
+   "vol20": 18,
+   "vol60": 19,
+   "volMedian1y": 11.8,
+   "volRegime": "high",
+   "atr14": 573.0672,
+   "high52w": 54744.3281,
+   "low52w": 45057.2813,
+   "dd52wPct": -9.54,
+   "ddAllPct": -9.54,
+   "gate": {
+    "on": false,
+    "belowStreak": 19,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-04",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "^RUT": {
+   "name": "Russell 2000",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 2621.43994140625,
+   "asOf": "2026-12-31",
+   "sma200": 2824.3637,
+   "sma50": 2732.2364,
+   "distPct200": -7.18,
+   "sma200SlopePct20d": 0.31,
+   "mom12_1Pct": 10.62,
+   "vol20": 18.1,
+   "vol60": 22.3,
+   "volMedian1y": 19.2,
+   "volRegime": "normal",
+   "atr14": 35.5593,
+   "high52w": 3069.71,
+   "low52w": 2404.99,
+   "dd52wPct": -14.6,
+   "ddAllPct": -14.6,
+   "gate": {
+    "on": false,
+    "belowStreak": 34,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-12",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "^VIX": {
+   "name": "VIX",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 17.690000534057617,
+   "asOf": "2026-12-31",
+   "sma200": 18.486,
+   "sma50": 21.2252,
+   "distPct200": -4.31,
+   "sma200SlopePct20d": -1.86,
+   "mom12_1Pct": 29.26,
+   "vol20": 158.5,
+   "vol60": 204,
+   "volMedian1y": 117.1,
+   "volRegime": "normal",
+   "atr14": 2.4536,
+   "high52w": 40.03,
+   "low52w": 13.8,
+   "dd52wPct": -55.81,
+   "ddAllPct": -70.58,
+   "gate": {
+    "on": false,
+    "belowStreak": 9,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-18",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "^HSI": {
+   "name": "Hang Seng",
+   "exchange": "HK",
+   "trust": "ok",
+   "proxy": null,
+   "close": 22773.48046875,
+   "asOf": "2026-12-31",
+   "sma200": 24549.5842,
+   "sma50": 22911.9748,
+   "distPct200": -7.23,
+   "sma200SlopePct20d": -1.57,
+   "mom12_1Pct": -11.63,
+   "vol20": 13,
+   "vol60": 18.1,
+   "volMedian1y": 18,
+   "volRegime": "normal",
+   "atr14": 314.2486,
+   "high52w": 28056.0996,
+   "low52w": 21714.3691,
+   "dd52wPct": -18.83,
+   "ddAllPct": -18.83,
+   "gate": {
+    "on": false,
+    "belowStreak": 91,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-24",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "^N225": {
+   "name": "Nikkei 225",
+   "exchange": "JP",
+   "trust": "ok",
+   "proxy": null,
+   "close": 61060.4609375,
+   "asOf": "2026-12-30",
+   "sma200": 62773.7681,
+   "sma50": 60452.0306,
+   "distPct200": -2.73,
+   "sma200SlopePct20d": 0.51,
+   "mom12_1Pct": 22.22,
+   "vol20": 25.7,
+   "vol60": 31.8,
+   "volMedian1y": 18.1,
+   "volRegime": "normal",
+   "atr14": 1069.5957,
+   "high52w": 72831.7266,
+   "low52w": 48643.7813,
+   "dd52wPct": -16.16,
+   "ddAllPct": -16.16,
+   "gate": {
+    "on": false,
+    "belowStreak": 39,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-05",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "^KS11": {
+   "name": "KOSPI",
+   "exchange": "KR",
+   "trust": "ok",
+   "proxy": null,
+   "close": 5177.7998046875,
+   "asOf": "2026-12-30",
+   "sma200": 6477.581,
+   "sma50": 5270.2102,
+   "distPct200": -20.07,
+   "sma200SlopePct20d": -0.59,
+   "mom12_1Pct": 28.71,
+   "vol20": 38.5,
+   "vol60": 52.3,
+   "volMedian1y": 18.3,
+   "volRegime": "high",
+   "atr14": 153.8157,
+   "high52w": 9385.5898,
+   "low52w": 3975.5,
+   "dd52wPct": -44.83,
+   "ddAllPct": -44.83,
+   "gate": {
+    "on": false,
+    "belowStreak": 56,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-10-13",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "^STI": {
+   "name": "Straits Times",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 4846.56005859375,
+   "asOf": "2026-12-31",
+   "sma200": 5254.9732,
+   "sma50": 5052.8456,
+   "distPct200": -7.77,
+   "sma200SlopePct20d": -0.14,
+   "mom12_1Pct": 7.37,
+   "vol20": 16,
+   "vol60": 15.1,
+   "volMedian1y": 8.3,
+   "volRegime": "high",
+   "atr14": 57.8385,
+   "high52w": 5828.5,
+   "low52w": 4641.4102,
+   "dd52wPct": -16.85,
+   "ddAllPct": -16.85,
+   "gate": {
+    "on": false,
+    "belowStreak": 34,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-13",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "SLV": {
+   "name": "iShares Silver",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 38.029998779296875,
+   "asOf": "2026-12-31",
+   "sma200": 56.1474,
+   "sma50": 42.054,
+   "distPct200": -32.27,
+   "sma200SlopePct20d": -6.31,
+   "mom12_1Pct": -43.43,
+   "vol20": 46.3,
+   "vol60": 49,
+   "volMedian1y": 24.9,
+   "volRegime": "high",
+   "atr14": 1.2086,
+   "high52w": 109.83,
+   "low52w": 34.48,
+   "dd52wPct": -65.37,
+   "ddAllPct": -65.37,
+   "gate": {
+    "on": false,
+    "belowStreak": 137,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-06-17",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "GLD": {
+   "name": "SPDR Gold",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 326.8800048828125,
+   "asOf": "2026-12-31",
+   "sma200": 387.8556,
+   "sma50": 347.2738,
+   "distPct200": -15.72,
+   "sma200SlopePct20d": -3.36,
+   "mom12_1Pct": -17.11,
+   "vol20": 24.7,
+   "vol60": 26.7,
+   "volMedian1y": 15.4,
+   "volRegime": "high",
+   "atr14": 5.1293,
+   "high52w": 509.7,
+   "low52w": 313.96,
+   "dd52wPct": -35.87,
+   "ddAllPct": -35.87,
+   "gate": {
+    "on": false,
+    "belowStreak": 87,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-28",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "SI=F": {
+   "name": "Silver front-month",
+   "exchange": "FUT",
+   "trust": "low",
+   "proxy": "SLV",
+   "close": 42.44200134277344,
+   "asOf": "2026-12-31",
+   "sma200": 62.1135,
+   "sma50": 46.3939,
+   "distPct200": -31.67,
+   "sma200SlopePct20d": -6.24,
+   "mom12_1Pct": -44.69,
+   "vol20": 44,
+   "vol60": 49.3,
+   "volMedian1y": 26.1,
+   "volRegime": "high",
+   "atr14": 1.2998,
+   "high52w": 121.3,
+   "low52w": 40.052,
+   "dd52wPct": -65.01,
+   "ddAllPct": -65.01,
+   "gate": {
+    "on": false,
+    "belowStreak": 136,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-06-18",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "GC=F": {
+   "name": "Gold front-month",
+   "exchange": "FUT",
+   "trust": "ok",
+   "proxy": "GLD",
+   "close": 3596.699951171875,
+   "asOf": "2026-12-31",
+   "sma200": 4251.164,
+   "sma50": 3802.712,
+   "distPct200": -15.39,
+   "sma200SlopePct20d": -3.3,
+   "mom12_1Pct": -17.29,
+   "vol20": 22.3,
+   "vol60": 26.4,
+   "volMedian1y": 17.9,
+   "volRegime": "normal",
+   "atr14": 80.4286,
+   "high52w": 5586.2002,
+   "low52w": 3425.2,
+   "dd52wPct": -35.61,
+   "ddAllPct": -35.61,
+   "gate": {
+    "on": false,
+    "belowStreak": 82,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-04",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "GDX": {
+   "name": "Gold Miners ETF",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 75.05999755859375,
+   "asOf": "2026-12-31",
+   "sma200": 85.5047,
+   "sma50": 79.2682,
+   "distPct200": -12.22,
+   "sma200SlopePct20d": -3.02,
+   "mom12_1Pct": -10.02,
+   "vol20": 36.9,
+   "vol60": 51.1,
+   "volMedian1y": 33.9,
+   "volRegime": "normal",
+   "atr14": 2.0893,
+   "high52w": 117.18,
+   "low52w": 67.93,
+   "dd52wPct": -35.94,
+   "ddAllPct": -35.94,
+   "gate": {
+    "on": false,
+    "belowStreak": 36,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-10",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "SILJ": {
+   "name": "Junior Silver",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 20.040000915527344,
+   "asOf": "2026-12-31",
+   "sma200": 26.999,
+   "sma50": 22.1112,
+   "distPct200": -25.77,
+   "sma200SlopePct20d": -4.98,
+   "mom12_1Pct": -22.61,
+   "vol20": 44.7,
+   "vol60": 57.8,
+   "volMedian1y": 42.4,
+   "volRegime": "normal",
+   "atr14": 0.755,
+   "high52w": 41.1,
+   "low52w": 18,
+   "dd52wPct": -51.24,
+   "ddAllPct": -51.24,
+   "gate": {
+    "on": false,
+    "belowStreak": 70,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-23",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "SLVP": {
+   "name": "Silver Miners",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 26.5,
+   "asOf": "2026-12-31",
+   "sma200": 33.5584,
+   "sma50": 28.5006,
+   "distPct200": -21.03,
+   "sma200SlopePct20d": -4.17,
+   "mom12_1Pct": -20.45,
+   "vol20": 39.5,
+   "vol60": 55.8,
+   "volMedian1y": 43.4,
+   "volRegime": "normal",
+   "atr14": 0.8586,
+   "high52w": 50.15,
+   "low52w": 23.36,
+   "dd52wPct": -47.16,
+   "ddAllPct": -47.16,
+   "gate": {
+    "on": false,
+    "belowStreak": 67,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-28",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "NEM": {
+   "name": "Newmont",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 105.94999694824219,
+   "asOf": "2026-12-31",
+   "sma200": 110.0885,
+   "sma50": 109.28,
+   "distPct200": -3.76,
+   "sma200SlopePct20d": -1.1,
+   "mom12_1Pct": 4.13,
+   "vol20": 36.8,
+   "vol60": 48,
+   "volMedian1y": 39.4,
+   "volRegime": "normal",
+   "atr14": 2.7064,
+   "high52w": 135.29,
+   "low52w": 88.75,
+   "dd52wPct": -21.69,
+   "ddAllPct": -21.69,
+   "gate": {
+    "on": false,
+    "belowStreak": 15,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-10",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "GOLD": {
+   "name": "Barrick",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 34.540000915527344,
+   "asOf": "2026-12-31",
+   "sma200": 41.6691,
+   "sma50": 38.218,
+   "distPct200": -17.11,
+   "sma200SlopePct20d": -3.58,
+   "mom12_1Pct": 14.56,
+   "vol20": 45.6,
+   "vol60": 47.5,
+   "volMedian1y": 41.9,
+   "volRegime": "normal",
+   "atr14": 1.1823,
+   "high52w": 66.7,
+   "low52w": 33.55,
+   "dd52wPct": -48.22,
+   "ddAllPct": -48.22,
+   "gate": {
+    "on": false,
+    "belowStreak": 70,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-23",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "PAAS": {
+   "name": "Pan American Silver",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 32.66999816894531,
+   "asOf": "2026-12-31",
+   "sma200": 46.5854,
+   "sma50": 36.2252,
+   "distPct200": -29.87,
+   "sma200SlopePct20d": -5.61,
+   "mom12_1Pct": -33.54,
+   "vol20": 33.6,
+   "vol60": 51.5,
+   "volMedian1y": 44.5,
+   "volRegime": "normal",
+   "atr14": 1.0457,
+   "high52w": 69.99,
+   "low52w": 29.43,
+   "dd52wPct": -53.32,
+   "ddAllPct": -53.32,
+   "gate": {
+    "on": false,
+    "belowStreak": 79,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-10",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "AG": {
+   "name": "First Majestic",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 10.859999656677246,
+   "asOf": "2026-12-31",
+   "sma200": 17.4238,
+   "sma50": 12.8902,
+   "distPct200": -37.67,
+   "sma200SlopePct20d": -7.98,
+   "mom12_1Pct": -27.53,
+   "vol20": 61.2,
+   "vol60": 64.8,
+   "volMedian1y": 66.9,
+   "volRegime": "normal",
+   "atr14": 0.5743,
+   "high52w": 32.04,
+   "low52w": 9.97,
+   "dd52wPct": -66.1,
+   "ddAllPct": -66.1,
+   "gate": {
+    "on": false,
+    "belowStreak": 70,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-23",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "HL": {
+   "name": "Hecla",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 11.350000381469727,
+   "asOf": "2026-12-31",
+   "sma200": 16.2784,
+   "sma50": 12.7214,
+   "distPct200": -30.28,
+   "sma200SlopePct20d": -5.87,
+   "mom12_1Pct": -35.86,
+   "vol20": 40.5,
+   "vol60": 62.9,
+   "volMedian1y": 69.2,
+   "volRegime": "low",
+   "atr14": 0.4086,
+   "high52w": 34.17,
+   "low52w": 10.24,
+   "dd52wPct": -66.78,
+   "ddAllPct": -66.78,
+   "gate": {
+    "on": false,
+    "belowStreak": 77,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-14",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "BZ=F": {
+   "name": "Brent front-month",
+   "exchange": "FUT",
+   "trust": "low",
+   "proxy": "USO",
+   "close": 90.33000183105469,
+   "asOf": "2026-12-31",
+   "sma200": 96.0505,
+   "sma50": 95.7902,
+   "distPct200": -5.96,
+   "sma200SlopePct20d": 0.59,
+   "mom12_1Pct": 53.08,
+   "vol20": 41.7,
+   "vol60": 47.6,
+   "volMedian1y": 25,
+   "volRegime": "high",
+   "atr14": 3.1086,
+   "high52w": 126.1,
+   "low52w": 59.45,
+   "dd52wPct": -28.37,
+   "ddAllPct": -28.37,
+   "gate": {
+    "on": false,
+    "belowStreak": 22,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-01",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "CL=F": {
+   "name": "WTI front-month",
+   "exchange": "FUT",
+   "trust": "ok",
+   "proxy": "USO",
+   "close": 80.87000274658203,
+   "asOf": "2026-12-31",
+   "sma200": 89.2053,
+   "sma50": 86.5582,
+   "distPct200": -9.34,
+   "sma200SlopePct20d": 0.24,
+   "mom12_1Pct": 49.11,
+   "vol20": 44,
+   "vol60": 46.3,
+   "volMedian1y": 26.9,
+   "volRegime": "high",
+   "atr14": 3.0757,
+   "high52w": 119.48,
+   "low52w": 55.76,
+   "dd52wPct": -32.32,
+   "ddAllPct": -32.32,
+   "gate": {
+    "on": false,
+    "belowStreak": 32,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-16",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "USO": {
+   "name": "US Oil Fund",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 136.25,
+   "asOf": "2026-12-31",
+   "sma200": 135.3363,
+   "sma50": 143.4368,
+   "distPct200": 0.68,
+   "sma200SlopePct20d": 3.03,
+   "mom12_1Pct": 105.84,
+   "vol20": 41.7,
+   "vol60": 42.8,
+   "volMedian1y": 26.5,
+   "volRegime": "high",
+   "atr14": 4.1757,
+   "high52w": 171.82,
+   "low52w": 67.35,
+   "dd52wPct": -20.7,
+   "ddAllPct": -20.7,
+   "gate": {
+    "on": true,
+    "belowStreak": 0,
+    "aboveStreak": 1,
+    "lastCross": {
+     "date": "2026-12-31",
+     "dir": "above"
+    },
+    "slopeRising": true
+   },
+   "flags": [
+    "crossed-above-200d-5s",
+    "vol-spike"
+   ]
+  },
+  "XLE": {
+   "name": "Energy Select",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 62.7400016784668,
+   "asOf": "2026-12-31",
+   "sma200": 60.4938,
+   "sma50": 63.0222,
+   "distPct200": 3.71,
+   "sma200SlopePct20d": 0.81,
+   "mom12_1Pct": 40.32,
+   "vol20": 26.6,
+   "vol60": 27.2,
+   "volMedian1y": 19.8,
+   "volRegime": "normal",
+   "atr14": 1.15,
+   "high52w": 70.15,
+   "low52w": 44.49,
+   "dd52wPct": -10.56,
+   "ddAllPct": -10.56,
+   "gate": {
+    "on": true,
+    "belowStreak": 0,
+    "aboveStreak": 8,
+    "lastCross": {
+     "date": "2026-12-21",
+     "dir": "above"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "0700.HK": {
+   "name": "Tencent",
+   "exchange": "HK",
+   "trust": "ok",
+   "proxy": null,
+   "close": 349,
+   "asOf": "2026-12-31",
+   "sma200": 435.87,
+   "sma50": 366.184,
+   "distPct200": -19.93,
+   "sma200SlopePct20d": -3.97,
+   "mom12_1Pct": -43.04,
+   "vol20": 27.9,
+   "vol60": 34.8,
+   "volMedian1y": 25.8,
+   "volRegime": "normal",
+   "atr14": 9.0143,
+   "high52w": 639,
+   "low52w": 333,
+   "dd52wPct": -45.38,
+   "ddAllPct": -48.9,
+   "gate": {
+    "on": false,
+    "belowStreak": 224,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-02-04",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "1810.HK": {
+   "name": "Xiaomi",
+   "exchange": "HK",
+   "trust": "ok",
+   "proxy": null,
+   "close": 24.459999084472656,
+   "asOf": "2026-12-31",
+   "sma200": 27.712,
+   "sma50": 26.5232,
+   "distPct200": -11.73,
+   "sma200SlopePct20d": -3.53,
+   "mom12_1Pct": -35.53,
+   "vol20": 34.2,
+   "vol60": 48.9,
+   "volMedian1y": 35,
+   "volRegime": "normal",
+   "atr14": 0.7014,
+   "high52w": 40.6,
+   "low52w": 21.3,
+   "dd52wPct": -39.75,
+   "ddAllPct": -60.2,
+   "gate": {
+    "on": false,
+    "belowStreak": 30,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-19",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "0981.HK": {
+   "name": "SMIC",
+   "exchange": "HK",
+   "trust": "ok",
+   "proxy": null,
+   "close": 42.599998474121094,
+   "asOf": "2026-12-31",
+   "sma200": 62.9203,
+   "sma50": 48.018,
+   "distPct200": -32.3,
+   "sma200SlopePct20d": -2.81,
+   "mom12_1Pct": -22.64,
+   "vol20": 37.8,
+   "vol60": 61.5,
+   "volMedian1y": 53.7,
+   "volRegime": "normal",
+   "atr14": 1.7886,
+   "high52w": 93,
+   "low52w": 41.06,
+   "dd52wPct": -54.19,
+   "ddAllPct": -54.44,
+   "gate": {
+    "on": false,
+    "belowStreak": 85,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-01",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "D05.SI": {
+   "name": "DBS",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 61.630001068115234,
+   "asOf": "2026-12-31",
+   "sma200": 67.7272,
+   "sma50": 66.8982,
+   "distPct200": -9,
+   "sma200SlopePct20d": 0.92,
+   "mom12_1Pct": 17.88,
+   "vol20": 21.9,
+   "vol60": 19.3,
+   "volMedian1y": 15.4,
+   "volRegime": "normal",
+   "atr14": 1.1893,
+   "high52w": 79.05,
+   "low52w": 53.5,
+   "dd52wPct": -22.04,
+   "ddAllPct": -22.04,
+   "gate": {
+    "on": false,
+    "belowStreak": 29,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-20",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "O39.SI": {
+   "name": "OCBC",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 24.889999389648438,
+   "asOf": "2026-12-31",
+   "sma200": 26.7033,
+   "sma50": 26.8678,
+   "distPct200": -6.79,
+   "sma200SlopePct20d": 1.59,
+   "mom12_1Pct": 35.42,
+   "vol20": 25.2,
+   "vol60": 24.9,
+   "volMedian1y": 10.8,
+   "volRegime": "high",
+   "atr14": 0.4836,
+   "high52w": 32.57,
+   "low52w": 19.76,
+   "dd52wPct": -23.58,
+   "ddAllPct": -23.58,
+   "gate": {
+    "on": false,
+    "belowStreak": 17,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-08",
+     "dir": "below"
+    },
+    "slopeRising": true
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "Z74.SI": {
+   "name": "Singtel",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 4.28000020980835,
+   "asOf": "2026-12-31",
+   "sma200": 4.4328,
+   "sma50": 4.1706,
+   "distPct200": -3.45,
+   "sma200SlopePct20d": -1.75,
+   "mom12_1Pct": -9.39,
+   "vol20": 13.1,
+   "vol60": 19.6,
+   "volMedian1y": 19.2,
+   "volRegime": "normal",
+   "atr14": 0.0607,
+   "high52w": 5.27,
+   "low52w": 3.98,
+   "dd52wPct": -18.79,
+   "ddAllPct": -18.79,
+   "gate": {
+    "on": false,
+    "belowStreak": 155,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-05-22",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "C09.SI": {
+   "name": "City Developments",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 6.309999942779541,
+   "asOf": "2026-12-31",
+   "sma200": 7.6816,
+   "sma50": 6.5548,
+   "distPct200": -17.86,
+   "sma200SlopePct20d": -3.95,
+   "mom12_1Pct": -21.43,
+   "vol20": 18.8,
+   "vol60": 24.2,
+   "volMedian1y": 19.7,
+   "volRegime": "normal",
+   "atr14": 0.1064,
+   "high52w": 10.09,
+   "low52w": 5.95,
+   "dd52wPct": -37.46,
+   "ddAllPct": -37.46,
+   "gate": {
+    "on": false,
+    "belowStreak": 69,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-24",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "U14.SI": {
+   "name": "UOL",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 7.079999923706055,
+   "asOf": "2026-12-31",
+   "sma200": 9.0076,
+   "sma50": 7.4262,
+   "distPct200": -21.4,
+   "sma200SlopePct20d": -3.97,
+   "mom12_1Pct": -16.9,
+   "vol20": 22.4,
+   "vol60": 22.7,
+   "volMedian1y": 19,
+   "volRegime": "normal",
+   "atr14": 0.125,
+   "high52w": 11.48,
+   "low52w": 6.75,
+   "dd52wPct": -38.33,
+   "ddAllPct": -38.33,
+   "gate": {
+    "on": false,
+    "belowStreak": 99,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-13",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "W05.SI": {
+   "name": "Wing Tai",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.3700000047683716,
+   "asOf": "2026-12-31",
+   "sma200": 1.5171,
+   "sma50": 1.3774,
+   "distPct200": -9.7,
+   "sma200SlopePct20d": -1.94,
+   "mom12_1Pct": -4.23,
+   "vol20": 24.7,
+   "vol60": 22.5,
+   "volMedian1y": 19.8,
+   "volRegime": "normal",
+   "atr14": 0.03,
+   "high52w": 1.76,
+   "low52w": 1.27,
+   "dd52wPct": -22.16,
+   "ddAllPct": -22.16,
+   "gate": {
+    "on": false,
+    "belowStreak": 89,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-27",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "K71U.SI": {
+   "name": "Keppel REIT",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.8149999976158142,
+   "asOf": "2026-12-31",
+   "sma200": 0.8604,
+   "sma50": 0.8126,
+   "distPct200": -5.27,
+   "sma200SlopePct20d": -1.54,
+   "mom12_1Pct": -18.04,
+   "vol20": 16.5,
+   "vol60": 20.5,
+   "volMedian1y": 16,
+   "volRegime": "normal",
+   "atr14": 0.0157,
+   "high52w": 1.01,
+   "low52w": 0.78,
+   "dd52wPct": -19.31,
+   "ddAllPct": -24.54,
+   "gate": {
+    "on": false,
+    "belowStreak": 212,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-03-02",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "M44U.SI": {
+   "name": "Mapletree Logistics",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.0099999904632568,
+   "asOf": "2026-12-31",
+   "sma200": 1.1461,
+   "sma50": 1.0461,
+   "distPct200": -11.87,
+   "sma200SlopePct20d": -2.14,
+   "mom12_1Pct": -23.66,
+   "vol20": 17.6,
+   "vol60": 19.4,
+   "volMedian1y": 15.6,
+   "volRegime": "normal",
+   "atr14": 0.0214,
+   "high52w": 1.37,
+   "low52w": 0.965,
+   "dd52wPct": -26.28,
+   "ddAllPct": -26.28,
+   "gate": {
+    "on": false,
+    "belowStreak": 173,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-04-27",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "ME8U.SI": {
+   "name": "Mapletree Industrial",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.6200000047683716,
+   "asOf": "2026-12-31",
+   "sma200": 1.8681,
+   "sma50": 1.6742,
+   "distPct200": -13.28,
+   "sma200SlopePct20d": -2.02,
+   "mom12_1Pct": -20.98,
+   "vol20": 16.6,
+   "vol60": 19,
+   "volMedian1y": 11.9,
+   "volRegime": "normal",
+   "atr14": 0.0321,
+   "high52w": 2.13,
+   "low52w": 1.56,
+   "dd52wPct": -23.94,
+   "ddAllPct": -29.57,
+   "gate": {
+    "on": false,
+    "belowStreak": 171,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-04-29",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "N2IU.SI": {
+   "name": "Mapletree Pan Asia Comm",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.1200000047683716,
+   "asOf": "2026-12-31",
+   "sma200": 1.2433,
+   "sma50": 1.1278,
+   "distPct200": -9.92,
+   "sma200SlopePct20d": -2.31,
+   "mom12_1Pct": -24.66,
+   "vol20": 20,
+   "vol60": 20.5,
+   "volMedian1y": 14.2,
+   "volRegime": "normal",
+   "atr14": 0.0264,
+   "high52w": 1.49,
+   "low52w": 1.07,
+   "dd52wPct": -24.83,
+   "ddAllPct": -25.33,
+   "gate": {
+    "on": false,
+    "belowStreak": 174,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-04-24",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "MP": {
+   "name": "MP Materials",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 42.13999938964844,
+   "asOf": "2026-12-31",
+   "sma200": 50.1817,
+   "sma50": 37.6712,
+   "distPct200": -16.03,
+   "sma200SlopePct20d": -4.07,
+   "mom12_1Pct": -22.22,
+   "vol20": 74.5,
+   "vol60": 67.3,
+   "volMedian1y": 74.1,
+   "volRegime": "normal",
+   "atr14": 3.1295,
+   "high52w": 76.8,
+   "low52w": 31.63,
+   "dd52wPct": -45.13,
+   "ddAllPct": -57.97,
+   "gate": {
+    "on": false,
+    "belowStreak": 87,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-28",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "LYC.AX": {
+   "name": "Lynas",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 17.200000762939453,
+   "asOf": "2026-12-31",
+   "sma200": 16.0976,
+   "sma50": 13.797,
+   "distPct200": 6.85,
+   "sma200SlopePct20d": -2.17,
+   "mom12_1Pct": 8.52,
+   "vol20": 47.8,
+   "vol60": 60.4,
+   "volMedian1y": 48.3,
+   "volRegime": "normal",
+   "atr14": 0.7475,
+   "high52w": 22.37,
+   "low52w": 10.69,
+   "dd52wPct": -23.11,
+   "ddAllPct": -23.11,
+   "gate": {
+    "on": true,
+    "belowStreak": 0,
+    "aboveStreak": 4,
+    "lastCross": {
+     "date": "2026-12-29",
+     "dir": "above"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "crossed-above-200d-5s"
+   ]
+  },
+  "UUUU": {
+   "name": "Energy Fuels",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 6.559999942779541,
+   "asOf": "2026-12-31",
+   "sma200": 13.0597,
+   "sma50": 6.4018,
+   "distPct200": -49.77,
+   "sma200SlopePct20d": -10.26,
+   "mom12_1Pct": -55.24,
+   "vol20": 76.5,
+   "vol60": 79.7,
+   "volMedian1y": 84.9,
+   "volRegime": "normal",
+   "atr14": 0.5507,
+   "high52w": 27.9,
+   "low52w": 4.73,
+   "dd52wPct": -76.49,
+   "ddAllPct": -76.49,
+   "gate": {
+    "on": false,
+    "belowStreak": 147,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-06-03",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "BTC-USD": {
+   "name": "Bitcoin",
+   "exchange": "CRYPTO",
+   "trust": "ok",
+   "proxy": null,
+   "close": 49323.1875,
+   "asOf": "2026-12-31",
+   "sma200": 68017.7354,
+   "sma50": 53520.7666,
+   "distPct200": -27.48,
+   "sma200SlopePct20d": -2.8,
+   "mom12_1Pct": -40.11,
+   "vol20": 44,
+   "vol60": 59.8,
+   "volMedian1y": 29,
+   "volRegime": "high",
+   "atr14": 2168.9548,
+   "high52w": 87363.7578,
+   "low52w": 40863.9297,
+   "dd52wPct": -43.54,
+   "ddAllPct": -60.92,
+   "gate": {
+    "on": false,
+    "belowStreak": 50,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-12",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "F99.SI": {
+   "name": "Fraser & Neave",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.309999942779541,
+   "asOf": "2026-12-31",
+   "sma200": 1.3981,
+   "sma50": 1.3238,
+   "distPct200": -6.3,
+   "sma200SlopePct20d": -0.98,
+   "mom12_1Pct": -12.67,
+   "vol20": 21.3,
+   "vol60": 20.7,
+   "volMedian1y": 17,
+   "volRegime": "normal",
+   "atr14": 0.0186,
+   "high52w": 1.6,
+   "low52w": 1.26,
+   "dd52wPct": -18.13,
+   "ddAllPct": -18.13,
+   "gate": {
+    "on": false,
+    "belowStreak": 162,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-05-13",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "WJP.SI": {
+   "name": "VICOM",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.7200000286102295,
+   "asOf": "2026-12-31",
+   "sma200": 1.7851,
+   "sma50": 1.731,
+   "distPct200": -3.65,
+   "sma200SlopePct20d": -0.2,
+   "mom12_1Pct": 3.61,
+   "vol20": 12.5,
+   "vol60": 12.6,
+   "volMedian1y": 15.1,
+   "volRegime": "normal",
+   "atr14": 0.0243,
+   "high52w": 1.88,
+   "low52w": 1.63,
+   "dd52wPct": -8.51,
+   "ddAllPct": -8.51,
+   "gate": {
+    "on": false,
+    "belowStreak": 57,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-10-12",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "S20.SI": {
+   "name": "Straits Trading",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.409999966621399,
+   "asOf": "2026-12-31",
+   "sma200": 1.5683,
+   "sma50": 1.4232,
+   "distPct200": -10.09,
+   "sma200SlopePct20d": -1.78,
+   "mom12_1Pct": -10.49,
+   "vol20": 15.1,
+   "vol60": 19.9,
+   "volMedian1y": 18.9,
+   "volRegime": "normal",
+   "atr14": 0.025,
+   "high52w": 1.9,
+   "low52w": 1.36,
+   "dd52wPct": -25.79,
+   "ddAllPct": -25.79,
+   "gate": {
+    "on": false,
+    "belowStreak": 137,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-06-19",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "Z25.SI": {
+   "name": "Yanlord Land",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.4099999964237213,
+   "asOf": "2026-12-31",
+   "sma200": 0.5715,
+   "sma50": 0.4244,
+   "distPct200": -28.26,
+   "sma200SlopePct20d": -4.98,
+   "mom12_1Pct": -41.3,
+   "vol20": 32.9,
+   "vol60": 43.3,
+   "volMedian1y": 37.8,
+   "volRegime": "normal",
+   "atr14": 0.015,
+   "high52w": 0.815,
+   "low52w": 0.37,
+   "dd52wPct": -49.69,
+   "ddAllPct": -50.3,
+   "gate": {
+    "on": false,
+    "belowStreak": 103,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-06",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "H13.SI": {
+   "name": "Ho Bee Land",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.7400000095367432,
+   "asOf": "2026-12-31",
+   "sma200": 1.99,
+   "sma50": 1.7776,
+   "distPct200": -12.57,
+   "sma200SlopePct20d": -2.79,
+   "mom12_1Pct": -21.92,
+   "vol20": 21.4,
+   "vol60": 30.4,
+   "volMedian1y": 16.5,
+   "volRegime": "normal",
+   "atr14": 0.0321,
+   "high52w": 2.53,
+   "low52w": 1.65,
+   "dd52wPct": -31.23,
+   "ddAllPct": -31.23,
+   "gate": {
+    "on": false,
+    "belowStreak": 199,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-03-19",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "5E2.SI": {
+   "name": "Seatrium",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.559999942779541,
+   "asOf": "2026-12-31",
+   "sma200": 2.0045,
+   "sma50": 1.5472,
+   "distPct200": -22.17,
+   "sma200SlopePct20d": -4.49,
+   "mom12_1Pct": -43.98,
+   "vol20": 51.8,
+   "vol60": 48.9,
+   "volMedian1y": 23.9,
+   "volRegime": "high",
+   "atr14": 0.0671,
+   "high52w": 2.51,
+   "low52w": 1.2,
+   "dd52wPct": -37.85,
+   "ddAllPct": -40,
+   "gate": {
+    "on": false,
+    "belowStreak": 80,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-09",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "AU8U.SI": {
+   "name": "CapLand China Trust",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.5649999976158142,
+   "asOf": "2026-12-31",
+   "sma200": 0.6316,
+   "sma50": 0.5837,
+   "distPct200": -10.54,
+   "sma200SlopePct20d": -1.81,
+   "mom12_1Pct": -24.03,
+   "vol20": 38.1,
+   "vol60": 27.2,
+   "volMedian1y": 19.4,
+   "volRegime": "high",
+   "atr14": 0.0182,
+   "high52w": 0.81,
+   "low52w": 0.505,
+   "dd52wPct": -30.25,
+   "ddAllPct": -31.52,
+   "gate": {
+    "on": false,
+    "belowStreak": 222,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-02-12",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "BS6.SI": {
+   "name": "YZJ Shipbuilding",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 4.610000133514404,
+   "asOf": "2026-12-31",
+   "sma200": 4.2825,
+   "sma50": 4.4814,
+   "distPct200": 7.65,
+   "sma200SlopePct20d": 0.99,
+   "mom12_1Pct": 23.77,
+   "vol20": 18.1,
+   "vol60": 32.6,
+   "volMedian1y": 32.4,
+   "volRegime": "low",
+   "atr14": 0.0929,
+   "high52w": 5.41,
+   "low52w": 3.16,
+   "dd52wPct": -14.79,
+   "ddAllPct": -14.79,
+   "gate": {
+    "on": true,
+    "belowStreak": 0,
+    "aboveStreak": 20,
+    "lastCross": {
+     "date": "2026-12-03",
+     "dir": "above"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "B73.SI": {
+   "name": "Global Investments",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.1289999932050705,
+   "asOf": "2026-12-31",
+   "sma200": 0.1275,
+   "sma50": 0.1275,
+   "distPct200": 1.21,
+   "sma200SlopePct20d": -0.04,
+   "mom12_1Pct": -1.55,
+   "vol20": 15.6,
+   "vol60": 13.9,
+   "volMedian1y": 14.7,
+   "volRegime": "normal",
+   "atr14": 0.0011,
+   "high52w": 0.131,
+   "low52w": 0.123,
+   "dd52wPct": -1.53,
+   "ddAllPct": -5.15,
+   "gate": {
+    "on": false,
+    "belowStreak": 0,
+    "aboveStreak": 4,
+    "lastCross": {
+     "date": "2026-12-28",
+     "dir": "above"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "crossed-above-200d-5s"
+   ]
+  },
+  "M01.SI": {
+   "name": "Metro Holdings",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.36000001430511475,
+   "asOf": "2026-12-31",
+   "sma200": 0.4212,
+   "sma50": 0.3501,
+   "distPct200": -14.52,
+   "sma200SlopePct20d": -3.32,
+   "mom12_1Pct": -27.27,
+   "vol20": 26.8,
+   "vol60": 40.3,
+   "volMedian1y": 30.9,
+   "volRegime": "normal",
+   "atr14": 0.0064,
+   "high52w": 0.585,
+   "low52w": 0.315,
+   "dd52wPct": -38.46,
+   "ddAllPct": -39.5,
+   "gate": {
+    "on": false,
+    "belowStreak": 165,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-05-08",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "L19.SI": {
+   "name": "Lum Chang Holdings",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.4699999988079071,
+   "asOf": "2026-12-31",
+   "sma200": 0.5259,
+   "sma50": 0.4835,
+   "distPct200": -10.63,
+   "sma200SlopePct20d": -2.1,
+   "mom12_1Pct": -6.12,
+   "vol20": 29.2,
+   "vol60": 41.4,
+   "volMedian1y": 34.3,
+   "volRegime": "normal",
+   "atr14": 0.01,
+   "high52w": 0.735,
+   "low52w": 0.425,
+   "dd52wPct": -36.05,
+   "ddAllPct": -36.05,
+   "gate": {
+    "on": false,
+    "belowStreak": 38,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-05",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "T24.SI": {
+   "name": "Tuan Sing Holdings",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.2849999964237213,
+   "asOf": "2026-12-31",
+   "sma200": 0.2945,
+   "sma50": 0.2688,
+   "distPct200": -3.23,
+   "sma200SlopePct20d": -2.15,
+   "mom12_1Pct": -18.18,
+   "vol20": 58.6,
+   "vol60": 53,
+   "volMedian1y": 31.9,
+   "volRegime": "high",
+   "atr14": 0.0104,
+   "high52w": 0.375,
+   "low52w": 0.245,
+   "dd52wPct": -24,
+   "ddAllPct": -24,
+   "gate": {
+    "on": false,
+    "belowStreak": 148,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-06-04",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "F03.SI": {
+   "name": "Food Empire",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.8799999952316284,
+   "asOf": "2026-12-31",
+   "sma200": 2.2193,
+   "sma50": 1.7798,
+   "distPct200": -15.29,
+   "sma200SlopePct20d": -3.62,
+   "mom12_1Pct": -16.65,
+   "vol20": 23.1,
+   "vol60": 37.3,
+   "volMedian1y": 35.7,
+   "volRegime": "low",
+   "atr14": 0.0564,
+   "high52w": 2.8583,
+   "low52w": 1.52,
+   "dd52wPct": -34.23,
+   "ddAllPct": -34.23,
+   "gate": {
+    "on": false,
+    "belowStreak": 94,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-20",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "BQM.SI": {
+   "name": "Tiong Woon",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.7350000143051147,
+   "asOf": "2026-12-31",
+   "sma200": 0.952,
+   "sma50": 0.8014,
+   "distPct200": -22.79,
+   "sma200SlopePct20d": -2.68,
+   "mom12_1Pct": 2.56,
+   "vol20": 24.8,
+   "vol60": 26.3,
+   "volMedian1y": 24.3,
+   "volRegime": "normal",
+   "atr14": 0.0164,
+   "high52w": 1.13,
+   "low52w": 0.695,
+   "dd52wPct": -34.96,
+   "ddAllPct": -34.96,
+   "gate": {
+    "on": false,
+    "belowStreak": 82,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-07",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "B28.SI": {
+   "name": "Bonvests Holdings",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.8500000238418579,
+   "asOf": "2026-12-31",
+   "sma200": 0.941,
+   "sma50": 0.8781,
+   "distPct200": -9.68,
+   "sma200SlopePct20d": -0.87,
+   "mom12_1Pct": -10.42,
+   "vol20": 54.2,
+   "vol60": 35.9,
+   "volMedian1y": 20.4,
+   "volRegime": "high",
+   "atr14": 0.0279,
+   "high52w": 1.01,
+   "low52w": 0.825,
+   "dd52wPct": -15.84,
+   "ddAllPct": -19.05,
+   "gate": {
+    "on": false,
+    "belowStreak": 6,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-12-23",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "H07.SI": {
+   "name": "Stamford Land",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.49000000953674316,
+   "asOf": "2026-12-31",
+   "sma200": 0.4743,
+   "sma50": 0.4704,
+   "distPct200": 3.3,
+   "sma200SlopePct20d": 0.16,
+   "mom12_1Pct": -7.84,
+   "vol20": 16.2,
+   "vol60": 20.4,
+   "volMedian1y": 17,
+   "volRegime": "normal",
+   "atr14": 0.0057,
+   "high52w": 0.51,
+   "low52w": 0.44,
+   "dd52wPct": -3.92,
+   "ddAllPct": -6.67,
+   "gate": {
+    "on": false,
+    "belowStreak": 0,
+    "aboveStreak": 19,
+    "lastCross": {
+     "date": "2026-12-04",
+     "dir": "above"
+    },
+    "slopeRising": true
+   },
+   "flags": []
+  },
+  "O5RU.SI": {
+   "name": "AIMS APAC REIT",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.3300000429153442,
+   "asOf": "2026-12-31",
+   "sma200": 1.4732,
+   "sma50": 1.3398,
+   "distPct200": -9.72,
+   "sma200SlopePct20d": -0.89,
+   "mom12_1Pct": -14,
+   "vol20": 16.7,
+   "vol60": 17.9,
+   "volMedian1y": 13.1,
+   "volRegime": "normal",
+   "atr14": 0.0243,
+   "high52w": 1.67,
+   "low52w": 1.27,
+   "dd52wPct": -20.36,
+   "ddAllPct": -20.36,
+   "gate": {
+    "on": false,
+    "belowStreak": 101,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-11",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "H18.SI": {
+   "name": "Hotel Grand Central",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.6800000071525574,
+   "asOf": "2026-12-31",
+   "sma200": 0.7169,
+   "sma50": 0.6899,
+   "distPct200": -5.15,
+   "sma200SlopePct20d": -0.08,
+   "mom12_1Pct": -0.71,
+   "vol20": 31.4,
+   "vol60": 26.6,
+   "volMedian1y": 13.9,
+   "volRegime": "high",
+   "atr14": 0.0139,
+   "high52w": 0.795,
+   "low52w": 0.65,
+   "dd52wPct": -14.47,
+   "ddAllPct": -14.47,
+   "gate": {
+    "on": false,
+    "belowStreak": 88,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-28",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "A7RU.SI": {
+   "name": "Keppel Infra Trust",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.5,
+   "asOf": "2026-12-31",
+   "sma200": 0.515,
+   "sma50": 0.4936,
+   "distPct200": -2.92,
+   "sma200SlopePct20d": -0.68,
+   "mom12_1Pct": 1.02,
+   "vol20": 17.1,
+   "vol60": 15.2,
+   "volMedian1y": 15.6,
+   "volRegime": "normal",
+   "atr14": 0.0075,
+   "high52w": 0.565,
+   "low52w": 0.48,
+   "dd52wPct": -11.5,
+   "ddAllPct": -11.5,
+   "gate": {
+    "on": false,
+    "belowStreak": 73,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-09-18",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "E5H.SI": {
+   "name": "Golden Agri-Resources",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.23999999463558197,
+   "asOf": "2026-12-31",
+   "sma200": 0.2886,
+   "sma50": 0.2573,
+   "distPct200": -16.84,
+   "sma200SlopePct20d": -1.82,
+   "mom12_1Pct": -8.93,
+   "vol20": 47.4,
+   "vol60": 38.5,
+   "volMedian1y": 25.7,
+   "volRegime": "high",
+   "atr14": 0.0111,
+   "high52w": 0.35,
+   "low52w": 0.225,
+   "dd52wPct": -31.43,
+   "ddAllPct": -31.43,
+   "gate": {
+    "on": false,
+    "belowStreak": 54,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-10-15",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "G92.SI": {
+   "name": "China Aviation Oil",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 1.149999976158142,
+   "asOf": "2026-12-31",
+   "sma200": 1.6052,
+   "sma50": 1.1528,
+   "distPct200": -28.36,
+   "sma200SlopePct20d": -4.95,
+   "mom12_1Pct": -31.52,
+   "vol20": 38.6,
+   "vol60": 41.2,
+   "volMedian1y": 23.5,
+   "volRegime": "high",
+   "atr14": 0.0336,
+   "high52w": 2.34,
+   "low52w": 1.02,
+   "dd52wPct": -50.85,
+   "ddAllPct": -50.85,
+   "gate": {
+    "on": false,
+    "belowStreak": 122,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-07-10",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "C38U.SI": {
+   "name": "CapLand Integrated Comm",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 2.259999990463257,
+   "asOf": "2026-12-31",
+   "sma200": 2.3307,
+   "sma50": 2.2782,
+   "distPct200": -3.04,
+   "sma200SlopePct20d": -0.72,
+   "mom12_1Pct": -4.2,
+   "vol20": 17,
+   "vol60": 17.4,
+   "volMedian1y": 13,
+   "volRegime": "normal",
+   "atr14": 0.0321,
+   "high52w": 2.57,
+   "low52w": 2.16,
+   "dd52wPct": -12.06,
+   "ddAllPct": -12.06,
+   "gate": {
+    "on": false,
+    "belowStreak": 36,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-11-11",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "S08.SI": {
+   "name": "SingPost",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.27000001072883606,
+   "asOf": "2026-12-31",
+   "sma200": 0.3204,
+   "sma50": 0.2761,
+   "distPct200": -15.74,
+   "sma200SlopePct20d": -2.92,
+   "mom12_1Pct": -33.75,
+   "vol20": 30.5,
+   "vol60": 34.2,
+   "volMedian1y": 21.5,
+   "volRegime": "normal",
+   "atr14": 0.0075,
+   "high52w": 0.41,
+   "low52w": 0.25,
+   "dd52wPct": -34.15,
+   "ddAllPct": -59.09,
+   "gate": {
+    "on": false,
+    "belowStreak": 504,
+    "aboveStreak": 0,
+    "lastCross": null,
+    "slopeRising": false
+   },
+   "flags": []
+  },
+  "S7OU.SI": {
+   "name": "Asian Pay TV Trust",
+   "exchange": "SG",
+   "trust": "ok",
+   "proxy": null,
+   "close": 0.06700000166893005,
+   "asOf": "2026-12-31",
+   "sma200": 0.0803,
+   "sma50": 0.0692,
+   "distPct200": -16.56,
+   "sma200SlopePct20d": -3.59,
+   "mom12_1Pct": -32.69,
+   "vol20": 31.5,
+   "vol60": 31.9,
+   "volMedian1y": 17.9,
+   "volRegime": "high",
+   "atr14": 0.0019,
+   "high52w": 0.11,
+   "low52w": 0.065,
+   "dd52wPct": -39.09,
+   "ddAllPct": -39.09,
+   "gate": {
+    "on": false,
+    "belowStreak": 213,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-02-27",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": [
+    "vol-spike"
+   ]
+  },
+  "VNM": {
+   "name": "VanEck Vietnam (VNM)",
+   "exchange": "US",
+   "trust": "ok",
+   "proxy": null,
+   "close": 14.920000076293945,
+   "asOf": "2026-12-31",
+   "sma200": 17.446,
+   "sma50": 16.3042,
+   "distPct200": -14.48,
+   "sma200SlopePct20d": -1.42,
+   "mom12_1Pct": -13.78,
+   "vol20": 21.8,
+   "vol60": 21.2,
+   "volMedian1y": 24.3,
+   "volRegime": "normal",
+   "atr14": 0.2129,
+   "high52w": 19.85,
+   "low52w": 14.87,
+   "dd52wPct": -24.84,
+   "ddAllPct": -24.84,
+   "gate": {
+    "on": false,
+    "belowStreak": 87,
+    "aboveStreak": 0,
+    "lastCross": {
+     "date": "2026-08-28",
+     "dir": "below"
+    },
+    "slopeRising": false
+   },
+   "flags": []
+  }
+ },
+ "summary": {
+  "instruments": 67,
+  "gateOn": 4,
+  "gateOff": 62,
+  "crossedBelow5d": [
+   "^GSPC"
+  ],
+  "crossedAbove5d": [
+   "USO",
+   "LYC.AX",
+   "B73.SI"
+  ],
+  "newHigh52w": [],
+  "newLow52w": [],
+  "volSpike": [
+   "^GSPC",
+   "^DJI",
+   "^KS11",
+   "^STI",
+   "SLV",
+   "GLD",
+   "SI=F",
+   "BZ=F",
+   "CL=F",
+   "USO",
+   "O39.SI",
+   "BTC-USD",
+   "5E2.SI",
+   "AU8U.SI",
+   "T24.SI",
+   "B28.SI",
+   "H18.SI",
+   "E5H.SI",
+   "G92.SI",
+   "S7OU.SI"
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "date": "2027-01-02T07:30:00+08:00",
+  "tldr": [
+    "No new trading session since Thu 31 Dec close -- Fri 1 Jan was a US/HK/SG holiday and it's now the weekend; every price below is a Thursday mark, not today's.",
+    "Biggest development of the weekend: multiple outlets report the US and Israel struck targets inside Iran overnight (1-2 Jan) -- the live-fire escalation the Hormuz tanker-mining standoff was building toward. NYMEX/ICE/COMEX are still closed for the holiday, so none of this is priced yet; expect a gap at the Sunday-evening/Monday-Asia reopen.",
+      "Regime re-assessed and made more bearish: yields actually confirmed the stress (10Y closed 2026 at 5.21%, a 27-year year-end high) and the dollar rallied to a 22-month high -- both risk-off signals the prior day's narrative had wrongly read as 'shrugging it off.' riskOnProb cut to 0.37.",
+    "China's Commerce Ministry vowed 'resolute countermeasures' against the new US chip-export law (effective 1 Jan) without naming any yet -- rare-earth export curbs remain the most direct read-through to the watchlist, with China's own export-license pause expiring 10 Jan.",
+    "Insider/filing sweep surfaced five previously-uncovered names on the SGX/HK side (UOL, CityDev, Seatrium, KeppelREIT, MapletreePACT) -- all dated filings well outside the 45-day freshness window and labelled '(latest available),' so treat as background, not a fresh signal."
+  ],
+  "whatChanged": [
+    "intel.json: congress (15 trades, fresh variety of members) and signals (6 multi-source consensus tickers: AVGO, NVDA, PLTR, MU, ANT, MSFT) fully refreshed; insiders gained 6 new/updated entries (UOL, CityDev, Seatrium, KeppelREIT, MapletreePACT, an updated HoBee filing) on top of the existing, still-fresh SGX/HK/US-ETF coverage -- superInvestors/dataQuality left untouched (code-owned).",
+    "model.json: macro regime rewritten -- 'Risk-Off Now Confirmed Across Assets' (was 'bonds/dollar shrug it off'), riskOnProb 0.37 (from 0.41), Bonds downgraded to UW, USD/Cash upgraded to modest OW, rate-sensitive equities (QQQ/XLK/SMH/XLU) nudged down, COPX upgraded on the copper tariff. All 40 calls plus the rare-earth basket re-verified.",
+    "market.json: Fear&Greed carried forward unchanged at 41 (Fear) -- CNN's own site was unreachable this run (418/451 blocks) and secondary aggregators disagreed with each other, so the value was not guessed at; breadth re-verified at the Thursday close with no change; flows re-checked, no newer Lipper/EPFR/ICI cut exists yet.",
+    "news.json: 4 fresh items swapped in (US/Israel strikes on Iran, further Hormuz tanker incidents, China's chip-law countermeasure vow, weekend crypto levels), 2 stale items dropped (Cuba talks denial, the old Dec-31 bitcoin whipsaw) -- 13 items total.",
+    "flows-investors.json: Hong Kong Southbound updated to 31 Dec (net buy HK$11.794bn, bank-led), China margin balance updated to 30 Dec (CNY2,143.863bn), US ICI long-term fund flows updated to week-ended-23-Dec (-$78.45bn); Japan/Korea/Singapore and the remaining US proxies confirmed still at their prior stated asOf -- correctly stale pending the holiday/weekend publication lag.",
+    "track.json: today's 40-call snapshot appended (165 snapshots total, history intact, nothing dropped)."
+  ],
+  "regime": {
+    "label": "Risk-Off Now Confirmed Across Assets: Hormuz Mining Escalation Drives Oil and Metals Higher as Yields Hit a 27-Year High and the Dollar Surges to a 22-Month High, Compounding the Death Cross",
+    "riskOn": 0.37,
+    "oneLiner": "Equities, rates and the dollar all confirmed the same risk-off move into year-end, and the overnight reports of actual US/Israel strikes on Iran raise the stakes further before markets even reopen."
+  },
+  "topNews": [
+    {
+      "headline": "US and Israel reportedly strike multiple targets inside Iran overnight, the escalation the Hormuz standoff was building toward",
+      "impact": "bullish",
+      "actionable": "This is the live-fire escalation the levered silver/miner sleeve was positioned for -- expect a large gap at the Sunday-evening/Asia-Monday reopen in oil, gold and silver; don't treat any pre-open quote as a settled price."
+    },
+    {
+      "headline": "S&P 500 and Dow confirmed a 'death cross' closing out 2026, their 4th straight losing session, as the 10-year yield hit a 27-year year-end high and the dollar a 22-month high",
+      "impact": "bearish",
+      "actionable": "This removes the 'bonds aren't confirming' offset the regime read had been leaning on -- equity downside risk into 2027 is now corroborated across asset classes, not just the index average."
+    },
+    {
+      "headline": "China's Commerce Ministry vows 'resolute countermeasures' against the new US chip-export law, specifics not yet named",
+      "impact": "mixed",
+      "actionable": "Watch for China's specifics to land before its own rare-earth export-control pause expires 10 Jan -- a rare-earth-flavored countermeasure would hit the watchlist (MP, Lynas, 6680.HK) directly."
+    },
+    {
+      "headline": "More tanker incidents in the Strait of Hormuz over the New Year weekend; UKMTO logs a struck VLCC with three crew missing",
+      "impact": "bullish",
+      "actionable": "Casualties and a named vessel make the shipping-risk premium concrete rather than abstract, reinforcing the case for holding the precious-metals/energy hedge through the reopen."
+    },
+    {
+      "headline": "Trump's 15% tariff on refined copper imports took effect 1 Jan; COMEX copper spiked as much as 18% on the announcement",
+      "impact": "mixed",
+      "actionable": "A distinct US trade-policy catalyst from the Hormuz story -- miners with base-metal byproduct exposure (GDX constituents) are reacting to an idiosyncratic tariff shock, not the safe-haven bid."
+    }
+  ],
+  "signals": [
+    "Commodities held at a modest-OW tilt (pUp12m 0.57) -- oil and precious metals extended their spike into year-end even against a rallying dollar, an unusual combination that argues for continued volatility rather than a clean trend either way.",
+    "Bonds downgraded to UW (pUp12m 0.38) now that the 10-year's confirmed move to a 27-year year-end high is read as a genuine, not just hawkish-minutes-implied, repricing -- worth watching how TLT/IEF/LQD react once a real session trades.",
+    "USD/Cash upgraded to modest OW (pUp12m 0.57) on the dollar index's 22-month high -- a safe-haven-plus-rate-differential bid that the prior day's narrative had missed.",
+    "SHY is the one standard-universe call clearing both the probability and confidence bar this run (pUp3m 0.62, confidence 0.58) -- consider it as the highest-conviction short-duration read in a rising-yield backdrop.",
+    "The rare-earth basket (MP, Lynas, REMX) still skews bullish on the China chip-law retaliation theme (pUp3m 0.57-0.63) but confidence stayed below the usual signal bar (0.39-0.43) pending China's actual countermeasure -- watch rather than act until specifics land."
+  ],
+  "watch": [
+    "China's rare-earth/critical-minerals export-license pause expires 10 Jan 2027 -- the most direct near-term catalyst for the rare-earth watchlist and a likely vector for China's promised chip-law countermeasure.",
+    "Markets reopen Monday: HKEX/SGX/KRX/JPX and US cash equities all resume trading Mon 4-5 Jan 2027 (Asia open first in SGT), the first real session since Thu 31 Dec and the first chance to price the weekend's Iran-strike news.",
+    "Regional diplomacy push: foreign ministers from Qatar, Turkey, Saudi Arabia, Egypt and Pakistan are due in Tehran Sunday 3 Jan for a de-escalation attempt -- a credible, if early-stage, off-ramp for the Hormuz risk premium if it gains traction.",
+    "Q4 2026 13F filing deadline falls around 14 Feb 2027 (45 days after quarter-end, per the SEC's standard window) -- the next scheduled update to the code-owned superInvestors/convictionPlays data."
+  ]
+}
